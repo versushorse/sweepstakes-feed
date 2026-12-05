@@ -30,7 +30,7 @@ USER_AGENT = "FormAutofillHelperScout/1.0 (+https://github.com/versushorse/sweep
 REQUEST_TIMEOUT = 10.0
 FETCH_SLEEP_SECONDS = 0.3
 MAX_FETCH_BYTES = 250_000
-MAX_FEED_ITEMS = 60
+MAX_FEED_ITEMS = 80
 
 _FULLWIDTH_DIGITS = str.maketrans("０１２３４５６７８９", "0123456789")
 
@@ -79,6 +79,7 @@ _BLOCKED_HOSTS = {
     "j-a-net.jp",
     "h.accesstrade.net",
     "atari-ba.com",
+    "appare.com",
     "ke-ma.net",
     "kensho-everyday.com",
     "ken-kaku.com",
@@ -250,7 +251,7 @@ def parse_japanese_deadline(text: str, today: datetime.date | None = None) -> st
     norm = _normalize_digits(text)
 
     # Full YYYY-M-D dates (if a range exists like '2026年12月1日〜2026年12月18日', take the last date)
-    full_matches = re.findall(r"(20\d{2})\s*[年/\-]\s*(\d{1,2})\s*[月/\-]\s*(\d{1,2})\s*日?", norm)
+    full_matches = re.findall(r"(20\d{2})\s*[年/\-\.]\s*(\d{1,2})\s*[月/\-\.]\s*(\d{1,2})\s*日?", norm)
     for y_s, m_s, d_s in reversed(full_matches):
         try:
             dt = datetime.date(int(y_s), int(m_s), int(d_s))
@@ -374,21 +375,39 @@ def _decode_bytes(raw: bytes, header_charset: str = "") -> str:
     return raw.decode("utf-8", errors="replace")
 
 
-def _fetch_http(url: str, max_bytes: int = MAX_FETCH_BYTES, timeout: float = REQUEST_TIMEOUT) -> tuple[int, str, str]:
-    req = urllib.request.Request(
-        url,
-        headers={
-            "User-Agent": USER_AGENT,
-            "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
-        },
-    )
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
-        raw = resp.read(max_bytes)
-        ct = resp.headers.get("Content-Type", "")
-        m_cs = re.search(r"charset=([^\s;]+)", ct, re.I)
-        cs = m_cs.group(1).strip('"\'') if m_cs else ""
-        text = _decode_bytes(raw, cs)
-        return resp.status, resp.geturl(), text
+def _fetch_http(
+    url: str,
+    max_bytes: int = MAX_FETCH_BYTES,
+    timeout: float = REQUEST_TIMEOUT,
+    retries: int = 1,
+) -> tuple[int, str, str]:
+    last_exc: Exception | None = None
+    for attempt in range(retries + 1):
+        req = urllib.request.Request(
+            url,
+            headers={
+                "User-Agent": USER_AGENT,
+                "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+            },
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                raw = resp.read(max_bytes)
+                ct = resp.headers.get("Content-Type", "")
+                m_cs = re.search(r"charset=([^\s;]+)", ct, re.I)
+                cs = m_cs.group(1).strip('"\'') if m_cs else ""
+                text = _decode_bytes(raw, cs)
+                return resp.status, resp.geturl(), text
+        except Exception as exc:
+            last_exc = exc
+            code = getattr(exc, "code", None)
+            if code is not None and code not in {429, 500, 502, 503, 504}:
+                raise
+            if attempt < retries:
+                time.sleep(1.2)
+                continue
+            raise
+    raise last_exc  # pragma: no cover
 
 
 # ---------------------------------------------------------------------------
@@ -596,16 +615,38 @@ def parse_kensho_everyday_detail(
 
 
 def collect_kensho_everyday(today: datetime.date, limit: int = 12) -> list[dict[str, Any]]:
-    feed_url = "https://kensho-everyday.com/archives/category/%E6%87%B8%E8%B3%9E%E6%83%85%E5%A0%B1/%E5%BF%9C%E5%8B%9F%E6%96%B9%E6%B3%95/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E6%87%B8%E8%B3%9E/feed/"
+    feed_urls = [
+        "https://kensho-everyday.com/archives/category/%E6%87%B8%E8%B3%9E%E6%83%85%E5%A0%B1/%E5%BF%9C%E5%8B%9F%E6%96%B9%E6%B3%95/%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3%E6%87%B8%E8%B3%9E/feed/",
+        "https://kensho-everyday.com/archives/category/%E6%87%B8%E8%B3%9E%E6%83%85%E5%A0%B1/%E5%BF%9C%E5%8B%9F%E6%96%B9%E6%B3%95/%E3%83%8D%E3%83%83%E3%83%88%E6%87%B8%E8%B3%9E/feed/",
+    ]
     results: list[dict[str, Any]] = []
-    try:
-        _, _, xml_text = _fetch_http(feed_url)
-    except Exception:
+    feed_lists: list[list[dict[str, Any]]] = []
+    for feed_url in feed_urls:
+        try:
+            _, _, xml_text = _fetch_http(feed_url)
+            feed_lists.append(parse_kensho_everyday_rss(xml_text))
+        except Exception:
+            continue
+
+    if not feed_lists:
         return results
 
-    rss_items = parse_kensho_everyday_rss(xml_text)
+    seen_links: set[str] = set()
+    ordered_entries: list[dict[str, Any]] = []
+    max_len = max(len(lst) for lst in feed_lists)
+    for idx in range(max_len):
+        for lst in feed_lists:
+            if idx >= len(lst):
+                continue
+            entry = lst[idx]
+            lkey = canonical_url_key(entry.get("link", ""))
+            if not lkey or lkey in seen_links:
+                continue
+            seen_links.add(lkey)
+            ordered_entries.append(entry)
+
     fetched = 0
-    for entry in rss_items:
+    for entry in ordered_entries:
         title = entry["title"]
         if any(bad in title for bad in ("Xキャンペーン", "Instagram", "LINE", "レシート", "写真投稿", "ハガキ")):
             continue
@@ -700,15 +741,38 @@ def parse_ken_kaku_detail(
 
 
 def collect_ken_kaku(today: datetime.date, limit: int = 12) -> list[dict[str, Any]]:
-    rss_url = "https://www.ken-kaku.com/RSS/index_new.xml"
+    rss_urls = [
+        "https://www.ken-kaku.com/RSS/index_new.xml",
+        "https://www.ken-kaku.com/RSS/index_adv.xml",
+    ]
     results: list[dict[str, Any]] = []
-    try:
-        _, _, xml_text = _fetch_http(rss_url)
-    except Exception:
+    feed_lists: list[list[dict[str, Any]]] = []
+    for rss_url in rss_urls:
+        try:
+            _, _, xml_text = _fetch_http(rss_url)
+            feed_lists.append(parse_ken_kaku_rss(xml_text))
+        except Exception:
+            continue
+
+    if not feed_lists:
         return results
 
+    seen_links: set[str] = set()
+    ordered_entries: list[dict[str, Any]] = []
+    max_len = max(len(lst) for lst in feed_lists)
+    for idx in range(max_len):
+        for lst in feed_lists:
+            if idx >= len(lst):
+                continue
+            entry = lst[idx]
+            lkey = canonical_url_key(entry.get("link", ""))
+            if not lkey or lkey in seen_links:
+                continue
+            seen_links.add(lkey)
+            ordered_entries.append(entry)
+
     fetched = 0
-    for entry in parse_ken_kaku_rss(xml_text):
+    for entry in ordered_entries:
         pre = f"{entry['title']} {entry['description']}"
         if any(
             bad in pre
@@ -822,19 +886,26 @@ def parse_ke_ma_detail(
 def collect_ke_ma(today: datetime.date, limit: int = 12) -> list[dict[str, Any]]:
     rss_url = "https://ke-ma.net/feed/"
     results: list[dict[str, Any]] = []
+    excluded_cats = {"SNS懸賞", "X懸賞", "Instagram懸賞", "LINE懸賞", "クローズド懸賞", "はがき懸賞", "ハガキ懸賞"}
+    seen_links: set[str] = set()
+    fetched = 0
+
     try:
         _, _, xml_text = _fetch_http(rss_url)
+        rss_entries = parse_ke_ma_rss(xml_text)
     except Exception:
-        return results
+        rss_entries = []
 
-    excluded_cats = {"SNS懸賞", "X懸賞", "Instagram懸賞", "LINE懸賞", "クローズド懸賞", "はがき懸賞", "ハガキ懸賞"}
-    fetched = 0
-    for entry in parse_ke_ma_rss(xml_text):
+    for entry in rss_entries:
         cats = set(entry["categories"])
         if "オープン懸賞" not in cats or "ネット懸賞" not in cats:
             continue
         if cats & excluded_cats:
             continue
+        lkey = canonical_url_key(entry["link"])
+        if lkey in seen_links:
+            continue
+        seen_links.add(lkey)
         if fetched >= limit:
             break
         fetched += 1
@@ -846,6 +917,35 @@ def collect_ke_ma(today: datetime.date, limit: int = 12) -> list[dict[str, Any]]
                 results.append(item)
         except Exception:
             continue
+
+    if fetched < limit:
+        try:
+            _, _, open_html = _fetch_http("https://ke-ma.net/open/")
+            fallback_links = re.findall(r"https?://ke-ma\.net/\d+/?", open_html)
+            for link in dict.fromkeys(fallback_links):
+                lkey = canonical_url_key(link)
+                if not lkey or lkey in seen_links:
+                    continue
+                seen_links.add(lkey)
+                if fetched >= limit:
+                    break
+                fetched += 1
+                time.sleep(FETCH_SLEEP_SECONDS)
+                try:
+                    _, _, det = _fetch_http(link)
+                    item = parse_ke_ma_detail(
+                        det,
+                        rss_title="",
+                        categories=["オープン懸賞", "ネット懸賞"],
+                        today=today,
+                    )
+                    if item is not None:
+                        results.append(item)
+                except Exception:
+                    continue
+        except Exception:
+            pass
+
     return results
 
 
@@ -908,17 +1008,655 @@ def parse_gemini_candidates(response_json: dict[str, Any]) -> list[dict[str, Any
     return out
 
 
+def _resolve_redirect_url(redirect_url: str, timeout: float = REQUEST_TIMEOUT) -> str:
+    """Follow portal redirect links (HTTP or meta/JS redirect) to final campaign URL."""
+    try:
+        _, final_url, body = _fetch_http(redirect_url, max_bytes=32_000, timeout=timeout)
+    except Exception:
+        return ""
+
+    final_clean = clean_url(final_url)
+    host = urllib.parse.urlparse(final_clean).netloc.lower().split(":")[0]
+    if host and host != "news.google.com" and not any(_host_matches(host, b) for b in _BLOCKED_HOSTS):
+        return final_clean
+
+    m_meta = re.search(
+        r'<meta[^>]+http-equiv=["\']?refresh["\']?[^>]+content=["\'][^"\']*url=([^"\'>;\s]+)',
+        body,
+        re.I,
+    )
+    if not m_meta:
+        m_meta = re.search(
+            r'(?:window\.location(?:\.href)?|location\.href)\s*=\s*["\']([^"\']+)["\']',
+            body,
+            re.I,
+        )
+    if m_meta:
+        cand = clean_url(urllib.parse.urljoin(final_url, html.unescape(m_meta.group(1).strip())))
+        c_host = urllib.parse.urlparse(cand).netloc.lower().split(":")[0]
+        if c_host and c_host != "news.google.com" and not any(_host_matches(c_host, b) for b in _BLOCKED_HOSTS):
+            return cand
+    return ""
+
+
+_OPTIONAL_BONUS_HINTS = (
+    "当選確率UP",
+    "当選確率アップ",
+    "確率UP",
+    "確率アップ",
+    "確率2倍",
+    "応募口数",
+    "口数アップ",
+    "任意",
+)
+
+_SOFT_SNS_WORDS = (
+    "Xアカウント",
+    "Twitter",
+    "ツイッター",
+    "Instagram",
+    "インスタグラム",
+    "LINE",
+    "TikTok",
+    "フォロー",
+    "リポスト",
+)
+
+_NON_FORM_EXT_DOMAINS = (
+    "prtimes.jp",
+    "news.google.com",
+    "twitter.com",
+    "x.com",
+    "facebook.com",
+    "instagram.com",
+    "youtube.com",
+    "youtu.be",
+    "tiktok.com",
+    "line.me",
+    "lin.ee",
+    "googletagmanager.com",
+    "doubleclick.net",
+    "apple.com",
+    "play.google.com",
+)
+
+
+def parse_appare_list(html_text: str, today: datetime.date | None = None) -> list[dict[str, Any]]:
+    """Parse sweepstakes cards from an appare.com category HTML listing."""
+    ref = today or today_jst()
+    entries: list[dict[str, Any]] = []
+    seen_ids: set[str] = set()
+
+    for block in re.split(r"(?=ID:\d+)", html_text):
+        if not block.startswith("ID:"):
+            continue
+        m_link = re.search(
+            r'<a[^>]+href=["\'][^"\']*search-category\.cgi\?links=(\d+)["\'][^>]*>(.*?)</a>',
+            block,
+            re.S | re.I,
+        )
+        if not m_link:
+            continue
+        link_id = m_link.group(1)
+        if link_id in seen_ids:
+            continue
+        seen_ids.add(link_id)
+
+        prize = _strip_html(m_link.group(2))
+        if not prize:
+            continue
+
+        tags_m = re.search(r"［(.*?)］", block, re.S)
+        tags = _strip_html(tags_m.group(1)) if tags_m else ""
+        if "WEB応募" not in tags and "icon-web.gif" not in block:
+            continue
+
+        w_m = re.search(r"当選数\s*[:：]\s*(?:<[^>]+>)*\s*(\d+)", block, re.I)
+        winners = f"{w_m.group(1)}名様" if w_m else ""
+
+        dl_m = re.search(r"締切\s*[:：]\s*(?:<[^>]+>)*\s*([^<\n]+)", block, re.I)
+        deadline = parse_japanese_deadline(_strip_html(dl_m.group(1)), ref) if dl_m else ""
+        if deadline and is_expired(deadline, ref):
+            continue
+
+        org_m = re.search(r"サイト名\s*[:：]\s*([^<\n]+)", block, re.I)
+        organizer = _strip_html(org_m.group(1)) if org_m else ""
+
+        desc_m = re.search(r"紹介文\s*[:：]\s*(.*?)(?:</font>|</td>)", block, re.S | re.I)
+        description = _strip_html(desc_m.group(1)) if desc_m else ""
+
+        title = f"{organizer} {prize}" if organizer and organizer not in prize else prize
+        prize_full = f"{prize}（{winners}）" if winners and winners not in prize else prize
+
+        entries.append(
+            {
+                "link_id": link_id,
+                "redirect_url": f"https://www.appare.com/search-category.cgi?links={link_id}",
+                "title": title,
+                "organizer": organizer,
+                "prize": prize_full,
+                "deadline": deadline,
+                "description": description,
+                "tags": tags,
+            }
+        )
+    return entries
+
+
+def collect_appare(
+    today: datetime.date,
+    limit: int = 12,
+    ai_dossiers: list[dict[str, Any]] | None = None,
+) -> list[dict[str, Any]]:
+    list_urls = [
+        "https://www.appare.com/search-category.cgi?mode=1kantan",
+        "https://www.appare.com/search-category.cgi?mode=1quiz",
+        "https://www.appare.com/search-category.cgi?mode=1anketo",
+        "https://www.appare.com/search-category.cgi?mode=2kantan",
+    ]
+    parsed_entries: list[dict[str, Any]] = []
+    seen_ids: set[str] = set()
+    for list_url in list_urls:
+        try:
+            _, _, list_html = _fetch_http(list_url)
+            for ent in parse_appare_list(list_html, today=today):
+                if ent["link_id"] in seen_ids:
+                    continue
+                seen_ids.add(ent["link_id"])
+                parsed_entries.append(ent)
+        except Exception:
+            continue
+        time.sleep(FETCH_SLEEP_SECONDS)
+
+    results: list[dict[str, Any]] = []
+    resolved_count = 0
+    max_resolves = max(limit * 2, 16)
+
+    for ent in parsed_entries:
+        if resolved_count >= max_resolves:
+            break
+        desc_combined = f"{ent['description']} {ent['tags']}".strip()
+        ok, reason = is_eligible_open_web_campaign(
+            ent["title"],
+            "https://example.invalid/check",
+            desc_combined,
+            deadline=ent["deadline"],
+            today=today,
+        )
+        has_opt = any(h in desc_combined for h in _OPTIONAL_BONUS_HINTS)
+
+        if not ok:
+            if (
+                ai_dossiers is not None
+                and "SNS" in reason
+                and has_opt
+                and not any(kw in desc_combined for kw in _CLOSED_PURCHASE_KEYWORDS + _POSTCARD_ONLY_KEYWORDS + _REGISTRATION_APP_KEYWORDS + _CONTEST_KEYWORDS)
+            ):
+                resolved_count += 1
+                time.sleep(FETCH_SLEEP_SECONDS)
+                target_url = _resolve_redirect_url(ent["redirect_url"])
+                if target_url:
+                    ai_dossiers.append(
+                        {
+                            "title": ent["title"],
+                            "url": target_url,
+                            "source": "appare-review",
+                            "deadline": ent["deadline"],
+                            "organizer": ent["organizer"],
+                            "prize": ent["prize"],
+                            "excerpt": desc_combined,
+                            "outgoing_links": [target_url],
+                        }
+                    )
+            continue
+
+        resolved_count += 1
+        time.sleep(FETCH_SLEEP_SECONDS)
+        target_url = _resolve_redirect_url(ent["redirect_url"])
+        if not target_url:
+            continue
+
+        results.append(
+            {
+                "title": ent["title"],
+                "url": target_url,
+                "organizer": ent["organizer"],
+                "prize": ent["prize"],
+                "deadline": ent["deadline"],
+                "notes": ent["description"] or ent["tags"] or "Web応募フォーム",
+                "source": "appare",
+            }
+        )
+    return results
+
+
+def parse_lucky_list(html_text: str, today: datetime.date | None = None) -> list[dict[str, Any]]:
+    """Parse sweepstakes cards from a lucky.jp WEB-entry listing page."""
+    ref = today or today_jst()
+    entries: list[dict[str, Any]] = []
+    header_matches = list(
+        re.finditer(
+            r"<a[^>]+href=[\"']?[^\"'>]*rdou\.php\?oid=(\d+)[\"']?[^>]*>([^<]{2,})</a>",
+            html_text,
+            re.I | re.S,
+        )
+    )
+    seen_oids: set[str] = set()
+    distinct_headers: list[tuple[str, str, int]] = []
+    for m in header_matches:
+        oid = m.group(1)
+        title_txt = _strip_html(m.group(2))
+        if not title_txt or title_txt in {"応募ページ", "ホームページ"} or oid in seen_oids:
+            continue
+        seen_oids.add(oid)
+        distinct_headers.append((oid, title_txt, m.start()))
+
+    for idx, (oid, raw_title, start_pos) in enumerate(distinct_headers):
+        end_pos = distinct_headers[idx + 1][2] if idx + 1 < len(distinct_headers) else len(html_text)
+        block = html_text[start_pos:end_pos]
+
+        org_m = re.search(r"提供\s*[:：]\s*(?:<[^>]+>)*\s*([^<\n]+)", block, re.I)
+        organizer = _strip_html(org_m.group(1)) if org_m else ""
+
+        description = ""
+        for cell_html in re.findall(r'<td[^>]+background=["\']?c_0\.gif["\']?[^>]*>(.*?)</td>', block, re.S | re.I):
+            if "提供" in cell_html:
+                cell_txt = _strip_html(cell_html, keep_newlines=True)
+                lines = [ln for ln in cell_txt.splitlines() if ln and not ln.startswith("提供")]
+                description = " / ".join(lines)
+                break
+
+        dl_m = re.search(r"(\d{4}[./\-]\d{1,2}[./\-]\d{1,2})\s*〆切", _normalize_digits(block))
+        deadline = parse_japanese_deadline(dl_m.group(1), ref) if dl_m else parse_japanese_deadline(block, ref)
+        if deadline and is_expired(deadline, ref):
+            continue
+
+        tags_m = re.search(r"〆切.*?</font>(.*?)</FONT>", block, re.S | re.I)
+        tags = _strip_html(tags_m.group(1)) if tags_m else ""
+
+        title = f"{organizer} {raw_title}" if organizer and organizer not in raw_title else raw_title
+        entries.append(
+            {
+                "oid": oid,
+                "redirect_url": f"https://lucky.jp/rdou.php?oid={oid}",
+                "title": title,
+                "organizer": organizer,
+                "prize": raw_title,
+                "deadline": deadline,
+                "description": description,
+                "tags": tags,
+            }
+        )
+    return entries
+
+
+def collect_lucky(
+    today: datetime.date,
+    limit: int = 12,
+    ai_dossiers: list[dict[str, Any]] | None = None,
+) -> list[dict[str, Any]]:
+    list_urls = [
+        "https://lucky.jp/search.cgi?key=web",
+        "https://lucky.jp/search.cgi?on=&sd=&cg=&os=&sh=&oh=&sc=&nz=&st=&key=web&startpage=10&endpage=20",
+    ]
+    parsed_entries: list[dict[str, Any]] = []
+    seen_oids: set[str] = set()
+    for list_url in list_urls:
+        try:
+            _, _, list_html = _fetch_http(list_url)
+            for ent in parse_lucky_list(list_html, today=today):
+                if ent["oid"] in seen_oids:
+                    continue
+                seen_oids.add(ent["oid"])
+                parsed_entries.append(ent)
+        except Exception:
+            continue
+        time.sleep(FETCH_SLEEP_SECONDS)
+
+    results: list[dict[str, Any]] = []
+    resolved_count = 0
+    max_resolves = max(limit * 2, 16)
+
+    for ent in parsed_entries:
+        if resolved_count >= max_resolves:
+            break
+        desc_combined = f"{ent['description']} {ent['tags']}".strip()
+        ok, reason = is_eligible_open_web_campaign(
+            ent["title"],
+            "https://example.invalid/check",
+            desc_combined,
+            deadline=ent["deadline"],
+            today=today,
+        )
+        has_opt = any(h in desc_combined for h in _OPTIONAL_BONUS_HINTS)
+
+        if not ok:
+            if (
+                ai_dossiers is not None
+                and "SNS" in reason
+                and has_opt
+                and not any(kw in desc_combined for kw in _CLOSED_PURCHASE_KEYWORDS + _POSTCARD_ONLY_KEYWORDS + _REGISTRATION_APP_KEYWORDS + _CONTEST_KEYWORDS)
+            ):
+                resolved_count += 1
+                time.sleep(FETCH_SLEEP_SECONDS)
+                target_url = _resolve_redirect_url(ent["redirect_url"])
+                if target_url:
+                    ai_dossiers.append(
+                        {
+                            "title": ent["title"],
+                            "url": target_url,
+                            "source": "lucky-review",
+                            "deadline": ent["deadline"],
+                            "organizer": ent["organizer"],
+                            "prize": ent["prize"],
+                            "excerpt": desc_combined,
+                            "outgoing_links": [target_url],
+                        }
+                    )
+            continue
+
+        resolved_count += 1
+        time.sleep(FETCH_SLEEP_SECONDS)
+        target_url = _resolve_redirect_url(ent["redirect_url"])
+        if not target_url:
+            continue
+
+        results.append(
+            {
+                "title": ent["title"],
+                "url": target_url,
+                "organizer": ent["organizer"],
+                "prize": ent["prize"],
+                "deadline": ent["deadline"],
+                "notes": ent["description"] or ent["tags"] or "Web応募フォーム",
+                "source": "lucky",
+            }
+        )
+    return results
+
+
+def _extract_feed_entries(xml_text: str) -> list[dict[str, str]]:
+    """Parse both RSS 2.0 and RDF/RSS 1.0 feed items safely."""
+    out: list[dict[str, str]] = []
+    try:
+        root = ET.fromstring(xml_text)
+    except ET.ParseError:
+        return out
+
+    ns = {"rss": "http://purl.org/rss/1.0/"}
+    nodes = root.findall(".//rss:item", ns) or root.findall(".//item")
+    for node in nodes:
+        title = (node.findtext("rss:title", namespaces=ns) or node.findtext("title") or "").strip()
+        link = (node.findtext("rss:link", namespaces=ns) or node.findtext("link") or "").strip()
+        desc = _strip_html(node.findtext("rss:description", namespaces=ns) or node.findtext("description") or "")
+        if title and link:
+            out.append({"title": title, "link": link, "description": desc})
+    return out
+
+
+def collect_press_dossiers(today: datetime.date, limit: int = 10) -> list[dict[str, Any]]:
+    """Collect raw open-campaign press dossiers with real outgoing links for Free-Tier Gemini triage."""
+    feeds = [
+        ("prtimes", "https://prtimes.jp/index.rdf"),
+        (
+            "google-news",
+            "https://news.google.com/rss/search?"
+            + urllib.parse.urlencode(
+                {
+                    "q": '"クイズに答えて" OR "アンケートに答えて" プレゼント キャンペーン when:14d',
+                    "hl": "ja",
+                    "gl": "JP",
+                    "ceid": "JP:ja",
+                }
+            ),
+        ),
+        (
+            "google-news-pr",
+            "https://news.google.com/rss/search?"
+            + urllib.parse.urlencode(
+                {
+                    "q": "プレゼント キャンペーン クイズ 応募フォーム site:prtimes.jp when:14d",
+                    "hl": "ja",
+                    "gl": "JP",
+                    "ceid": "JP:ja",
+                }
+            ),
+        ),
+    ]
+
+    pos_kws = ("プレゼント", "懸賞", "クイズ", "アンケート", "キャンペーン", "抽選で")
+    neg_kws = ("レシート", "対象商品", "ご購入", "お買い上げ", "フォロー＆リポスト", "フォロー&RT", "Instagram限定")
+
+    candidates: list[tuple[str, dict[str, str]]] = []
+    seen_links: set[str] = set()
+    for src_tag, feed_url in feeds:
+        try:
+            _, _, xml_text = _fetch_http(feed_url, max_bytes=500_000)
+        except Exception:
+            continue
+        for entry in _extract_feed_entries(xml_text):
+            blob = f"{entry['title']} {entry['description']}"
+            if not any(k in blob for k in pos_kws):
+                continue
+            if any(k in blob for k in neg_kws):
+                continue
+            lkey = canonical_url_key(entry["link"])
+            if not lkey or lkey in seen_links:
+                continue
+            seen_links.add(lkey)
+            candidates.append((src_tag, entry))
+        time.sleep(FETCH_SLEEP_SECONDS)
+
+    dossiers: list[dict[str, Any]] = []
+    for src_tag, entry in candidates:
+        if len(dossiers) >= limit:
+            break
+        art_url = clean_url(entry["link"])
+        parsed = urllib.parse.urlparse(art_url)
+        if parsed.netloc.lower().split(":")[0] == "news.google.com":
+            resolved = _resolve_redirect_url(art_url)
+            if not resolved:
+                continue
+            art_url = resolved
+
+        time.sleep(FETCH_SLEEP_SECONDS)
+        try:
+            status, final_url, body = _fetch_http(art_url, max_bytes=180_000)
+        except Exception:
+            continue
+        if status != 200:
+            continue
+        final_clean = clean_url(final_url) or art_url
+        if urllib.parse.urlparse(final_clean).netloc.lower().split(":")[0] == "news.google.com":
+            continue
+
+        body_scope = body
+        m_main = re.search(r"<(?:main|article)[^>]*>(.*?)</(?:main|article)>", body, re.S | re.I)
+        if m_main:
+            body_scope = m_main.group(1)
+
+        outgoing: list[str] = []
+        seen_out: set[str] = set()
+        for raw_href in re.findall(r'href=["\'](https?://[^"\']+)["\']', body_scope, re.I):
+            cu = clean_url(raw_href)
+            if not cu:
+                continue
+            p_out = urllib.parse.urlparse(cu)
+            host = p_out.netloc.lower().split(":")[0]
+            path_l = p_out.path.lower()
+            if not host or any(_host_matches(host, d) for d in _NON_FORM_EXT_DOMAINS + _BLOCKED_HOSTS):
+                continue
+            if path_l.endswith((".jpg", ".jpeg", ".png", ".gif", ".webp", ".svg", ".css", ".js", ".ico")):
+                continue
+            ok_key = canonical_url_key(cu)
+            if ok_key and ok_key not in seen_out:
+                seen_out.add(ok_key)
+                outgoing.append(cu)
+                if len(outgoing) >= 8:
+                    break
+
+        if "prtimes.jp" in urllib.parse.urlparse(final_clean).netloc.lower() and not outgoing:
+            continue
+
+        excerpt = _strip_html(body_scope)[:1200]
+        if any(kw in excerpt for kw in _CLOSED_PURCHASE_KEYWORDS + _POSTCARD_ONLY_KEYWORDS):
+            continue
+
+        dossiers.append(
+            {
+                "title": entry["title"],
+                "url": final_clean,
+                "source": src_tag,
+                "excerpt": excerpt,
+                "outgoing_links": outgoing or [final_clean],
+            }
+        )
+    return dossiers
+
+
+def _call_gemini_plain_json(
+    prompt: str,
+    api_key: str,
+    models: list[str] | None = None,
+) -> tuple[str, list[dict[str, Any]]]:
+    """Call Gemini generateContent with plain JSON output (no search tool; Free-Tier friendly)."""
+    env_model = os.environ.get("GEMINI_MODEL", "").strip()
+    model_list = models or ([env_model] if env_model else ["gemini-3.5-flash-lite", "gemini-4-hydrogen"])
+    payload = json.dumps(
+        {
+            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "generationConfig": {
+                "responseMimeType": "application/json",
+                "temperature": 0.1,
+            },
+        }
+    ).encode("utf-8")
+
+    for model in model_list:
+        endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        req = urllib.request.Request(
+            endpoint,
+            data=payload,
+            headers={
+                "Content-Type": "application/json",
+                "x-goog-api-key": api_key,
+                "User-Agent": USER_AGENT,
+            },
+            method="POST",
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=30.0) as resp:
+                resp_json = json.loads(resp.read().decode("utf-8"))
+            return model, parse_gemini_candidates(resp_json)
+        except Exception as exc:
+            code = getattr(exc, "code", None)
+            if code == 429:
+                print(f"[info] [gemini-free] quota/rate-limit on {model} (HTTP 429); skipping remaining", file=sys.stderr)
+                return model, []
+            print(f"[warn] [gemini-free] model {model} failed: {exc}", file=sys.stderr)
+            continue
+    return "", []
+
+
+def collect_via_gemini_free_tier(
+    today: datetime.date,
+    dossiers: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """Use Free-Tier plain JSON Gemini generation to extract & vet open Web sweepstakes from pre-fetched dossiers."""
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key or not dossiers:
+        return []
+
+    capped = dossiers[:20]
+    allowed_key_to_url: dict[str, str] = {}
+    compact_dossiers: list[dict[str, Any]] = []
+    for d in capped:
+        d_urls: list[str] = []
+        raw_urls = list(d.get("outgoing_links") or [])
+        main_url = clean_url(str(d.get("url") or ""))
+        if main_url and "prtimes.jp" not in urllib.parse.urlparse(main_url).netloc.lower():
+            raw_urls.append(main_url)
+        for u in raw_urls:
+            cu = clean_url(str(u or ""))
+            if not cu:
+                continue
+            host = urllib.parse.urlparse(cu).netloc.lower().split(":")[0]
+            if not host or any(_host_matches(host, b) for b in _BLOCKED_HOSTS) or "prtimes.jp" in host:
+                continue
+            ckey = canonical_url_key(cu)
+            if ckey:
+                allowed_key_to_url.setdefault(ckey, cu)
+                if cu not in d_urls:
+                    d_urls.append(cu)
+        if not d_urls:
+            continue
+        compact_dossiers.append(
+            {
+                "title": str(d.get("title") or "")[:160],
+                "organizer": str(d.get("organizer") or "")[:80],
+                "prize": str(d.get("prize") or "")[:120],
+                "deadline": str(d.get("deadline") or ""),
+                "candidate_urls": d_urls[:8],
+                "excerpt": str(d.get("excerpt") or "")[:700],
+            }
+        )
+
+    if not compact_dossiers:
+        return []
+
+    prompt = (
+        f"今日の日付は {today.isoformat()} (日本時間) です。\n"
+        "以下は日本国内のプレスリリース・懸賞情報から収集した候補リスト（最大20件）です。\n"
+        "この中から「現在応募可能・商品購入不要・会員登録不要・SNSフォロー等も『必須』ではなく、Webフォームから応募完結できるオープン懸賞」だけを厳選してください。\n"
+        "※注意：\n"
+        "- 「フォローすると当選確率UP」のような任意特典があり、Web応募だけでも有効なキャンペーンは採用して構いません。\n"
+        "- レシート・購入・会員登録・SNSフォロー/RT必須・ハガキ専用・写真投稿コンテスト・締切切れは必ず除外してください。\n"
+        "- 出力の `url` には、必ず各候補の `candidate_urls` に含まれる URL のいずれか1つをそのまま一字一句変えずに使ってください（URLの推測・創作は厳禁）。\n"
+        "- `notes` には応募方式や任意特典の有無を簡潔に書き、「フォロー」「リポスト」等のSNS必須語句は書かないでください。\n"
+        "JSON配列のみを出力してください:\n"
+        '[{"title":"...","url":"https://...","organizer":"...","prize":"...","deadline":"YYYY-MM-DD または 空文字","notes":"..."}]\n\n'
+        f"候補データ:\n{json.dumps(compact_dossiers, ensure_ascii=False)}"
+    )
+
+    used_model, raw_candidates = _call_gemini_plain_json(prompt, api_key)
+    if used_model:
+        print(f"[gemini-free] model={used_model} raw_candidates={len(raw_candidates)}")
+
+    eligible: list[dict[str, Any]] = []
+    seen_out_keys: set[str] = set()
+    for cand in raw_candidates:
+        ckey = canonical_url_key(cand.get("url", ""))
+        if not ckey or ckey not in allowed_key_to_url or ckey in seen_out_keys:
+            continue
+        grounded_url = allowed_key_to_url[ckey]
+        dl = parse_japanese_deadline(cand.get("deadline", ""), today) or cand.get("deadline", "")
+        ok, _ = is_eligible_open_web_campaign(
+            cand["title"],
+            grounded_url,
+            cand.get("notes", ""),
+            deadline=dl,
+            today=today,
+        )
+        if not ok:
+            continue
+        seen_out_keys.add(ckey)
+        cand_copy = dict(cand)
+        cand_copy["url"] = grounded_url
+        cand_copy["deadline"] = dl
+        cand_copy["source"] = "gemini-free"
+        eligible.append(cand_copy)
+    return eligible
+
+
 def collect_via_gemini(today: datetime.date) -> list[dict[str, Any]]:
+    """Optional paid Google Search Grounding probe; quietly skips on HTTP 429 / free-tier keys."""
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
         return []
+    if os.environ.get("GEMINI_ENABLE_SEARCH_GROUNDING", "1").strip() == "0":
+        return []
 
-    env_model = os.environ.get("GEMINI_MODEL", "").strip()
-    models = (
-        [env_model]
-        if env_model
-        else ["gemini-3.5-flash-lite", "gemini-4-hydrogen", "gemini-3.8-flash"]
-    )
+    model = os.environ.get("GEMINI_MODEL", "").strip() or "gemini-3.5-flash-lite"
 
     prompt = (
         f"今日の日付は {today.isoformat()} (日本時間) です。\n"
@@ -938,41 +1676,42 @@ def collect_via_gemini(today: datetime.date) -> list[dict[str, Any]]:
         }
     ).encode("utf-8")
 
-    for model in models:
-        endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-        req = urllib.request.Request(
-            endpoint,
-            data=body,
-            headers={
-                "Content-Type": "application/json",
-                "x-goog-api-key": api_key,
-                "User-Agent": USER_AGENT,
-            },
-            method="POST",
-        )
-        try:
-            with urllib.request.urlopen(req, timeout=30.0) as resp:
-                resp_json = json.loads(resp.read().decode("utf-8"))
-            candidates = parse_gemini_candidates(resp_json)
-            if candidates:
-                eligible: list[dict[str, Any]] = []
-                for cand in candidates:
-                    dl = parse_japanese_deadline(cand.get("deadline", ""), today) or cand.get("deadline", "")
-                    cand["deadline"] = dl
-                    ok, _ = is_eligible_open_web_campaign(
-                        cand["title"],
-                        cand["url"],
-                        cand.get("notes", ""),
-                        deadline=dl,
-                        today=today,
-                    )
-                    if ok:
-                        eligible.append(cand)
-                return eligible
-        except Exception as exc:
-            print(f"[warn] Gemini model {model} failed: {exc}", file=sys.stderr)
-            continue
-    return []
+    endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+    req = urllib.request.Request(
+        endpoint,
+        data=body,
+        headers={
+            "Content-Type": "application/json",
+            "x-goog-api-key": api_key,
+            "User-Agent": USER_AGENT,
+        },
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=30.0) as resp:
+            resp_json = json.loads(resp.read().decode("utf-8"))
+        candidates = parse_gemini_candidates(resp_json)
+        eligible: list[dict[str, Any]] = []
+        for cand in candidates:
+            dl = parse_japanese_deadline(cand.get("deadline", ""), today) or cand.get("deadline", "")
+            cand["deadline"] = dl
+            ok, _ = is_eligible_open_web_campaign(
+                cand["title"],
+                cand["url"],
+                cand.get("notes", ""),
+                deadline=dl,
+                today=today,
+            )
+            if ok:
+                eligible.append(cand)
+        return eligible
+    except Exception as exc:
+        code = getattr(exc, "code", None)
+        if code in {403, 429}:
+            print(f"[info] [gemini-grounding] skipped (HTTP {code}; Search Grounding requires paid billing)", file=sys.stderr)
+            return []
+        print(f"[warn] [gemini-grounding] model {model} failed: {exc}", file=sys.stderr)
+        return []
 
 
 # ---------------------------------------------------------------------------
@@ -1185,12 +1924,30 @@ def main(argv: list[str] | None = None) -> int:
 
     candidates: list[dict[str, Any]] = []
     sources_used: list[str] = []
+    ai_dossiers: list[dict[str, Any]] = []
+    gemini_enabled = not args.no_gemini and bool(os.environ.get("GEMINI_API_KEY", "").strip())
 
     collectors = [
         ("atari-ba", lambda: collect_atari_ba(ref_today, limit=args.limit_per_source)),
         ("kensho-everyday", lambda: collect_kensho_everyday(ref_today, limit=args.limit_per_source)),
         ("ken-kaku", lambda: collect_ken_kaku(ref_today, limit=args.limit_per_source)),
         ("ke-ma", lambda: collect_ke_ma(ref_today, limit=args.limit_per_source)),
+        (
+            "appare",
+            lambda: collect_appare(
+                ref_today,
+                limit=args.limit_per_source,
+                ai_dossiers=ai_dossiers if gemini_enabled else None,
+            ),
+        ),
+        (
+            "lucky",
+            lambda: collect_lucky(
+                ref_today,
+                limit=args.limit_per_source,
+                ai_dossiers=ai_dossiers if gemini_enabled else None,
+            ),
+        ),
     ]
     for src_name, fn in collectors:
         sources_used.append(src_name)
@@ -1201,7 +1958,25 @@ def main(argv: list[str] | None = None) -> int:
         except Exception as exc:
             print(f"[warn] [{src_name}] failed: {exc}", file=sys.stderr)
 
-    if not args.no_gemini and os.environ.get("GEMINI_API_KEY", "").strip():
+    if gemini_enabled:
+        sources_used.append("press-rss")
+        try:
+            press_limit = min(12, max(8, args.limit_per_source))
+            press_dossiers = collect_press_dossiers(ref_today, limit=press_limit)
+            ai_dossiers.extend(press_dossiers)
+            print(f"[press-rss] dossiers collected: {len(press_dossiers)}")
+        except Exception as exc:
+            print(f"[warn] [press-rss] failed: {exc}", file=sys.stderr)
+
+        if ai_dossiers:
+            sources_used.append("gemini-free")
+            try:
+                gf_found = collect_via_gemini_free_tier(ref_today, ai_dossiers)
+                candidates.extend(gf_found)
+                print(f"[gemini-free] candidates extracted: {len(gf_found)}")
+            except Exception as exc:
+                print(f"[warn] [gemini-free] failed: {exc}", file=sys.stderr)
+
         sources_used.append("gemini")
         try:
             g_found = collect_via_gemini(ref_today)

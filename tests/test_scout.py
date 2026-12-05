@@ -190,5 +190,213 @@ class ScoutUnitTests(unittest.TestCase):
         self.assertEqual(feed["campaigns"][0]["prize"], "新賞品")
 
 
+import datetime as _datetime
+import json as _json
+import os as _os
+import urllib.error as _urllib_error
+from unittest import mock as _mock
+
+
+class ExpandedScoutTests(unittest.TestCase):
+    def test_parse_appare_list_filters_expired_and_non_web(self):
+        html_doc = """
+        <small><font color="#000080">ID:341299 </font></small>
+        <br><small>賞品: <b><a href="search-category.cgi?links=341299">図書カード5000円分</a></b></small>
+        <img src="./gif/icon-web.gif">
+        <br><small>当選数:<B>5</B>名様 締切:<B>2026/12/31</B></small>
+        <br><small>サイト名:ミニクラフト</small>
+        <table><tr><td><small><font>紹介文:WEBから簡単応募できます</font></small></td></tr></table>
+        <small>［簡単│抽選│WEB応募］</small>
+
+        <small>ID:340000 </small>
+        <br><small>賞品: <b><a href="search-category.cgi?links=340000">終了賞品</a></b></small>
+        <img src="./gif/icon-web.gif">
+        <br><small>締切:<B>2026/01/01</B></small>
+        <small>［WEB応募］</small>
+
+        <small>ID:340001 </small>
+        <br><small>賞品: <b><a href="search-category.cgi?links=340001">はがき賞品</a></b></small>
+        <br><small>締切:<B>2026/12/31</B></small>
+        <small>［ハガキ応募］</small>
+        """
+        ref = _datetime.date(2026, 12, 5)
+        items = scout.parse_appare_list(html_doc, today=ref)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["link_id"], "341299")
+        self.assertEqual(items[0]["deadline"], "2026-12-31")
+        self.assertEqual(items[0]["organizer"], "ミニクラフト")
+        self.assertIn("5名様", items[0]["prize"])
+
+    def test_parse_lucky_list_dedupes_and_parses_dot_deadline(self):
+        html_doc = """
+        <B><a href=rdou.php?oid=35086 target=_blank> 冷凍食品詰め合わせ(30名様)</A></B>
+        <a href=rdou.php?oid=35086 target=_blank><img src=page_oubo.gif border=0 alt="応募ページ"></a>
+        <td background="c_0.gif"> 提供：<FONT color="red">ニチレイフーズ</font><BR><BR>
+        毎月当たる！<br>○Xアカウントをフォローされている方は当選確率UP </td>
+        <FONT size=-1>当選人数：30 | <FONT color="red">2027.01.04〆切</font> | クイズ | 抽選</FONT>
+
+        <B><a href=rdou.php?oid=10001 target=_blank> 期限切れ賞品(5名様)</A></B>
+        <td background="c_0.gif"> 提供：<FONT color="red">テスト企業</font><BR>終了済</td>
+        <FONT size=-1>当選人数：5 | <FONT color="red">2025.12.31〆切</font> | クイズ</FONT>
+        """
+        ref = _datetime.date(2026, 12, 5)
+        items = scout.parse_lucky_list(html_doc, today=ref)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["oid"], "35086")
+        self.assertEqual(items[0]["organizer"], "ニチレイフーズ")
+        self.assertEqual(items[0]["deadline"], "2027-01-04")
+        self.assertIn("当選確率UP", items[0]["description"])
+
+    def test_gemini_free_tier_grounding_and_sns_filtering(self):
+        ref = _datetime.date(2026, 12, 5)
+        dossiers = [
+            {
+                "title": "ニチレイフーズ 毎月当たる！キャンペーン",
+                "url": "https://www.nichireifoods.co.jp/campaign/form/monthly/",
+                "organizer": "ニチレイフーズ",
+                "prize": "冷凍食品詰め合わせ（30名様）",
+                "deadline": "2027-01-04",
+                "excerpt": "公式Xアカウントをフォローすると当選確率UP。Webフォームのみで応募可能。",
+                "outgoing_links": ["https://www.nichireifoods.co.jp/campaign/form/monthly/"],
+            },
+            {
+                "title": "新サービス記念クイズキャンペーン",
+                "url": "https://prtimes.jp/main/html/rd/p/000000001.000000001.html",
+                "excerpt": "クイズに答えて応募フォームから抽選でギフト券をプレゼント",
+                "outgoing_links": [
+                    "https://tayori.com/form/valid123",
+                    "https://tayori.com/form/valid456",
+                ],
+            },
+        ]
+
+        fake_candidates = [
+            {
+                "title": "ニチレイフーズ 12月度キャンペーン",
+                "url": "https://www.nichireifoods.co.jp/campaign/form/monthly/",
+                "organizer": "ニチレイフーズ",
+                "prize": "冷凍食品詰め合わせ",
+                "deadline": "2027-01-04",
+                "notes": "Webフォーム完結（任意特典あり）",
+            },
+            {
+                "title": "新サービス記念クイズキャンペーン",
+                "url": "https://tayori.com/form/valid123",
+                "organizer": "テスト社",
+                "prize": "ギフト券",
+                "deadline": "2026-12-31",
+                "notes": "クイズに答えてWeb応募",
+            },
+            {
+                "title": "創作URLキャンペーン",
+                "url": "https://hallucinated.example.com/fake",
+                "organizer": "偽社",
+                "prize": "景品",
+                "deadline": "2026-12-31",
+                "notes": "Web応募",
+            },
+            {
+                "title": "必須SNSキャンペーン",
+                "url": "https://tayori.com/form/valid456",
+                "organizer": "SNS社",
+                "prize": "景品",
+                "deadline": "2026-12-31",
+                "notes": "公式Xをフォロー＆リポストで応募",
+            },
+        ]
+
+        fake_resp_body = _json.dumps(
+            {
+                "candidates": [
+                    {
+                        "content": {
+                            "parts": [{"text": _json.dumps(fake_candidates, ensure_ascii=False)}]
+                        }
+                    }
+                ]
+            }
+        ).encode("utf-8")
+
+        captured_payloads = []
+
+        class _FakeResp:
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *args):
+                return False
+
+            def read(self):
+                return fake_resp_body
+
+        def _fake_urlopen(req, timeout=30.0):
+            captured_payloads.append(_json.loads(req.data.decode("utf-8")))
+            return _FakeResp()
+
+        with _mock.patch.dict(_os.environ, {"GEMINI_API_KEY": "test-free-key"}, clear=False):
+            with _mock.patch("urllib.request.urlopen", side_effect=_fake_urlopen):
+                out = scout.collect_via_gemini_free_tier(ref, dossiers)
+
+        self.assertEqual(len(captured_payloads), 1)
+        self.assertNotIn("tools", captured_payloads[0])
+        self.assertEqual(
+            captured_payloads[0]["generationConfig"]["responseMimeType"],
+            "application/json",
+        )
+        urls = [c["url"] for c in out]
+        self.assertEqual(
+            urls,
+            [
+                "https://www.nichireifoods.co.jp/campaign/form/monthly/",
+                "https://tayori.com/form/valid123",
+            ],
+        )
+        self.assertTrue(all(c["source"] == "gemini-free" for c in out))
+
+    def test_collect_via_gemini_grounding_429_single_shot(self):
+        ref = _datetime.date(2026, 12, 5)
+        calls = []
+
+        def _raise_429(req, timeout=30.0):
+            calls.append(req.full_url)
+            raise _urllib_error.HTTPError(req.full_url, 429, "Too Many Requests", {}, None)
+
+        with _mock.patch.dict(_os.environ, {"GEMINI_API_KEY": "test-free-key"}, clear=False):
+            with _mock.patch("urllib.request.urlopen", side_effect=_raise_429):
+                out = scout.collect_via_gemini(ref)
+
+        self.assertEqual(out, [])
+        self.assertEqual(len(calls), 1)
+
+    def test_collect_appare_routes_optional_sns_bonus_to_ai_dossiers(self):
+        ref = _datetime.date(2026, 12, 5)
+        html_doc = """
+        ID:50001
+        <a href="search-category.cgi?links=50001">抽選でギフト券</a>
+        <img src="./gif/icon-web.gif">
+        締切:<B>2026/12/31</B>
+        サイト名:テスト社
+        紹介文:公式Xアカウントをフォローで当選確率UP！Webフォームから誰でも応募可</font>
+        ［WEB応募］
+        """
+        ai_dossiers = []
+
+        def _fake_fetch(url, max_bytes=250_000, timeout=10.0, retries=1):
+            if "mode=1kantan" in url:
+                return 200, url, html_doc
+            if "links=50001" in url:
+                return 200, "https://campaign.example.jp/present", "<html></html>"
+            return 200, url, ""
+
+        with _mock.patch.object(scout, "_fetch_http", side_effect=_fake_fetch):
+            with _mock.patch("time.sleep"):
+                out = scout.collect_appare(ref, limit=5, ai_dossiers=ai_dossiers)
+
+        self.assertEqual(out, [])
+        self.assertEqual(len(ai_dossiers), 1)
+        self.assertEqual(ai_dossiers[0]["url"], "https://campaign.example.jp/present")
+        self.assertEqual(ai_dossiers[0]["source"], "appare-review")
+
+
 if __name__ == "__main__":
     unittest.main()
