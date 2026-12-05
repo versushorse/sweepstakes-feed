@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-05T23:11:17+09:00",
+  "sources_used": [
+    "atari-ba",
+    "kensho-everyday",
+    "ken-kaku",
+    "ke-ma"
+  ],
+  "campaigns": [
+    {
+      "id": "ja-niigata-2026",
+      "title": "JA全農にいがた ル レクチエプレゼントキャンペーン",
+      "url": "https://form.ja-group.or.jp/ja0237/rurekuche2026",
+      "organizer": "JA全農にいがた",
+      "prize": "新潟県産ル レクチエ 2kg（5名）",
+      "deadline": "2026-12-06",
+      "notes": "直接応募フォーム。アンケート回答あり（告知: https://www.zennoh.or.jp/nt/news/2026/111669.html ）",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "ibaraki-624",
+      "title": "茨城県「茨城をたべよう」第624回プレゼント企画",
+      "url": "https://ibaraki-shokusai.net/present",
+      "organizer": "茨城県",
+      "prize": "冷凍 蔵焼き芋 紅天使 1kg（3名）",
+      "deadline": "2026-12-06",
+      "notes": "クイズ(全角カタカナ4文字)＋フォーム。メルマガ登録チェックは任意で外せます",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-f855610689",
+      "title": "アラジンファン感謝祭",
+      "url": "https://cp-page.com/lp/aladdin-aic/aladdin26/index.html?ldtag_cl=SFtH_IgkQkuIv65IQ2P1AgAA_oa%3C_r%3D020&srclt=oa&_ly_c=485b47fc-8824-424b-88bf-ae484363f502&_ly_r=020&_ly_src=oa",
+      "organizer": "日本エー・アイ・シー㈱",
+      "prize": "１等：アラジン グラファイト グリル&トースター（フラッグシップモデル）、2等：プレート、3等：トートバッグ（610 名様）",
+      "deadline": "2026-12-07",
+      "notes": "応募方法: Web / 応募規約に同意の上、アンケートに回答して応募 / 購入不要",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-7d8f4cc879",
+      "title": "山星屋 ライターおすすめお菓子を10名様にプレゼント！",
+      "url": "https://okashi-to-watashi.jp/post/2804",
+      "organizer": "山星屋",
+      "prize": "ライターおすすめお菓子（10名）",
+      "deadline": "2026-12-09",
+      "notes": "抽選で当たる / アンケート(簡単)",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "pilkul-2026",
+      "title": "日清ヨーク ピルクル エイジングライフ-トリプル- 無料モニター",
+      "url": "https://form.run/@aginglifemonitor",
+      "organizer": "日清ヨーク",
+      "prize": "ピルクル 65ml×8本（1,000名）",
+      "deadline": "2026-12-09",
+      "notes": "17:00締切・直接応募フォーム（アンケート任意・大量当選枠 / 詳細: https://www.pilkul.jp/aginglife/campaign/ ）",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-6ccdf1e549",
+      "title": "ダンディーQUOカードプレゼントキャンペーン",
+      "url": "https://www.bakizaku-dandy.jp/",
+      "organizer": "フタバ食品",
+      "prize": "ダンディーチョコレート オリジナルQUOカード1,000円分（500 名様）",
+      "deadline": "2026-12-13",
+      "notes": "応募方法: Web / キャンペーンサイトの応募フォームより必要事項を入力して応募 / 購入不要",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-0083d1864a",
+      "title": "【第二弾】衛星劇場×イッツコム 月イチ歌舞伎チケットプレゼントキャンペーン",
+      "url": "https://www.itscom.co.jp/cp/2026/eisei-cinemakabuki02.html",
+      "organizer": "イッツコム",
+      "prize": "",
+      "deadline": "2026-12-14",
+      "notes": "アンケートに答えて応募",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "ja-aomori-202612",
+      "title": "JA全農あおもり 12月の産地直送プレゼント",
+      "url": "https://form.ja-group.or.jp/ja0226/present202612",
+      "organizer": "JA全農あおもり",
+      "prize": "サンふじ＆王林 詰合せ 5kg（5名）",
+      "deadline": "2026-12-15",
+      "notes": "直接応募フォーム（3択クイズ＋応募者情報 / 詳細: https://www.zennoh.or.jp/am/present/ ）",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-56bb8b4292",
+      "title": "埼玉県 彩の国だより クイズ＆プレゼント",
+      "url": "https://www.pref.saitama.lg.jp/a0314/sainokuni/sainokuni-kensei-202612p12.html",
+      "organizer": "埼玉県",
+      "prize": "COEDO瓶6本入りテイスティングセット（5名様）",
+      "deadline": "2026-12-15",
+      "notes": "クイズに答えて応募",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-dcc0ebc2cb",
+      "title": "静岡県 県民だより 今月のプレゼント",
+      "url": "https://www.pref.shizuoka.jp/kensei/pr/johoshi/kenmin/1080800/1086772/1086787.html",
+      "organizer": "静岡県",
+      "prize": "JAPAN TEA SHIZUOKA オリジナルトートバッグ（5名様）",
+      "deadline": "2026-12-15",
+      "notes": "アンケートに答えて応募",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-bb8bfb3641",
+      "title": "ルル75周年 かぜのマストアイテム プレゼントキャンペーン",
+      "url": "https://form.run/@ouboformlulu75thcp/",
+      "organizer": "第一三共ヘルスケア",
+      "prize": "ルル75周年オリジナル かぜのマストアイテム（75名様）、くすり箱プロジェクト賞（4名様）、Wチャンス賞：ルルのご自愛セット詰め合わせ（150名様）（229 名様）",
+      "deadline": "2026-12-23",
+      "notes": "応募方法: Web / キャンペーン応募フォームより必要事項を記入の上応募 / 購入不要 / 詳細: https://www.daiichisankyo-hc.co.jp/site_lulu/lulu-a/75th/",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-2c0bf0b952",
+      "title": "日本ハム プレゼントキャンペーン",
+      "url": "https://www.nipponham-furusato.jp/cp/202612_001",
+      "organizer": "日本ハム",
+      "prize": "",
+      "deadline": "2026-12-28",
+      "notes": "アンケートに答えて応募",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-7e28806f8e",
+      "title": "おいしく食べて、農業応援！食の実りプレゼントキャンペーン",
+      "url": "https://social.ja-kyosai.or.jp/qa-cp/",
+      "organizer": "JA共済",
+      "prize": "A賞：静岡県産マスクメロン「クラウンメロン」 2玉化粧箱入、B賞：宮崎牛バラカルビ焼肉用 400g、C賞：富山米食べ比べセット 2kg×3種",
+      "deadline": "2026-12-31",
+      "notes": "応募方法: Web / キャンペーン応募フォームよりメールアドレスを登録後、必要事項を入力して応募 / 購入不要",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "hakatanoshio-202612",
+      "title": "伯方塩業 12月クイズdeプレゼントキャンペーン",
+      "url": "https://www.hakatanoshio.co.jp/topics/12%E6%9C%88%E3%82%AF%E3%82%A4%E3%82%BAde%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3-2/",
+      "organizer": "伯方塩業",
+      "prize": "伯方の塩 バスソルト（10名）",
+      "deadline": "2026-12-31",
+      "notes": "4択クイズ。「クイズに答える>>」からフォームへ",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "moranbong-202612",
+      "title": "モランボン すき焼のたれ＆しゃぶしゃぶ プレゼント",
+      "url": "https://www.moranbong.co.jp/inquiry/campaign20261201.html",
+      "organizer": "モランボン",
+      "prize": "たれ・スープ4商品セット（100名）",
+      "deadline": "2027-01-05",
+      "notes": "直接応募フォーム（アンケートあり / 詳細: https://www.moranbong.co.jp/knowenjoy/detail/12083.html ）",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-93c57adc76",
+      "title": "沢の鶴 モニターキャンペーン",
+      "url": "https://www.sawanotsuru.co.jp/",
+      "organizer": "沢の鶴",
+      "prize": "",
+      "deadline": "2027-01-05",
+      "notes": "アンケートに答えて応募",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "ebara-dekapo-2026",
+      "title": "エバラ食品 プチッと鍋 デカポクッションプレゼント",
+      "url": "https://4ab23a61.form.kintoneapp.com/public/dekapocushioncp202611",
+      "organizer": "エバラ食品",
+      "prize": "デカポクッション（300名）",
+      "deadline": "2027-01-08",
+      "notes": "直接応募フォーム（クイズ1文字＋入力。都道府県のみ画面上で選択してください / 詳細: https://www.ebarafoods.com/campaign/dekapocushioncp202611/ ）",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "hisamitsu-feitas-2026",
+      "title": "久光製薬 フェイタスZプレミアム 効きめで選ぶ キャンペーン",
+      "url": "https://www.hisamitsu.info/feitas/campaign/",
+      "organizer": "久光製薬",
+      "prize": "プレミアム賞品 / Wチャンス デジタルギフト1,000円分（計1,000名）",
+      "deadline": "2027-01-11",
+      "notes": "規約同意チェック→「クイズに答えて応募する」からフォームへ",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "shio-cookingsalt50",
+      "title": "塩事業センター クッキングソルト50周年記念クイズ",
+      "url": "https://www.prkcps.com/cookingsalt50th/entry",
+      "organizer": "公益財団法人塩事業センター",
+      "prize": "ビッグクッション / QUOカード5,000円分",
+      "deadline": "2027-01-13",
+      "notes": "直接応募フォーム（4択クイズ＋コース選択＋応募者情報）",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-0f15334dbb",
+      "title": "エーツーケア株式会社 東京宝塚劇場 月組貸切公演 A席・B席を400名様にプレゼント！",
+      "url": "https://www.a2ry.com/",
+      "organizer": "エーツーケア株式会社",
+      "prize": "東京宝塚劇場 月組貸切公演 A席・B席（400名）",
+      "deadline": "2027-01-15",
+      "notes": "クイズ・キーワード / 応募フォーム(普通)",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-b6a6c17c69",
+      "title": "マースジャパン ニュートロ 100周年アソートセットを200名様にプレゼント！",
+      "url": "https://nutro.jp/pages/nutro-sosenkyo",
+      "organizer": "マースジャパン",
+      "prize": "ニュートロ 100周年アソートセット（200名）",
+      "deadline": "2027-01-15",
+      "notes": "抽選で当たる / アンケート(簡単)",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "softbank-quiz-2026",
+      "title": "ソフトバンク 株クイズチャレンジ 第1弾",
+      "url": "https://www.softbank.jp/corp/special/shareholders/equity-story/quiz/",
+      "organizer": "ソフトバンク",
+      "prize": "モスバーガー デジタルギフト（第1・2弾計3,000名）",
+      "deadline": "2027-01-31",
+      "notes": "どなたでも応募可。動画視聴＋クイズ全4問後に応募フォーム",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-0dff909c1c",
+      "title": "ニッポン放送 第50回 日本アカデミー賞 オールナイトニッポン話題賞",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSePDG8Q5rh9BMjP7NGQgn7adtXGJEv7axIARdCeaILP9fXr6g/viewform",
+      "organizer": "ニッポン放送",
+      "prize": "",
+      "deadline": "2027-01-31",
+      "notes": "アンケートに答えて応募 / 詳細: https://www.1242.com/academy/",
+      "status": "pending",
+      "applied_at": ""
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+name: Scout Open Sweepstakes
+
+on:
+  schedule:
+    # Daily at 07:00 JST (22:00 UTC previous day)
+    - cron: '0 22 * * *'
+  workflow_dispatch:
+    inputs:
+      limit_per_source:
+        description: 'Max detail pages to inspect per source'
+        required: false
+        default: '12'
+
+permissions:
+  contents: write
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run unit tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Scout active open Web-form sweepstakes
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: |
+          python3 scout.py \
+            --output feed/campaigns.json \
+            --seed feed/campaigns.json \
+            --limit-per-source "${{ inputs.limit_per_source || '12' }}"
+
+      - name: Commit updated feed if changed
+        run: |
+          if git diff --quiet feed/campaigns.json && [ -z "$(git status --porcelain feed/campaigns.json)" ]; then
+            echo "No changes to feed/campaigns.json"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feed/campaigns.json
+          git commit -m "chore: update sweepstakes feed"
+          git push
