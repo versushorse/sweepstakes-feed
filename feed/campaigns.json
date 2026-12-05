@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:37:17+09:00",
+  "updated_at": "2026-12-06T08:43:01+09:00",
   "sources_used": [
     "atari-ba",
     "kensho-everyday",
@@ -9,6 +9,7 @@
     "appare",
     "lucky",
     "press-rss",
+    "gemini-free",
     "gemini"
   ],
   "campaigns": [
@@ -449,6 +450,17 @@
       "prize": "純せっけん洗顔固形タイプ 80g（5名様）",
       "deadline": "2026-12-31",
       "notes": "知っておどろき！しゃぼん玉石けんクイズ 正解者の中から抽選でプレゼントします 賞品：純せっけん洗顔固形タイプ 80g 5名様 ※クイズは、ページの下方にあります",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-52f2266d2b",
+      "title": "ミニクラフト 図書カード5000円分",
+      "url": "https://minicraft.la.coocan.jp/present.htm",
+      "organizer": "ミニクラフト",
+      "prize": "図書カード5000円分（5名様）",
+      "deadline": "2026-12-31",
+      "notes": "ミニクラフトでは図書カード五千円分を抽選で五名様にプレゼント",
       "status": "pending",
       "applied_at": ""
     },
