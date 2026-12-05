@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T23:11:17+09:00",
+  "updated_at": "2026-12-06T08:04:02+09:00",
   "sources_used": [
     "atari-ba",
     "kensho-everyday",
@@ -16,6 +16,17 @@
       "prize": "新潟県産ル レクチエ 2kg（5名）",
       "deadline": "2026-12-06",
       "notes": "直接応募フォーム。アンケート回答あり（告知: https://www.zennoh.or.jp/nt/news/2026/111669.html ）",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-81d9339daa",
+      "title": "アソビュー 太秦映画村『太秦江戸酒場 〜雪夜の宴〜』ペア入場券を75名様にプレゼント！",
+      "url": "https://www.asoview.com/note/8205/",
+      "organizer": "アソビュー",
+      "prize": "太秦映画村『太秦江戸酒場 〜雪夜の宴〜』ペア入場券（75名）",
+      "deadline": "2026-12-06",
+      "notes": "抽選で当たる / アンケート(簡単)",
       "status": "pending",
       "applied_at": ""
     },
@@ -60,6 +71,17 @@
       "prize": "ピルクル 65ml×8本（1,000名）",
       "deadline": "2026-12-09",
       "notes": "17:00締切・直接応募フォーム（アンケート任意・大量当選枠 / 詳細: https://www.pilkul.jp/aginglife/campaign/ ）",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-278dd35823",
+      "title": "日本テクノ 入門書「イチから学ぼうデンキのキホン」を31名様にプレゼント！",
+      "url": "https://recruit.n-techno.co.jp/cp_no86.html",
+      "organizer": "日本テクノ",
+      "prize": "入門書「イチから学ぼうデンキのキホン」（31名）",
+      "deadline": "2026-12-11",
+      "notes": "クイズ・キーワード / 応募フォーム(普通)",
       "status": "pending",
       "applied_at": ""
     },
@@ -115,6 +137,17 @@
       "prize": "JAPAN TEA SHIZUOKA オリジナルトートバッグ（5名様）",
       "deadline": "2026-12-15",
       "notes": "アンケートに答えて応募",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-ad4dd93e22",
+      "title": "BMW 「TOKYO AUTO SALON 2027」特別入場券を150名様にプレゼント！",
+      "url": "https://www.bmw.co.jp/ja/campaign/tokyo-auto-salon-campaign-2027.html",
+      "organizer": "BMW",
+      "prize": "「TOKYO AUTO SALON 2027」特別入場券（150名）",
+      "deadline": "2026-12-20",
+      "notes": "抽選で当たる / アンケート(普通)",
       "status": "pending",
       "applied_at": ""
     },
@@ -181,6 +214,17 @@
       "prize": "",
       "deadline": "2027-01-05",
       "notes": "アンケートに答えて応募",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-3df3c9c445",
+      "title": "福島県トップブランド米を60名様にプレゼント！",
+      "url": "https://www.pref.fukushima.lg.jp/sec/36005b/campaign01.html",
+      "organizer": "福島県",
+      "prize": "福島県トップブランド米（60名）",
+      "deadline": "2027-01-05",
+      "notes": "クイズ・キーワード / 応募フォーム(普通)",
       "status": "pending",
       "applied_at": ""
     },
@@ -258,6 +302,17 @@
       "prize": "",
       "deadline": "2027-01-31",
       "notes": "アンケートに答えて応募 / 詳細: https://www.1242.com/academy/",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-fe1751e7d6",
+      "title": "東京新聞 JTBトラベルギフト3万円分や、北海道 焼鮭・いくらセットを合計60名様にプレゼント！",
+      "url": "https://www.tokyo-np.co.jp/koudoku/2026huyu",
+      "organizer": "東京新聞",
+      "prize": "JTBトラベルギフト3万円分 1名様（60名）",
+      "deadline": "2027-01-31",
+      "notes": "クイズ・キーワード / アンケート(普通)",
       "status": "pending",
       "applied_at": ""
     }
