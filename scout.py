@@ -859,6 +859,8 @@ def parse_gemini_candidates(response_json: dict[str, Any]) -> list[dict[str, Any
     for cand in response_json.get("candidates", []):
         content = cand.get("content") or {}
         for part in content.get("parts") or []:
+            if not isinstance(part, dict) or part.get("thought") is True:
+                continue
             t = part.get("text")
             if isinstance(t, str) and t.strip():
                 text_parts.append(t)
@@ -912,7 +914,11 @@ def collect_via_gemini(today: datetime.date) -> list[dict[str, Any]]:
         return []
 
     env_model = os.environ.get("GEMINI_MODEL", "").strip()
-    models = [env_model] if env_model else ["gemini-2.5-flash", "gemini-3-flash-preview", "gemini-2.5-flash-lite"]
+    models = (
+        [env_model]
+        if env_model
+        else ["gemini-3.5-flash-lite", "gemini-4-hydrogen", "gemini-3.8-flash"]
+    )
 
     prompt = (
         f"今日の日付は {today.isoformat()} (日本時間) です。\n"
