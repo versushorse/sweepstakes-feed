@@ -1,11 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:17:43+09:00",
+  "updated_at": "2026-12-06T08:37:17+09:00",
   "sources_used": [
     "atari-ba",
     "kensho-everyday",
     "ken-kaku",
     "ke-ma",
+    "appare",
+    "lucky",
+    "press-rss",
     "gemini"
   ],
   "campaigns": [
@@ -32,6 +35,17 @@
       "applied_at": ""
     },
     {
+      "id": "auto-ae70a66939",
+      "title": "山星屋 お菓子と、わたし モントワールのおつまみお菓子12品詰合せ(20名様)",
+      "url": "https://okashi-to-watashi.jp/post/2766",
+      "organizer": "山星屋 お菓子と、わたし",
+      "prize": "モントワールのおつまみお菓子12品詰合せ(20名様)",
+      "deadline": "2026-12-06",
+      "notes": "モントワールのおつまみお菓子12品詰合せを、 抽選で20名様へプレゼント！",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "ibaraki-624",
       "title": "茨城県「茨城をたべよう」第624回プレゼント企画",
       "url": "https://ibaraki-shokusai.net/present",
@@ -50,6 +64,17 @@
       "prize": "１等：アラジン グラファイト グリル&トースター（フラッグシップモデル）、2等：プレート、3等：トートバッグ（610 名様）",
       "deadline": "2026-12-07",
       "notes": "応募方法: Web / 応募規約に同意の上、アンケートに回答して応募 / 購入不要",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-b8ec5afba8",
+      "title": "ＪＡ全農長野「僕らはおいしい応援団」 お米加工品詰め合わせセット(5名様)",
+      "url": "https://oishii.iijan.or.jp/present",
+      "organizer": "ＪＡ全農長野「僕らはおいしい応援団」",
+      "prize": "お米加工品詰め合わせセット(5名様)",
+      "deadline": "2026-12-08",
+      "notes": "長野県のおいしい！プレゼント / JA大北農産物直売所「ええっこの里」の「お米加工品詰め合わせセット」を5名様にプレゼント！",
       "status": "pending",
       "applied_at": ""
     },
@@ -98,6 +123,17 @@
       "applied_at": ""
     },
     {
+      "id": "auto-0579b39d5e",
+      "title": "京阪神エルマガジン社 映画『ビリーと魔法のはじまり』オリジナルステーショナリーセット",
+      "url": "https://www.lmaga.jp/present/1125270/",
+      "organizer": "京阪神エルマガジン社",
+      "prize": "映画『ビリーと魔法のはじまり』オリジナルステーショナリーセット（2名様）",
+      "deadline": "2026-12-13",
+      "notes": "映画『ビリーと魔法のはじまり』は2026年12月4日全国劇場公開。これを記念し、オリジナルステーショナリーセットを2名様にプレゼント。",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-0083d1864a",
       "title": "【第二弾】衛星劇場×イッツコム 月イチ歌舞伎チケットプレゼントキャンペーン",
       "url": "https://www.itscom.co.jp/cp/2026/eisei-cinemakabuki02.html",
@@ -105,6 +141,17 @@
       "prize": "",
       "deadline": "2026-12-14",
       "notes": "アンケートに答えて応募",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-d2a37973fd",
+      "title": "特選街web 辻利 抹茶ミルク』『辻利 抹茶ミルク お濃い茶仕立て』セット",
+      "url": "https://tokusengai.com/_ct/17716587",
+      "organizer": "特選街web",
+      "prize": "辻利 抹茶ミルク』『辻利 抹茶ミルク お濃い茶仕立て』セット（3名様）",
+      "deadline": "2026-12-14",
+      "notes": "片岡物産『辻利 抹茶ミルク』と『辻利 抹茶ミルク お濃い茶仕立て』のセットを、抽選で3名様にプレゼント",
       "status": "pending",
       "applied_at": ""
     },
@@ -120,6 +167,17 @@
       "applied_at": ""
     },
     {
+      "id": "auto-73525d977b",
+      "title": "キャスティング ダイワ シーバスフラットX 100M",
+      "url": "https://castingnet.jp/present/top.php",
+      "organizer": "キャスティング",
+      "prize": "ダイワ シーバスフラットX 100M（1名様）",
+      "deadline": "2026-12-15",
+      "notes": "12月前半のキャスクイズは正解者の中から抽選で1名様に【ダイワ】シーバスフラットX 100M が当たります！ ※キャスティング倶楽部会員登録・ログイン必要",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-56bb8b4292",
       "title": "埼玉県 彩の国だより クイズ＆プレゼント",
       "url": "https://www.pref.saitama.lg.jp/a0314/sainokuni/sainokuni-kensei-202612p12.html",
@@ -127,6 +185,17 @@
       "prize": "COEDO瓶6本入りテイスティングセット（5名様）",
       "deadline": "2026-12-15",
       "notes": "クイズに答えて応募",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-ae0ec61e35",
+      "title": "特選街web パナソニック セラミックファンヒーター DS-FB500",
+      "url": "https://tokusengai.com/_ct/17716705",
+      "organizer": "特選街web",
+      "prize": "パナソニック セラミックファンヒーター DS-FB500（2名様）",
+      "deadline": "2026-12-15",
+      "notes": "コンパクトで手軽なスポット暖房、パナソニックの「セラミックファンヒーター(DS-FB500)」を抽選で2名様にプレゼント",
       "status": "pending",
       "applied_at": ""
     },
@@ -142,6 +211,17 @@
       "applied_at": ""
     },
     {
+      "id": "auto-a34bedb28d",
+      "title": "東京中央ネット 日本橋美人商品やクッキー、羊羹、フライパン、枕など(合計17名様)",
+      "url": "https://www.web.tokyochuo.net/blank-10",
+      "organizer": "東京中央ネット",
+      "prize": "日本橋美人商品やクッキー、羊羹、フライパン、枕など(合計17名様)",
+      "deadline": "2026-12-19",
+      "notes": "中央区ブランドプレゼント / 日本橋美人商品やクッキー、羊羹、フライパン、枕など、中央区内の豊富な企業商品などを「中央区ブランド」として、毎月ご提供しています。",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-ad4dd93e22",
       "title": "BMW 「TOKYO AUTO SALON 2027」特別入場券を150名様にプレゼント！",
       "url": "https://www.bmw.co.jp/ja/campaign/tokyo-auto-salon-campaign-2027.html",
@@ -149,6 +229,72 @@
       "prize": "「TOKYO AUTO SALON 2027」特別入場券（150名）",
       "deadline": "2026-12-20",
       "notes": "抽選で当たる / アンケート(普通)",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-c7064a2afb",
+      "title": "JA全農あきた 稲庭城下うどん 化粧紙箱 160g×6袋 麵つゆ付(5名様)",
+      "url": "https://form.ja-group.or.jp/ja0243/quiz",
+      "organizer": "JA全農あきた",
+      "prize": "稲庭城下うどん 化粧紙箱 160g×6袋 麵つゆ付(5名様)",
+      "deadline": "2026-12-20",
+      "notes": "今月のクイズ / 今月は「稲庭城下うどん 化粧紙箱 160g×6袋 麵つゆ付」を正解者の中から５名様にプレゼントします！",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-eaae12ad8c",
+      "title": "WonderFox Soft, Inc. RecoveryFox AI 30日間ライセンス",
+      "url": "https://www.wonderfox.jp/giveaway/giveaway-ends-on-20261220.html?appare=",
+      "organizer": "WonderFox Soft, Inc.",
+      "prize": "RecoveryFox AI 30日間ライセンス",
+      "deadline": "2026-12-20",
+      "notes": "メールアドレスを登録するだけで、データ復元ソフト「RecoveryFox AI」の30日間ライセンスを無料ゲットできます。期間切れた後、自動更新・自動請求はありません。",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-033e190eaa",
+      "title": "でん六 56gピーナッツチョコ",
+      "url": "https://www.denroku.co.jp/present_info/",
+      "organizer": "でん六",
+      "prize": "56gピーナッツチョコ（20名様）",
+      "deadline": "2026-12-20",
+      "notes": "12月のプレゼント 抽選で20名様にプレゼント！！ 賞品：56gピーナッツチョコ まろやかな甘さのチョコレートに煎りたてピーナッツがたっぷり入った、でん六の定番商品！ピーナッツの香ばしさと程よい甘さが後引く美味しさです。",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-1a789e58ca",
+      "title": "菊池地域農業協同組合 JA菊池 「和王」ロースすきやき用(2名様)",
+      "url": "https://jakikuchi.jp/178562.html",
+      "organizer": "菊池地域農業協同組合 JA菊池",
+      "prize": "「和王」ロースすきやき用(2名様)",
+      "deadline": "2026-12-20",
+      "notes": "12月のプレゼントクイズ / サンタさんが落としたプレゼントを探そう！企画 / JA菊池のホームページのどこかに、サンタさんが落としたプレゼントを見つけてキーワードを探そう！",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-bb9322526b",
+      "title": "鎌倉花寺巡り 腕輪念珠・花好み・初日の出",
+      "url": "https://www.kamakura.kogeisha.com/left/present.html",
+      "organizer": "鎌倉花寺巡り",
+      "prize": "腕輪念珠・花好み・初日の出（12名様）",
+      "deadline": "2026-12-20",
+      "notes": "今月のプレゼントは腕輪念珠・花好み・初日の出開運招福の一年を祈念して、この腕輪念珠を手首に飾り、お正月をお迎えください。貴石は天然水晶・瑪瑙・虎目石などの豪華な仕立て。PC/チェコグラス仕立ては色が美しく透明感のあるアクリル玉とチェコグラスの構成です。貴石仕立て2名様・PC/チェコグラス仕立て10名※締切は2026年12月20日です",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-085ed5bc01",
+      "title": "北電子 【777名】ジャグラー30周年記念プレミアムカード",
+      "url": "https://www.kitadenshi.co.jp/fun/quest/juggler30th/",
+      "organizer": "北電子",
+      "prize": "【777名】ジャグラー30周年記念プレミアムカード（777名様）",
+      "deadline": "2026-12-21",
+      "notes": "ジャグラー30周年記念プレミアムカード プレゼントキャンペーン 抽選で777名様に当たる！ 締切：2026年12月21日(月) AM11:59",
       "status": "pending",
       "applied_at": ""
     },
@@ -164,13 +310,90 @@
       "applied_at": ""
     },
     {
+      "id": "auto-3391fcf798",
+      "title": "第一三共ヘルスケア 健康美塾 ロコベースリペア リップクリーム(10名様)",
+      "url": "https://www.daiichisankyo-hc.co.jp/kenko-bijuku/present/",
+      "organizer": "第一三共ヘルスケア 健康美塾",
+      "prize": "ロコベースリペア リップクリーム(10名様)",
+      "deadline": "2026-12-23",
+      "notes": "今月号のプレゼント / ロコベースリペア リップクリームを10名様にプレゼント。 / ○12月24日17時締切です。",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-851afaf1ac",
+      "title": "マリンフード 北海道 The プレミアムケーキ（フロマージュブリュレ）1箱(300名様)",
+      "url": "https://www.marinfood.co.jp/campaign/monthly/",
+      "organizer": "マリンフード",
+      "prize": "北海道 The プレミアムケーキ（フロマージュブリュレ）1箱(300名様)",
+      "deadline": "2026-12-24",
+      "notes": "12月のプレゼント / 北海道 The プレミアムケーキ（フロマージュブリュレ）1箱を300名様にプレゼント！ / ○メールマガジンが不要の場合はチェックを外してください。",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-3bcd50db6a",
+      "title": "京阪神エルマガジン社 映画『アベンジャーズ／ドゥームズデイ』オリジナルキーホルダー",
+      "url": "https://www.lmaga.jp/present/1125280/",
+      "organizer": "京阪神エルマガジン社",
+      "prize": "映画『アベンジャーズ／ドゥームズデイ』オリジナルキーホルダー（3名様）",
+      "deadline": "2026-12-24",
+      "notes": "『アベンジャーズ／ドゥームズデイ』は2026年12月18日(金)日米同時劇場公開。これを記念し、オリジナルキーホルダーを3名様にプレゼント。",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-b3047c8b15",
+      "title": "PHP研究所 PHPINTERFACE 図書カード500円分(5名様)",
+      "url": "https://www.php.co.jp/news/info/article-40375.php",
+      "organizer": "PHP研究所 PHPINTERFACE",
+      "prize": "図書カード500円分(5名様)",
+      "deadline": "2026-12-25",
+      "notes": "今月のお題は【江戸300藩のうち、あなたが注目している藩は？ / 投稿いただいた方の中から抽選で図書カード500円分を5名様にプレゼントします。",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-bb523e4687",
+      "title": "堺市農業協同組合 ケーキハウス リバージュ堺ふるさとお菓子詰め合わせセット",
+      "url": "https://www.ja-sakai.or.jp/tanken/present/",
+      "organizer": "堺市農業協同組合",
+      "prize": "ケーキハウス リバージュ堺ふるさとお菓子詰め合わせセット（3名様）",
+      "deadline": "2026-12-25",
+      "notes": "A堺市 今月のプレゼントクイズ ケーキハウス リバージュ 堺ふるさとお菓子詰め合わせセット 3名様 当選者発表：2027年1月8日(金)",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-6439e49bf1",
+      "title": "ユンケル QUOカードPay500円分",
+      "url": "https://www.yunker.jp/quiz_cp/",
+      "organizer": "ユンケル",
+      "prize": "QUOカードPay500円分（3名様）",
+      "deadline": "2026-12-28",
+      "notes": "クイズに挑戦して、オリジナルQUOカードPayをゲットしよう！ 応募締切：2026年12月28日(月) 17:00",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-2c0bf0b952",
       "title": "日本ハム プレゼントキャンペーン",
       "url": "https://www.nipponham-furusato.jp/cp/202612_001",
       "organizer": "日本ハム",
-      "prize": "",
+      "prize": "三重県木曽岬町 “チーズハンバーグ デミグラスソース”（5名様）",
       "deadline": "2026-12-28",
       "notes": "アンケートに答えて応募",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-e59786e1d9",
+      "title": "【先着7,500名】メリーズ おむつ 無料サンプル",
+      "url": "https://www.kao.co.jp/merries/cp/samplecp/",
+      "organizer": "メリーズ",
+      "prize": "【先着7,500名】メリーズ おむつ 無料サンプル（7500名様）",
+      "deadline": "2026-12-31",
+      "notes": "メリーズから、先着で毎月合計7,500名様にご希望のおむつサンプルをプレゼント！",
       "status": "pending",
       "applied_at": ""
     },
@@ -186,6 +409,50 @@
       "applied_at": ""
     },
     {
+      "id": "auto-d772f2efaa",
+      "title": "アサヒビール GINON 6缶パックや、吉岡里帆サイン入りタンブラーを合計200名様にプレゼント！",
+      "url": "https://www.asahibeer.co.jp/brand/ginon/cp/261201-261231/",
+      "organizer": "アサヒビール",
+      "prize": "GINON 6缶パック（200名）",
+      "deadline": "2026-12-31",
+      "notes": "抽選で当たる / 応募フォーム(簡単)",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-669f89e312",
+      "title": "ゴルフダイジェスト・オンライン オデッセイ TRTL MAX Square 2 Square パター",
+      "url": "https://www.golfdigest.co.jp/special/discover/sansan/2026/quiz/12/",
+      "organizer": "ゴルフダイジェスト・オンライン",
+      "prize": "オデッセイ TRTL MAX Square 2 Square パター（1名様）",
+      "deadline": "2026-12-31",
+      "notes": "「Sansan ＫＢＣオーガスタゴルフトーナメント２０２６」の開催を記念して、クイズキャンペーンを実施！2026年12月まで毎月出題される異なるクイズとアンケートに回答いただいた方の中から抽選で、最新&人気アイテムをプレゼントいたします。",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-85de8889e3",
+      "title": "サンガリア まろやかココア 190g缶 1ケース(10名様)",
+      "url": "https://sangaria.co.jp/campaign-top/present/",
+      "organizer": "サンガリア",
+      "prize": "まろやかココア 190g缶 1ケース(10名様)",
+      "deadline": "2026-12-31",
+      "notes": "今月のプレゼント / 商品に対するご意見・ご感想をお聞かせください！！ / 抽選で、サンガリア自慢の新商品や時節にあわせたお勧め商品をお一人様につき1ケース、10名様にプレゼント！ / 今月の賞品は「まろやかココア 190g缶」1ケースです。",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-14d8c90c7b",
+      "title": "シャボン玉石けん 純せっけん洗顔固形タイプ 80g",
+      "url": "https://www.shabon.com/shop/",
+      "organizer": "シャボン玉石けん",
+      "prize": "純せっけん洗顔固形タイプ 80g（5名様）",
+      "deadline": "2026-12-31",
+      "notes": "知っておどろき！しゃぼん玉石けんクイズ 正解者の中から抽選でプレゼントします 賞品：純せっけん洗顔固形タイプ 80g 5名様 ※クイズは、ページの下方にあります",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "hakatanoshio-202612",
       "title": "伯方塩業 12月クイズdeプレゼントキャンペーン",
       "url": "https://www.hakatanoshio.co.jp/topics/12%E6%9C%88%E3%82%AF%E3%82%A4%E3%82%BAde%E3%83%97%E3%83%AC%E3%82%BC%E3%83%B3%E3%83%88%E3%82%AD%E3%83%A3%E3%83%B3%E3%83%9A%E3%83%BC%E3%83%B3-2/",
@@ -193,6 +460,72 @@
       "prize": "伯方の塩 バスソルト（10名）",
       "deadline": "2026-12-31",
       "notes": "4択クイズ。「クイズに答える>>」からフォームへ",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-4c71ba041d",
+      "title": "伯方塩業 伯方の塩 バスソルト 瀬戸内海の思い出かんきつイエロー",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSc5LLer7kij0bUrv84_3KP5ngXLzWxOITkMAinhWREskHMOmA/viewform?usp=header",
+      "organizer": "伯方塩業",
+      "prize": "伯方の塩 バスソルト 瀬戸内海の思い出かんきつイエロー（10名様）",
+      "deadline": "2026-12-31",
+      "notes": "12月クイズdeプレゼントキャンペーン「伯方の塩」にまつわるクイズを出題！正解者の中から抽選で、10名様に『伯方の塩 バスソルト』をプレゼント！寒い季節にピッタリな『伯方の塩 バスソルト 瀬戸内海の思い出かんきつイエロー』を賞品としてプレゼント！お風呂好きな方も、バスソルトが気になる方も、皆さまのご応募をお待ちしております♪ / 詳細: https://www.hakatanoshio.co.jp/topics/12%e6%9c%88%e3%82%af%e3%82%a4%e3%82%bade%e3%83%97%e3%83%ac%e3%82%bc%e3%83%b3%e3%83%88%e3%82%ad%e3%83%a3%e3%83%b3%e3%83%9a%e3%83%bc%e3%83%b3-2/",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-97a6788cc3",
+      "title": "全国軽自動車協会連合会 JCBギフトカード1000円分(100名様)",
+      "url": "https://www.zenkeijikyo.or.jp/campaign/2026/quiz/",
+      "organizer": "全国軽自動車協会連合会",
+      "prize": "JCBギフトカード1000円分(100名様)",
+      "deadline": "2026-12-31",
+      "notes": "軽自動車理解促進キャンペーン / 動画視聴後、クイズに応募していただいた方から、抽選で100名様にJCBギフトカード1000円分をプレゼントします。",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-66975fe57b",
+      "title": "岩崎書店 絵本「つぶつぶいちごちゃん」",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSca4aPIKyfTd90Fh2pLJ153-iDp9XAOMwXuTmITJEaWky3fEQ/viewform",
+      "organizer": "岩崎書店",
+      "prize": "絵本「つぶつぶいちごちゃん」（3名様）",
+      "deadline": "2026-12-31",
+      "notes": "2026年12月 HPプレゼント 絵本「つぶつぶいちごちゃん」3名様 当選の発表は、翌月上旬にページにてお知らせいたします / 詳細: https://www.iwasakishoten.co.jp/news/n10706.html",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-f567545623",
+      "title": "福岡県農林水産物ブランド化推進協議会 八女電照菊のブーケ",
+      "url": "https://www.fs-fukuoka.com/enjoy/present",
+      "organizer": "福岡県農林水産物ブランド化推進協議会",
+      "prize": "八女電照菊のブーケ（5名様）",
+      "deadline": "2026-12-31",
+      "notes": "クイズとアンケートに御回答いただき、クイズに正解された方の中から抽選で毎月５名様に「今が旬」の福岡県産農林水産物をプレゼントいたします。今月のプレゼントは、「八女電照菊のブーケ」で、応募期限は12月31日です。",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-a0b33d345f",
+      "title": "長崎県 雲仙あかね豚冷凍ハンバーグ2個入り3袋セット",
+      "url": "https://www.pref.nagasaki.jp/doc/55167.html",
+      "organizer": "長崎県",
+      "prize": "雲仙あかね豚冷凍ハンバーグ2個入り3袋セット（30名様）",
+      "deadline": "2026-12-31",
+      "notes": "「つたえる県ながさき」R8.12月号プレゼント 賞品：雲仙あかね豚冷凍ハンバーグ2個入り3袋セット 30名様 雲仙の豊かな自然の中で、とうもろこしにお米をブレンドしたオリジナルの飼料と雲仙岳のおいしいお水で、丹精込めて育てられた「雲仙あかね豚」は、柔らかな肉質と脂身の甘みが特長です。 ※つたえる県ながさき第128号(令和8年12月号)を見てご応募ください。",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-c5def7626d",
+      "title": "青森県産米需要拡大推進本部 青森県産 青天の霹靂米5kg（3名様）",
+      "url": "https://aomori-komehonbu.gr.jp/aomorimai-campaign/",
+      "organizer": "青森県産米需要拡大推進本部",
+      "prize": "青森県産 青天の霹靂米5kg（3名様）",
+      "deadline": "2026-12-31",
+      "notes": "青森県産米アンケートキャンペーン / アンケートにお答えいただいた方の中から、抽選で毎月3名様に5㎏の「青天の霹靂」をプレゼントいたします。",
       "status": "pending",
       "applied_at": ""
     },
@@ -241,6 +574,28 @@
       "applied_at": ""
     },
     {
+      "id": "auto-d3362f873d",
+      "title": "JOYSOUND サウンドロゴカラオケAWARD開催記念キャンペーン2027",
+      "url": "https://www.joysound.com/web/s/campaign/1634",
+      "organizer": "JOYSOUND",
+      "prize": "Amazonギフトカード 1,000円分（50名様）",
+      "deadline": "2027-01-11",
+      "notes": "ログインし、課題曲を歌って応募",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-f95677d2bc",
+      "title": "カラオケまねきねこコシダカ 47都道府県 選べる宿 豪華ペア宿泊を47名様にプレゼント！",
+      "url": "https://www.karaokemanekineko.jp/service/47-thank-you/tabikuji/",
+      "organizer": "カラオケまねきねこコシダカ",
+      "prize": "47都道府県 選べる宿 豪華ペア宿泊（47名）",
+      "deadline": "2027-01-11",
+      "notes": "抽選で当たる / その他",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "hisamitsu-feitas-2026",
       "title": "久光製薬 フェイタスZプレミアム 効きめで選ぶ キャンペーン",
       "url": "https://www.hisamitsu.info/feitas/campaign/",
@@ -263,6 +618,17 @@
       "applied_at": ""
     },
     {
+      "id": "auto-0225f3e2b6",
+      "title": "デルタインターナショナル ミニチュアチャーム付きランチバッグや、一週間分のロカボナッツを合計70名様にプレゼント！",
+      "url": "https://www.delta-i.co.jp/special-locabo/",
+      "organizer": "デルタインターナショナル",
+      "prize": "ミニチュアチャーム付きランチバッグ（70名）",
+      "deadline": "2027-01-14",
+      "notes": "抽選で当たる / アンケート(簡単)",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-0f15334dbb",
       "title": "エーツーケア株式会社 東京宝塚劇場 月組貸切公演 A席・B席を400名様にプレゼント！",
       "url": "https://www.a2ry.com/",
@@ -281,6 +647,28 @@
       "prize": "ニュートロ 100周年アソートセット（200名）",
       "deadline": "2027-01-15",
       "notes": "抽選で当たる / アンケート(簡単)",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-0016a45fb3",
+      "title": "関東電気保安協会 giftee Box 1,000円分(50名様)",
+      "url": "https://www.kdh.or.jp/safe/es.html",
+      "organizer": "関東電気保安協会",
+      "prize": "giftee Box 1,000円分(50名様)",
+      "deadline": "2027-01-15",
+      "notes": "電気と保安のプレゼントクイズ / 広報誌「電気と保安」内に掲載されているクイズに答えて、giftee BoxをGET！ / 正解者の中から抽選で50名の方にgiftee Box 1,000円分を贈呈いたします。",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-a30dc00c15",
+      "title": "米寿記念セット（限定非売品）(500名様)純金キャップ付きセメダインＣ(1名様)",
+      "url": "https://form.run/@cemedine-QPg5oslboL0gKRLyKtLY",
+      "organizer": "セメダイン",
+      "prize": "米寿記念セット（限定非売品）(500名様)純金キャップ付きセメダインＣ(1名様)",
+      "deadline": "2027-01-18",
+      "notes": "セメダインC 米寿記念キャンペーン / 1938年（昭和13年）に誕生した「セメダインC」は、2026年に発売88周年、つまり“米寿”を迎えました。 / これを記念し、長年ご愛用いただいているみなさまへの感謝を込めて、「セメダインC 米寿記念キャンペーン」を開催 / 詳細: https://www.cemedine.co.jp/special/corp/campaign/c88.html",
       "status": "pending",
       "applied_at": ""
     },
@@ -314,6 +702,39 @@
       "prize": "JTBトラベルギフト3万円分 1名様（60名）",
       "deadline": "2027-01-31",
       "notes": "クイズ・キーワード / アンケート(普通)",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-1398ce5898",
+      "title": "ミキハウス子育て総研 ホテルウェルシーズン浜名湖「和室大部屋」1泊2日ご宿泊券や、ティファール クックフォーミー タッチを合計206名様にプレゼント！",
+      "url": "https://happy.happy-note.com/present.html",
+      "organizer": "ミキハウス子育て総研",
+      "prize": "芦別温泉スターライトホテル＆おふろcafe星遊館「和洋室」または「和室」1泊2日ご宿泊券 1家族4名様（206名）",
+      "deadline": "2027-02-06",
+      "notes": "抽選で当たる / 応募フォーム(普通)",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-45f461b05f",
+      "title": "アルピコホテルズ 楽しさ・ときめき 冬のキャンペーン",
+      "url": "https://business.form-mailer.jp/lp/26a76f27325710",
+      "organizer": "アルピコホテルズ",
+      "prize": "",
+      "deadline": "2027-03-31",
+      "notes": "公式サイトから予約＆宿泊して応募",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-7d5e2360b0",
+      "title": "ホテルグリーンプラザ上越 🚗BYD SEALION 6",
+      "url": "https://jkokusai.co.jp/pickup/specialpresent/",
+      "organizer": "ホテルグリーンプラザ上越",
+      "prize": "🚗BYD SEALION 6（1名様）",
+      "deadline": "2027-04-04",
+      "notes": "ホテル45周年特別企画！日頃よりご愛顧いただいているすべてのお客様に感謝を込めて、なんと！抽選で１名様に車が当たる豪華プレゼントキャンペーンを開催！【賞品について】車種：BYD SEALION6/グレードFWD/色ストーングレー/走行距離17,000km ※賞品となる車両は、BYD Auto Japan株式会社（BAJ）の社有車として主に移動用に使用され、また広報車としてメディアへの貸出し等に使用された中古車であり、新車ではありません。締切：2027年4月4日(日) 17:00",
       "status": "pending",
       "applied_at": ""
     }
