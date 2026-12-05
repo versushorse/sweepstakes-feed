@@ -1,11 +1,12 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:04:02+09:00",
+  "updated_at": "2026-12-06T08:17:43+09:00",
   "sources_used": [
     "atari-ba",
     "kensho-everyday",
     "ken-kaku",
-    "ke-ma"
+    "ke-ma",
+    "gemini"
   ],
   "campaigns": [
     {
