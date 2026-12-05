@@ -397,6 +397,40 @@ class ExpandedScoutTests(unittest.TestCase):
         self.assertEqual(ai_dossiers[0]["url"], "https://campaign.example.jp/present")
         self.assertEqual(ai_dossiers[0]["source"], "appare-review")
 
+    def test_collect_press_dossiers_extracts_outgoing_links(self):
+        ref = _datetime.date(2026, 12, 5)
+        rdf_doc = """<?xml version="1.0" encoding="UTF-8" ?>
+        <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://purl.org/rss/1.0/">
+          <item>
+            <title>クイズに答えてギフト券プレゼントキャンペーン</title>
+            <link>https://prtimes.jp/main/html/rd/p/000000001.000000001.html</link>
+            <description>クイズ応募で景品が当たる</description>
+          </item>
+        </rdf:RDF>
+        """
+        article_html = """
+        <main>
+          <p>クイズに答えてWeb応募フォームから応募できます。</p>
+          <a href="https://x.com/example">X</a>
+          <a href="https://www.lucky.jp/rdou.php?oid=1">Portal</a>
+          <a href="https://tayori.com/form/press123">応募フォーム</a>
+        </main>
+        """
+
+        def _fake_fetch(url, max_bytes=250_000, timeout=10.0, retries=1):
+            if "prtimes.jp/index.rdf" in url:
+                return 200, url, rdf_doc
+            if "prtimes.jp/main/html" in url:
+                return 200, url, article_html
+            return 200, url, "<rss><channel></channel></rss>"
+
+        with _mock.patch.object(scout, "_fetch_http", side_effect=_fake_fetch):
+            with _mock.patch("time.sleep"):
+                dossiers = scout.collect_press_dossiers(ref, limit=5)
+
+        self.assertEqual(len(dossiers), 1)
+        self.assertEqual(dossiers[0]["outgoing_links"], ["https://tayori.com/form/press123"])
+
 
 if __name__ == "__main__":
     unittest.main()

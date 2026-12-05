@@ -1484,7 +1484,8 @@ def collect_press_dossiers(today: datetime.date, limit: int = 10) -> list[dict[s
             p_out = urllib.parse.urlparse(cu)
             host = p_out.netloc.lower().split(":")[0]
             path_l = p_out.path.lower()
-            if not host or any(_host_matches(host, d) for d in _NON_FORM_EXT_DOMAINS + _BLOCKED_HOSTS):
+            excluded_domains = set(_NON_FORM_EXT_DOMAINS) | _BLOCKED_HOSTS
+            if not host or any(_host_matches(host, d) for d in excluded_domains):
                 continue
             if path_l.endswith((".jpg", ".jpeg", ".png", ".gif", ".webp", ".svg", ".css", ".js", ".ico")):
                 continue
