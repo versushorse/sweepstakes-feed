@@ -431,6 +431,90 @@ class ExpandedScoutTests(unittest.TestCase):
         self.assertEqual(len(dossiers), 1)
         self.assertEqual(dossiers[0]["outgoing_links"], ["https://tayori.com/form/press123"])
 
+    def test_sns_and_hybrid_channel_filtering_and_parsers(self):
+        ref = _datetime.date(2026, 12, 5)
+        ok_x, ch_x, _ = scout.is_eligible_sns_or_hybrid_campaign(
+            "公式Xキャンペーン", "https://x.com/brand/status/12345", "フォロー＆リポスト", deadline="2026-12-30", today=ref
+        )
+        self.assertTrue(ok_x)
+        self.assertEqual(ch_x, "x")
+
+        ok_ig, ch_ig, _ = scout.is_eligible_sns_or_hybrid_campaign(
+            "インスタキャンペーン", "https://www.instagram.com/p/C123abc/", "Webフォーム誘導あり", deadline="2026-12-30", today=ref
+        )
+        self.assertTrue(ok_ig)
+        self.assertEqual(ch_ig, "instagram")
+
+        ok_web_ig, ch_web_ig, _ = scout.is_eligible_sns_or_hybrid_campaign(
+            "インスタフォローで抽選", "https://brand.example.jp/insta-cp", "公式InstagramをフォローしてWeb応募", source_hint="instagram", today=ref
+        )
+        self.assertTrue(ok_web_ig)
+        self.assertEqual(ch_web_ig, "web_insta")
+
+        for bad_title, bad_url, bad_desc in [
+            ("トップURLのみ", "https://x.com/", "フォロー"),
+            ("LINE限定", "https://brand.example.jp/line", "LINE友だち追加で応募"),
+            ("レシート応募", "https://x.com/brand/status/99", "レシート撮影"),
+            ("アフィリエイト", "https://px.a8.net/svt/ejp", "フォロー"),
+        ]:
+            ok_bad, _, _ = scout.is_eligible_sns_or_hybrid_campaign(bad_title, bad_url, bad_desc, today=ref)
+            self.assertFalse(ok_bad, f"Should reject {bad_title}")
+
+        # Portal parsers with allow_sns=True
+        atari_sns_html = """
+        <main>
+          <h1>公式Xリポスト祭り</h1>
+          <div>サンプル飲料</div>
+          <div>締切</div><div>12月29日 (火)</div>
+          <div>X</div>
+          <div>賞品</div><div>QUOカード 1000円</div>
+          <div>応募条件</div><div>公式Xをフォロー＆リポスト</div>
+          <a href="https://x.com/sample/status/987654">詳細を確認する</a>
+          応募ページは主催企業の外部サイトへ移動します
+        </main>
+        """
+        parsed_a = scout.parse_atari_ba_detail(atari_sns_html, today=ref, allow_sns=True)
+        self.assertIsNotNone(parsed_a)
+        assert parsed_a is not None
+        self.assertEqual(parsed_a["channel"], "x")
+        self.assertEqual(parsed_a["url"], "https://x.com/sample/status/987654")
+
+        ke_ig_web_html = """
+        <article>
+          <h2>インスタ限定Web応募</h2>
+          <p>企業名：</p><p>美容コスメ社</p>
+          <a href="https://cosme.example.jp/form/">この懸賞に応募する</a>
+          <p class="time-limit">2026年12月25日</p>
+        </article>
+        """
+        parsed_e = scout.parse_kensho_everyday_detail(
+            ke_ig_web_html, rss_title="コスメ社キャンペーン", today=ref, allow_sns=True, source_hint="instagram"
+        )
+        self.assertIsNotNone(parsed_e)
+        assert parsed_e is not None
+        self.assertEqual(parsed_e["channel"], "web_insta")
+
+        # verify_campaign_url validates direct X/Instagram links cleanly and rejects bare domain root
+        v_ok = scout.verify_campaign_url({"title": "X", "url": "https://x.com/brand/status/1", "channel": "x"})
+        self.assertIsNotNone(v_ok)
+        self.assertEqual(v_ok["channel"], "x")
+        self.assertIsNone(scout.verify_campaign_url({"title": "X root", "url": "https://x.com/", "channel": "x"}))
+
+        # build_feed preserves channel and balances Web + SNS slots under max_items
+        web_cands = [
+            {"title": f"Web {i}", "url": f"https://web{i}.example.jp/cp", "deadline": "2026-12-20", "channel": "web"}
+            for i in range(8)
+        ]
+        sns_cands = [
+            {"title": f"SNS {i}", "url": f"https://x.com/user/status/{100 + i}", "deadline": "2026-12-10", "channel": "x"}
+            for i in range(8)
+        ]
+        feed = scout.build_feed([], sns_cands + web_cands, ["test"], today=ref, max_items=9, skip_verify=True)
+        chs = [c["channel"] for c in feed["campaigns"]]
+        self.assertEqual(len(chs), 9)
+        self.assertEqual(chs.count("web"), 6)
+        self.assertEqual(chs.count("x"), 3)
+
 
 if __name__ == "__main__":
     unittest.main()

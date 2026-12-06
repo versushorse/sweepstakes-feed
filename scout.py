@@ -30,7 +30,7 @@ USER_AGENT = "FormAutofillHelperScout/1.0 (+https://github.com/versushorse/sweep
 REQUEST_TIMEOUT = 10.0
 FETCH_SLEEP_SECONDS = 0.3
 MAX_FETCH_BYTES = 250_000
-MAX_FEED_ITEMS = 80
+MAX_FEED_ITEMS = 120
 
 _FULLWIDTH_DIGITS = str.maketrans("０１２３４５６７８９", "0123456789")
 
@@ -85,6 +85,19 @@ _BLOCKED_HOSTS = {
     "ken-kaku.com",
     "lucky.jp",
 }
+
+_SNS_DIRECT_HOSTS = {"x.com", "twitter.com", "instagram.com"}
+_NON_X_INSTA_SNS_HOSTS = {
+    "line.me",
+    "lin.ee",
+    "liff.line.me",
+    "tiktok.com",
+    "facebook.com",
+    "fb.com",
+    "youtube.com",
+    "youtu.be",
+}
+_AFFILIATE_PORTAL_HOSTS = _BLOCKED_HOSTS - _SNS_DIRECT_HOSTS
 
 _CLOSED_PURCHASE_KEYWORDS = (
     "クローズド",
@@ -355,6 +368,110 @@ def is_eligible_open_web_campaign(
     return True, ""
 
 
+_VALID_CHANNELS = {"web", "web_x", "web_insta", "x", "instagram"}
+
+
+def infer_channel(
+    url: str,
+    title: str = "",
+    notes: str = "",
+    source_hint: str = "",
+    explicit_channel: str = "",
+) -> str:
+    """Classify campaign channel as one of: web, web_x, web_insta, x, instagram."""
+    exp = (explicit_channel or "").strip().lower()
+    if exp in _VALID_CHANNELS:
+        return exp
+
+    parsed = urllib.parse.urlparse(clean_url(url))
+    host = parsed.netloc.lower().split(":")[0]
+    if _host_matches(host, "x.com") or _host_matches(host, "twitter.com"):
+        return "x"
+    if _host_matches(host, "instagram.com"):
+        return "instagram"
+
+    hint = (source_hint or "").strip().lower()
+    if hint == "instagram":
+        return "web_insta"
+    if hint == "x":
+        return "web_x"
+
+    text = _normalize_digits(f"{title} {notes}").lower()
+    if "instagram" in text or "インスタ" in text:
+        return "web_insta" if ("sns" in text or "フォロー" in text or "応募方法:" in text) else "web"
+    if any(kw in text for kw in ("x懸賞", "xキャンペーン", "twitter", "リポスト", "公式x")):
+        return "web_x" if ("sns" in text or "フォロー" in text or "応募方法:" in text) else "web"
+    return "web"
+
+
+def is_eligible_sns_or_hybrid_campaign(
+    title: str,
+    url: str,
+    description: str,
+    categories: list[str] | None = None,
+    deadline: str = "",
+    today: datetime.date | None = None,
+    source_hint: str = "",
+) -> tuple[bool, str, str]:
+    """Validate X, Instagram, or SNS-linked Web campaigns without allowing purchase/affiliate/LINE-only items."""
+    ref = today or today_jst()
+    cleaned_url = clean_url(url)
+    parsed = urllib.parse.urlparse(cleaned_url)
+    if parsed.scheme.lower() not in {"http", "https"} or not parsed.netloc:
+        return False, "", "無効なURL形式"
+    if not (title or "").strip():
+        return False, "", "タイトル空"
+
+    host = parsed.netloc.lower().split(":")[0]
+    for blocked in _AFFILIATE_PORTAL_HOSTS:
+        if _host_matches(host, blocked):
+            return False, "", f"対象外ホスト ({host})"
+
+    if any(_host_matches(host, s) for s in _SNS_DIRECT_HOSTS) and not parsed.path.strip("/"):
+        return False, "", "SNSトップURL除外"
+
+    if deadline and is_expired(deadline, ref):
+        return False, "", f"締切切れ ({deadline})"
+
+    cat_list = [c.strip() for c in (categories or []) if c and c.strip()]
+    combined = _normalize_digits(f"{title} {description} {' '.join(cat_list)}")
+    combined_low = combined.lower()
+
+    for kw in _CLOSED_PURCHASE_KEYWORDS:
+        if kw in combined:
+            return False, "", f"クローズド・購入条件 ({kw})"
+    for kw in _REGISTRATION_APP_KEYWORDS:
+        if kw in combined:
+            return False, "", f"会員登録/アプリ限定除外 ({kw})"
+    for kw in _POSTCARD_ONLY_KEYWORDS:
+        if kw in combined:
+            return False, "", f"ハガキ限定除外 ({kw})"
+    for kw in _CONTEST_KEYWORDS:
+        if kw in combined:
+            return False, "", f"投稿コンテスト除外 ({kw})"
+
+    line_only = any(kw in combined for kw in ("LINE懸賞", "LINEで応募", "LINE友だち", "TikTok"))
+    mentions_xi = any(
+        k in combined_low for k in ("instagram", "インスタ", "twitter", "リポスト", "x懸賞", "x応募", "公式x")
+    )
+    if line_only and not any(_host_matches(host, s) for s in _SNS_DIRECT_HOSTS) and not mentions_xi:
+        return False, "", "LINE/TikTok限定除外"
+
+    if _host_matches(host, "x.com") or _host_matches(host, "twitter.com"):
+        return True, "x", ""
+    if _host_matches(host, "instagram.com"):
+        return True, "instagram", ""
+
+    hint = (source_hint or "").strip().lower()
+    if hint == "instagram" or "instagram" in combined_low or "インスタ" in combined_low:
+        return True, "web_insta", ""
+    if hint == "x" or any(
+        k in combined_low for k in ("twitter", "x懸賞", "xキャンペーン", "リポスト", "公式x")
+    ):
+        return True, "web_x", ""
+    return True, "web", ""
+
+
 def _decode_bytes(raw: bytes, header_charset: str = "") -> str:
     candidates: list[str] = []
     if header_charset:
@@ -419,7 +536,11 @@ def parse_atari_ba_list(html_text: str) -> list[str]:
     return list(dict.fromkeys(links))
 
 
-def parse_atari_ba_detail(html_text: str, today: datetime.date | None = None) -> dict[str, Any] | None:
+def parse_atari_ba_detail(
+    html_text: str,
+    today: datetime.date | None = None,
+    allow_sns: bool = False,
+) -> dict[str, Any] | None:
     ref = today or today_jst()
     main_m = re.search(r"<main[^>]*>(.*?)</main>", html_text, re.S | re.I)
     block = main_m.group(1) if main_m else html_text
@@ -434,11 +555,12 @@ def parse_atari_ba_detail(html_text: str, today: datetime.date | None = None) ->
     m_btn = re.search(r'<a[^>]+href=["\'](https?://(?!atari-ba\.com)[^"\']+)["\'][^>]*>[^<]*詳細を確認する', block, re.S)
     if m_btn:
         url = clean_url(m_btn.group(1))
+    excluded = _AFFILIATE_PORTAL_HOSTS if allow_sns else _BLOCKED_HOSTS
     if not url:
         for cand_url in re.findall(r'href=["\'](https?://(?!atari-ba\.com)[^"\']+)["\']', block):
             cu = clean_url(cand_url)
             host = urllib.parse.urlparse(cu).netloc.lower().split(":")[0]
-            if not any(_host_matches(host, b) for b in _BLOCKED_HOSTS):
+            if not any(_host_matches(host, b) for b in excluded):
                 url = cu
                 break
 
@@ -490,18 +612,35 @@ def parse_atari_ba_detail(html_text: str, today: datetime.date | None = None) ->
                 if tok in {"Web", "X", "Instagram", "LINE", "ハガキ", "アプリ"} and tok not in methods:
                     methods.append(tok)
 
-    if "Web" not in methods:
-        return None
-    if any(m in {"X", "Instagram", "LINE", "ハガキ", "アプリ"} for m in methods) and len(methods) == 1:
-        return None
+    if allow_sns:
+        if not any(m in {"Web", "X", "Instagram"} for m in methods):
+            return None
+        if any(m in {"LINE", "ハガキ", "アプリ"} for m in methods) and not any(
+            m in {"Web", "X", "Instagram"} for m in methods
+        ):
+            return None
+    else:
+        if "Web" not in methods:
+            return None
+        if any(m in {"X", "Instagram", "LINE", "ハガキ", "アプリ"} for m in methods) and len(methods) == 1:
+            return None
 
     prize_full = f"{prize}（{winners}）" if (prize and winners and winners not in prize) else (prize or winners)
     desc_parts = [p for p in [f"応募方法: {'/'.join(methods)}", condition, points] if p]
     description = " / ".join(desc_parts)
 
-    ok, _ = is_eligible_open_web_campaign(title, url, description, deadline=deadline, today=ref)
-    if not ok:
-        return None
+    if allow_sns:
+        hint = "instagram" if "Instagram" in methods else ("x" if "X" in methods else "")
+        ok, channel, _ = is_eligible_sns_or_hybrid_campaign(
+            title, url, description, deadline=deadline, today=ref, source_hint=hint
+        )
+        if not ok:
+            return None
+    else:
+        ok, _ = is_eligible_open_web_campaign(title, url, description, deadline=deadline, today=ref)
+        if not ok:
+            return None
+        channel = "web"
 
     return {
         "title": title,
@@ -510,7 +649,8 @@ def parse_atari_ba_detail(html_text: str, today: datetime.date | None = None) ->
         "prize": prize_full,
         "deadline": deadline,
         "notes": description,
-        "source": "atari-ba",
+        "channel": channel,
+        "source": "atari-ba-sns" if allow_sns else "atari-ba",
     }
 
 
@@ -542,6 +682,30 @@ def collect_atari_ba(today: datetime.date, limit: int = 12) -> list[dict[str, An
     return results
 
 
+def collect_atari_ba_sns(today: datetime.date, limit: int = 10) -> list[dict[str, Any]]:
+    results: list[dict[str, Any]] = []
+    try:
+        _, _, body = _fetch_http("https://atari-ba.com/list/sns")
+        seen_paths = parse_atari_ba_list(body)
+    except Exception:
+        return results
+
+    fetched = 0
+    for rel in seen_paths:
+        if fetched >= limit:
+            break
+        fetched += 1
+        time.sleep(FETCH_SLEEP_SECONDS)
+        try:
+            _, _, det = _fetch_http(f"https://atari-ba.com{rel}")
+            item = parse_atari_ba_detail(det, today=today, allow_sns=True)
+            if item is not None:
+                results.append(item)
+        except Exception:
+            continue
+    return results
+
+
 def parse_kensho_everyday_rss(xml_text: str) -> list[dict[str, Any]]:
     items: list[dict[str, Any]] = []
     try:
@@ -562,6 +726,8 @@ def parse_kensho_everyday_detail(
     html_text: str,
     rss_title: str = "",
     today: datetime.date | None = None,
+    allow_sns: bool = False,
+    source_hint: str = "",
 ) -> dict[str, Any] | None:
     ref = today or today_jst()
 
@@ -599,9 +765,17 @@ def parse_kensho_everyday_detail(
         title = f"{organizer} {campaign_name}"
 
     notes = condition or "Web応募フォーム"
-    ok, _ = is_eligible_open_web_campaign(title, url, f"{rss_title} {notes}", deadline=deadline, today=ref)
-    if not ok:
-        return None
+    if allow_sns:
+        ok, channel, _ = is_eligible_sns_or_hybrid_campaign(
+            title, url, f"{rss_title} {notes}", deadline=deadline, today=ref, source_hint=source_hint
+        )
+        if not ok:
+            return None
+    else:
+        ok, _ = is_eligible_open_web_campaign(title, url, f"{rss_title} {notes}", deadline=deadline, today=ref)
+        if not ok:
+            return None
+        channel = "web"
 
     return {
         "title": title,
@@ -610,7 +784,8 @@ def parse_kensho_everyday_detail(
         "prize": prize,
         "deadline": deadline,
         "notes": notes,
-        "source": "kensho-everyday",
+        "channel": channel,
+        "source": "kensho-everyday-sns" if allow_sns else "kensho-everyday",
     }
 
 
@@ -657,6 +832,64 @@ def collect_kensho_everyday(today: datetime.date, limit: int = 12) -> list[dict[
         try:
             _, _, det = _fetch_http(entry["link"])
             item = parse_kensho_everyday_detail(det, rss_title=title, today=today)
+            if item is not None:
+                results.append(item)
+        except Exception:
+            continue
+    return results
+
+
+def collect_kensho_everyday_sns(today: datetime.date, limit: int = 10) -> list[dict[str, Any]]:
+    feed_specs = [
+        (
+            "x",
+            "https://kensho-everyday.com/archives/category/%E6%87%B8%E8%B3%9E%E6%83%85%E5%A0%B1/%E5%BF%9C%E5%8B%9F%E6%96%B9%E6%B3%95/sns%E6%87%B8%E8%B3%9E/twitter%E6%87%B8%E8%B3%9E/feed/",
+        ),
+        (
+            "instagram",
+            "https://kensho-everyday.com/archives/category/%E6%87%B8%E8%B3%9E%E6%83%85%E5%A0%B1/%E5%BF%9C%E5%8B%9F%E6%96%B9%E6%B3%95/sns%E6%87%B8%E8%B3%9E/instagram%E6%87%B8%E8%B3%9E/feed/",
+        ),
+    ]
+    results: list[dict[str, Any]] = []
+    feed_lists: list[tuple[str, list[dict[str, Any]]]] = []
+    for hint, feed_url in feed_specs:
+        try:
+            _, _, xml_text = _fetch_http(feed_url)
+            feed_lists.append((hint, parse_kensho_everyday_rss(xml_text)))
+        except Exception:
+            continue
+
+    if not feed_lists:
+        return results
+
+    seen_links: set[str] = set()
+    ordered_entries: list[tuple[str, dict[str, Any]]] = []
+    max_len = max(len(lst) for _, lst in feed_lists)
+    for idx in range(max_len):
+        for hint, lst in feed_lists:
+            if idx >= len(lst):
+                continue
+            entry = lst[idx]
+            lkey = canonical_url_key(entry.get("link", ""))
+            if not lkey or lkey in seen_links:
+                continue
+            seen_links.add(lkey)
+            ordered_entries.append((hint, entry))
+
+    fetched = 0
+    for hint, entry in ordered_entries:
+        title = entry["title"]
+        if any(bad in title for bad in ("レシート", "写真投稿", "ハガキ", "LINE")):
+            continue
+        if fetched >= limit:
+            break
+        fetched += 1
+        time.sleep(FETCH_SLEEP_SECONDS)
+        try:
+            _, _, det = _fetch_http(entry["link"])
+            item = parse_kensho_everyday_detail(
+                det, rss_title=title, today=today, allow_sns=True, source_hint=hint
+            )
             if item is not None:
                 results.append(item)
         except Exception:
@@ -824,6 +1057,8 @@ def parse_ke_ma_detail(
     rss_title: str = "",
     categories: list[str] | None = None,
     today: datetime.date | None = None,
+    allow_sns: bool = False,
+    source_hint: str = "",
 ) -> dict[str, Any] | None:
     ref = today or today_jst()
     m_art = re.search(r"<article[^>]*>(.*?)</article>", html_text, re.S | re.I)
@@ -833,11 +1068,12 @@ def parse_ke_ma_detail(
     m_btn = re.search(r'<div[^>]*class=["\'][^"\']*btn-pre[^"\']*["\'][^>]*>\s*<a[^>]+href=["\'](https?://[^"\']+)["\']', art, re.S | re.I)
     if m_btn:
         url = clean_url(m_btn.group(1))
+    excluded = _AFFILIATE_PORTAL_HOSTS if allow_sns else _BLOCKED_HOSTS
     if not url:
         for cand_url in re.findall(r'href=["\'](https?://[^"\']+)["\']', art):
             cu = clean_url(cand_url)
             host = urllib.parse.urlparse(cu).netloc.lower().split(":")[0]
-            if not any(_host_matches(host, b) for b in _BLOCKED_HOSTS) and "fontawesome" not in cu:
+            if not any(_host_matches(host, b) for b in excluded) and "fontawesome" not in cu:
                 url = cu
                 break
 
@@ -861,16 +1097,37 @@ def parse_ke_ma_detail(
     prize_full = f"{prize}（{winners}）" if (prize and winners and winners not in prize) else (prize or winners)
     description = " / ".join(p for p in [method] if p)
 
-    ok, _ = is_eligible_open_web_campaign(
-        title,
-        url,
-        description,
-        categories=categories,
-        deadline=deadline,
-        today=ref,
-    )
-    if not ok:
-        return None
+    if allow_sns:
+        hint = source_hint
+        if not hint:
+            low_ctx = f"{title} {description}".lower()
+            if "instagram" in low_ctx or "インスタ" in low_ctx:
+                hint = "instagram"
+            elif "twitter" in low_ctx or "x(" in low_ctx or "x（" in low_ctx or "x懸賞" in low_ctx or "リポスト" in low_ctx:
+                hint = "x"
+        ok, channel, _ = is_eligible_sns_or_hybrid_campaign(
+            title,
+            url,
+            description,
+            categories=categories,
+            deadline=deadline,
+            today=ref,
+            source_hint=hint,
+        )
+        if not ok:
+            return None
+    else:
+        ok, _ = is_eligible_open_web_campaign(
+            title,
+            url,
+            description,
+            categories=categories,
+            deadline=deadline,
+            today=ref,
+        )
+        if not ok:
+            return None
+        channel = "web"
 
     return {
         "title": title,
@@ -879,7 +1136,8 @@ def parse_ke_ma_detail(
         "prize": prize_full,
         "deadline": deadline,
         "notes": description or "Web応募フォーム",
-        "source": "ke-ma",
+        "channel": channel,
+        "source": "ke-ma-sns" if allow_sns else "ke-ma",
     }
 
 
@@ -946,6 +1204,35 @@ def collect_ke_ma(today: datetime.date, limit: int = 12) -> list[dict[str, Any]]
         except Exception:
             pass
 
+    return results
+
+
+def collect_ke_ma_sns(today: datetime.date, limit: int = 10) -> list[dict[str, Any]]:
+    results: list[dict[str, Any]] = []
+    seen_links: set[str] = set()
+    try:
+        _, _, sns_html = _fetch_http("https://ke-ma.net/sns/")
+    except Exception:
+        return results
+
+    post_links = re.findall(r"https?://ke-ma\.net/\d+/?", sns_html)
+    fetched = 0
+    for link in dict.fromkeys(post_links):
+        lkey = canonical_url_key(link)
+        if not lkey or lkey in seen_links:
+            continue
+        seen_links.add(lkey)
+        if fetched >= limit:
+            break
+        fetched += 1
+        time.sleep(FETCH_SLEEP_SECONDS)
+        try:
+            _, _, det = _fetch_http(link)
+            item = parse_ke_ma_detail(det, rss_title="", categories=None, today=today, allow_sns=True)
+            if item is not None:
+                results.append(item)
+        except Exception:
+            continue
     return results
 
 
@@ -1732,10 +2019,24 @@ def _find_direct_form_link(html_text: str, base_url: str) -> str:
 
 
 def verify_campaign_url(candidate: dict[str, Any]) -> dict[str, Any] | None:
-    """Verify URL returns HTTP 200 and is not closed; promote standalone form URLs when safe."""
+    """Verify URL returns HTTP 200 and is not closed; validate direct X/Instagram links cleanly."""
     url = clean_url(candidate.get("url", ""))
     if not url:
         return None
+
+    parsed_in = urllib.parse.urlparse(url)
+    in_host = parsed_in.netloc.lower().split(":")[0]
+    raw_ch = str(candidate.get("channel") or "").strip()
+
+    if raw_ch in {"x", "instagram"} or any(_host_matches(in_host, s) for s in _SNS_DIRECT_HOSTS):
+        if any(_host_matches(in_host, s) for s in _SNS_DIRECT_HOSTS):
+            if not parsed_in.path.strip("/"):
+                return None
+            sns_ch = "instagram" if _host_matches(in_host, "instagram.com") else "x"
+            updated_sns = dict(candidate)
+            updated_sns["url"] = url
+            updated_sns["channel"] = sns_ch
+            return updated_sns
 
     try:
         status, final_url, body = _fetch_http(url, max_bytes=150_000, timeout=REQUEST_TIMEOUT)
@@ -1746,9 +2047,20 @@ def verify_campaign_url(candidate: dict[str, Any]) -> dict[str, Any] | None:
         return None
 
     final_clean = clean_url(final_url) or url
-    host = urllib.parse.urlparse(final_clean).netloc.lower().split(":")[0]
-    if any(_host_matches(host, b) for b in _BLOCKED_HOSTS):
+    final_parsed = urllib.parse.urlparse(final_clean)
+    host = final_parsed.netloc.lower().split(":")[0]
+    if any(_host_matches(host, b) for b in _AFFILIATE_PORTAL_HOSTS):
         return None
+
+    if any(_host_matches(host, s) for s in _SNS_DIRECT_HOSTS):
+        if raw_ch in {"", "web"}:
+            return None
+        if not final_parsed.path.strip("/"):
+            return None
+        updated_redirect = dict(candidate)
+        updated_redirect["url"] = final_clean
+        updated_redirect["channel"] = "instagram" if _host_matches(host, "instagram.com") else "x"
+        return updated_redirect
 
     title_m = re.search(r"<title>(.*?)</title>", body, re.S | re.I)
     title_text = _strip_html(title_m.group(1)).lower() if title_m else ""
@@ -1782,14 +2094,23 @@ def verify_campaign_url(candidate: dict[str, Any]) -> dict[str, Any] | None:
 def _normalize_item(raw: dict[str, Any], default_status: str = "pending") -> dict[str, Any]:
     url = clean_url(str(raw.get("url") or ""))
     cid = str(raw.get("id") or "").strip() or make_stable_id(url)
+    title = str(raw.get("title") or "").strip()
+    notes = str(raw.get("notes") or "").strip()
+    ch = infer_channel(
+        url,
+        title=title,
+        notes=notes,
+        explicit_channel=str(raw.get("channel") or "").strip(),
+    )
     return {
         "id": cid,
-        "title": str(raw.get("title") or "").strip(),
+        "title": title,
         "url": url,
         "organizer": str(raw.get("organizer") or "").strip(),
         "prize": str(raw.get("prize") or "").strip(),
         "deadline": str(raw.get("deadline") or "").strip(),
-        "notes": str(raw.get("notes") or "").strip(),
+        "notes": notes,
+        "channel": ch,
         "status": str(raw.get("status") or default_status).strip() or "pending",
         "applied_at": str(raw.get("applied_at") or "").strip(),
     }
@@ -1831,7 +2152,16 @@ def build_feed(
         url = clean_url(str(raw.get("url") or ""))
         dl = str(raw.get("deadline") or "").strip()
         notes = str(raw.get("notes") or "").strip()
-        ok, _ = is_eligible_open_web_campaign(title, url, notes, deadline=dl, today=ref)
+        raw_ch = infer_channel(url, title=title, notes=notes, explicit_channel=str(raw.get("channel") or "").strip())
+        if raw_ch in {"web_x", "web_insta", "x", "instagram"}:
+            source_hint = "instagram" if "insta" in raw_ch else ("x" if "x" in raw_ch else "")
+            ok, inferred_ch, _ = is_eligible_sns_or_hybrid_campaign(
+                title, url, notes, deadline=dl, today=ref, source_hint=source_hint
+            )
+            if ok:
+                raw = {**raw, "channel": inferred_ch}
+        else:
+            ok, _ = is_eligible_open_web_campaign(title, url, notes, deadline=dl, today=ref)
         if not ok:
             continue
 
@@ -1842,6 +2172,8 @@ def build_feed(
             for meta_key in ("organizer", "prize", "deadline", "notes"):
                 if not existing.get(meta_key) and raw.get(meta_key):
                     existing[meta_key] = str(raw[meta_key]).strip()
+            if existing.get("channel", "web") == "web" and raw.get("channel") in {"web_x", "web_insta", "x", "instagram"}:
+                existing["channel"] = str(raw["channel"]).strip()
             _register_aliases(match_key, existing)
             continue
 
@@ -1857,6 +2189,8 @@ def build_feed(
             for meta_key in ("organizer", "prize", "deadline", "notes"):
                 if not existing.get(meta_key) and norm.get(meta_key):
                     existing[meta_key] = norm[meta_key]
+            if existing.get("channel", "web") == "web" and norm.get("channel") in {"web_x", "web_insta", "x", "instagram"}:
+                existing["channel"] = norm["channel"]
             if key and key != vmatch_key and key not in merged_by_key and key not in alias_to_key:
                 alias_to_key[key] = vmatch_key
             _register_aliases(vmatch_key, existing)
@@ -1870,8 +2204,17 @@ def build_feed(
 
     items = list(merged_by_key.values())
     items.sort(key=lambda it: (it["deadline"] or "9999-99-99", it["title"]))
-    if max_items > 0:
-        items = items[:max_items]
+    if max_items > 0 and len(items) > max_items:
+        web_cap = max(1, (max_items * 2) // 3)
+        sns_cap = max_items - web_cap
+        web_items = [it for it in items if it.get("channel", "web") == "web"]
+        sns_items = [it for it in items if it.get("channel", "web") != "web"]
+        selected = web_items[:web_cap] + sns_items[:sns_cap]
+        if len(selected) < max_items:
+            leftover = web_items[web_cap:] + sns_items[sns_cap:]
+            selected.extend(leftover[: max_items - len(selected)])
+        selected.sort(key=lambda it: (it["deadline"] or "9999-99-99", it["title"]))
+        items = selected
 
     now_iso = datetime.datetime.now(JST).isoformat(timespec="seconds")
     return {
@@ -1927,12 +2270,16 @@ def main(argv: list[str] | None = None) -> int:
     sources_used: list[str] = []
     ai_dossiers: list[dict[str, Any]] = []
     gemini_enabled = not args.no_gemini and bool(os.environ.get("GEMINI_API_KEY", "").strip())
+    sns_limit = min(10, args.limit_per_source)
 
     collectors = [
         ("atari-ba", lambda: collect_atari_ba(ref_today, limit=args.limit_per_source)),
         ("kensho-everyday", lambda: collect_kensho_everyday(ref_today, limit=args.limit_per_source)),
         ("ken-kaku", lambda: collect_ken_kaku(ref_today, limit=args.limit_per_source)),
         ("ke-ma", lambda: collect_ke_ma(ref_today, limit=args.limit_per_source)),
+        ("atari-ba-sns", lambda: collect_atari_ba_sns(ref_today, limit=sns_limit)),
+        ("kensho-everyday-sns", lambda: collect_kensho_everyday_sns(ref_today, limit=sns_limit)),
+        ("ke-ma-sns", lambda: collect_ke_ma_sns(ref_today, limit=sns_limit)),
         (
             "appare",
             lambda: collect_appare(
