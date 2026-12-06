@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T08:43:01+09:00",
+  "updated_at": "2026-12-06T11:58:27+09:00",
   "sources_used": [
     "atari-ba",
     "kensho-everyday",
@@ -703,6 +703,17 @@
       "prize": "",
       "deadline": "2027-01-31",
       "notes": "アンケートに答えて応募 / 詳細: https://www.1242.com/academy/",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-eba5953ee5",
+      "title": "日本少額短期保険協会 おもしろミニ保険大賞コンテスト",
+      "url": "https://www.campaign0302.com/",
+      "organizer": "日本少額短期保険協会",
+      "prize": "",
+      "deadline": "2027-01-31",
+      "notes": "アイデアを投稿して応募",
       "status": "pending",
       "applied_at": ""
     },
