@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T19:13:01+09:00",
+  "updated_at": "2026-12-11T20:26:20+09:00",
   "sources_used": [
     "atari-ba",
     "kensho-everyday",
@@ -16,66 +16,6 @@
     "gemini"
   ],
   "campaigns": [
-    {
-      "id": "auto-920d0e8cb9",
-      "title": "BOATRACE振興会 ボートレーステーマソング「We Love BOAT RACE.」ミュージックビデオ完成記念キャンペーン",
-      "url": "https://x.com/Lets_BOATRACE",
-      "organizer": "BOATRACE振興会",
-      "prize": "",
-      "deadline": "2026-12-10",
-      "notes": "X（Twitter）アカウントで毎日応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-0adb1262fb",
-      "title": "いい風呂の日入浴剤セットが5名様に当たる！健美薬湯のX・Instagramキャンペーン",
-      "url": "https://x.com/HB_Bath/status/2125778064214732911",
-      "organizer": "健美薬湯",
-      "prize": "健美薬湯 いい風呂の日入浴剤 50包セット（5名様）",
-      "deadline": "2026-12-10",
-      "notes": "X・Instagramでいいね＆リポスト／いいねで応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-8389474486",
-      "title": "宇奈月ビール最大12缶セット、2027年 季節の写真カレンダーが24名様に当たる！大高建設のXキャンペーン",
-      "url": "https://x.com/Otaka_Const/status/2128761224301359223",
-      "organizer": "大高建設",
-      "prize": "宇奈月ビール最大12缶セット、2027年 季節の写真カレンダー（24名様）",
-      "deadline": "2026-12-10",
-      "notes": "Xフォロー&リポストで応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-c50f26a86d",
-      "title": "日本服装ベルト工業連合会 Instagram いいね＆フォローで伝統の技が光る本革ベルトをプレゼント",
-      "url": "https://belt.or.jp/news/campaign2026/",
-      "organizer": "日本服装ベルト工業連合会",
-      "prize": "",
-      "deadline": "2026-12-10",
-      "notes": "Instagramアカウントで応募",
-      "channel": "web_insta",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-5c30d889eb",
-      "title": "花王 アタックのXでお洗たく商品セット＆おせんたくズキーホルダーが100名様にその場で当たるキャンペーン",
-      "url": "https://x.com/kao_attackjp",
-      "organizer": "花王",
-      "prize": "花王お洗たく商品セット＆おせんたくズキーホルダー（100名様）",
-      "deadline": "2026-12-10",
-      "notes": "Xフォロー&リポストで応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
     {
       "id": "auto-104f66a90e",
       "title": "スパイキー・クロスアルファブランド Lアサルトリリィ 導入記念キャンペーン！",
@@ -245,6 +185,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-a3476ad34b",
+      "title": "QUOカードPay560円分が100名様にその場で当たる！夢コーポレーションのXキャンペーン",
+      "url": "https://x.com/yumeyajp",
+      "organizer": "夢コーポレーション",
+      "prize": "QUOカードPay560円分（100名様）",
+      "deadline": "2026-12-14",
+      "notes": "Xフォロー&リポスト後URLから応募",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-0083d1864a",
       "title": "【第二弾】衛星劇場×イッツコム 月イチ歌舞伎チケットプレゼントキャンペーン",
       "url": "https://www.itscom.co.jp/cp/2026/eisei-cinemakabuki02.html",
@@ -300,6 +252,18 @@
       "prize": "クリアアサヒ＜生＞ 6缶パック（100名様）",
       "deadline": "2026-12-14",
       "notes": "Xフォロー&リポスト・アンケート回答で応募",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-0695f9a0c8",
+      "title": "デジタルKFCカード最大5,000円分が1,000名様にその場で当たる！モンスターストライクのXキャンペーン",
+      "url": "https://x.com/monst_campaign/status/2131192256065663067",
+      "organizer": "MIXI",
+      "prize": "デジタルKFCカード最大5,000円分（1,000名様）",
+      "deadline": "2026-12-14",
+      "notes": "X引用ポスト後URLから応募",
       "channel": "x",
       "status": "pending",
       "applied_at": ""
@@ -365,6 +329,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-9c4709a2c3",
+      "title": "iPhone Duo 512GBが1名様に当たる！TisageのXキャンペーン",
+      "url": "https://x.com/tisage828/status/2131131848826687736",
+      "organizer": "Tisage",
+      "prize": "iPhone Duo 512GB（1名様）",
+      "deadline": "2026-12-15",
+      "notes": "X引用ポストで応募",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-73525d977b",
       "title": "キャスティング ダイワ シーバスフラットX 100M",
       "url": "https://castingnet.jp/present/top.php",
@@ -397,6 +373,18 @@
       "deadline": "2026-12-15",
       "notes": "WEBアンケート回答で応募",
       "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-e7483f062a",
+      "title": "メルカリポイント1,000円分が100名様に当たるXキャンペーン",
+      "url": "https://x.com/mercari_jp/status/2131154498382872615",
+      "organizer": "メルカリ",
+      "prize": "メルカリポイント1,000円分（100名様）",
+      "deadline": "2026-12-15",
+      "notes": "Xフォロー&引用リポストで応募",
+      "channel": "x",
       "status": "pending",
       "applied_at": ""
     },
@@ -480,6 +468,18 @@
       "prize": "",
       "deadline": "2026-12-16",
       "notes": "X（Twitter）アカウントでその場で当たる",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-e1d8b605d7",
+      "title": "学研 エンタメ心理学児童書 『人間の攻略法』シリーズ 2巻セットのモニターを大募集",
+      "url": "https://x.com/gakken_zukan/status/2131244579781570695",
+      "organizer": "学研",
+      "prize": "",
+      "deadline": "2026-12-16",
+      "notes": "X（Twitter）アカウントで応募",
       "channel": "x",
       "status": "pending",
       "applied_at": ""
@@ -617,6 +617,42 @@
       "applied_at": ""
     },
     {
+      "id": "auto-64e4752aa7",
+      "title": "【TSUTAYA西荻窪店】ガシャポンバンダイオフィシャルショップ TSUTAYA西荻窪店OPEN記念",
+      "url": "https://x.com/GBO_t_nsogkb",
+      "organizer": "【TSUTAYA西荻窪店】ガシャポンバンダイオフィシャルショップ",
+      "prize": "",
+      "deadline": "2026-12-20",
+      "notes": "X（Twitter）アカウントで毎日その場で当たる",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-4e93e5027a",
+      "title": "【eQ PLAY BASE 長崎浜町店】ガシャポンバンダイオフィシャルショップ eQ PLAY BASE 長崎浜町店OPEN記念キャンペーン",
+      "url": "https://x.com/GBO_ngskhmmc",
+      "organizer": "【eQ PLAY BASE 長崎浜町店】ガシャポンバンダイオフィシャルショップ",
+      "prize": "",
+      "deadline": "2026-12-20",
+      "notes": "X（Twitter）アカウントで毎日その場で当たる",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-1acc741333",
+      "title": "【イオンタウン山梨中央店】ガシャポンバンダイオフィシャルショップ イオンタウン山梨中央店OPEN記念",
+      "url": "https://x.com/GBO_at_ymnsco",
+      "organizer": "【イオンタウン山梨中央店】ガシャポンバンダイオフィシャルショップ",
+      "prize": "",
+      "deadline": "2026-12-20",
+      "notes": "X（Twitter）アカウントで毎日その場で当たる",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-da926d7aed",
       "title": "くら寿司お食事券500円分が350名様に当たるXキャンペーン",
       "url": "https://x.com/mutenkurasushi/status/2130814760195354901",
@@ -697,6 +733,18 @@
       "deadline": "2026-12-20",
       "notes": "県産品プレゼント / 「県政だより」を読んだ感想・意見などを記入の上応募してください。 / ○「県政だより」は電子書籍版でも閲覧できます。",
       "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-65d03f64ad",
+      "title": "dプログラム 高機能土台化粧水・乳液・洗顔の無料サンプルが1,000名様に当たるX・Instagramキャンペーン",
+      "url": "https://x.com/dprogram_ofc/status/2131222493042201057",
+      "organizer": "資生堂 dプログラム",
+      "prize": "dプログラム 高機能土台化粧水・乳液・洗顔 サンプル（1,000名様）",
+      "deadline": "2026-12-21",
+      "notes": "X・Instagramから応募",
+      "channel": "x",
       "status": "pending",
       "applied_at": ""
     },
@@ -797,6 +845,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-655e211e10",
+      "title": "ハーゲンダッツ ギフト券、ジョナサンお食事券500円分が150名様にその場で当たる！ジョナサンのXキャンペーン",
+      "url": "https://x.com/jona_official_",
+      "organizer": "ジョナサン",
+      "prize": "ハーゲンダッツ ギフト券、ジョナサンお食事券500円分（150名様）",
+      "deadline": "2026-12-23",
+      "notes": "Xフォロー&リポストで応募",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-653dec50c3",
       "title": "ヤマモリ・マイベストチョイスアワード",
       "url": "https://yamamori-official-ecshop.jp/pages/award_kamameshi01",
@@ -857,26 +917,14 @@
       "applied_at": ""
     },
     {
-      "id": "auto-e9e26a2ba7",
-      "title": "シナモロール×かもめのサニー 2027年カレンダーなどが400名様にその場で当たる！サニパックのXキャンペーン",
-      "url": "https://x.com/sanipak_jp",
-      "organizer": "日本サニパック",
-      "prize": "シナモロール×かもめのサニー 2027年カレンダー、A5クリアファイル（400名様）",
+      "id": "auto-643229bada",
+      "title": "えらべるマネー500円分が300名様にその場で or 後日抽選で当たる！RENOSYのX・LINEキャンペーン",
+      "url": "https://bbf.shuttlerock.com/RENOSY_1211/lottery/entry",
+      "organizer": "RENOSY",
+      "prize": "えらべるマネー500円分（300名様）",
       "deadline": "2026-12-24",
-      "notes": "Xフォロー&リポストで応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-6e296ade61",
-      "title": "ニフティ温泉 結果をシェアして最大30,000円を当てよう！",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSey8rrGotpvFSh7QzNLhgvVHquLKnUOkl4J13N2fmUTdDQlBQ/viewform",
-      "organizer": "ニフティ温泉",
-      "prize": "",
-      "deadline": "2026-12-24",
-      "notes": "X（Twitter）アカウントで応募 / 詳細: https://onsen.nifty.com/16ofro/campaign/",
-      "channel": "web_x",
+      "notes": "X・LINEから応募",
+      "channel": "web",
       "status": "pending",
       "applied_at": ""
     },
@@ -917,30 +965,6 @@
       "applied_at": ""
     },
     {
-      "id": "auto-cbb76c54c1",
-      "title": "映画『VIVANT』公開記念 “ラストピース”キャンペーン",
-      "url": "https://vivant.toho-movie.jp/lastpiece/",
-      "organizer": "東宝株式会社",
-      "prize": "賞品（25 名様）",
-      "deadline": "2026-12-24",
-      "notes": "応募方法: X / 映画『VIVANT』公式Xをフォローし、上映劇場に掲出されたポスター内のピースを撮影した写真に「#VIVANTラストピースキャンペーン」を付けて投稿 / 購入不要（アカウントの用意は必要）",
-      "channel": "web_x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-a32ba09621",
-      "title": "東ハト フォロー&リポストで おかしの福箱が当たる",
-      "url": "https://x.com/CaramelCorn1971",
-      "organizer": "東ハト",
-      "prize": "",
-      "deadline": "2026-12-24",
-      "notes": "X（Twitter）アカウントで毎日その場で当たる",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
       "id": "auto-e315e96c4a",
       "title": "松竹マルチプレックスシアターズ 中島みゆき 劇場版「夜会」セレクション ムビチケカード",
       "url": "https://www.smt-cinema.com/campaign/miyuki-yakai/",
@@ -948,6 +972,18 @@
       "prize": "中島みゆき 劇場版「夜会」セレクション ムビチケカード（10名様）",
       "deadline": "2026-12-24",
       "notes": "12/25（金）全国公開 中島みゆき 劇場版「夜会」セレクション 予告編を最後まで観るとキャンペーンに応募できます！ 賞品：ムビチケカード 10組20名様",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-f798c3fee6",
+      "title": "業界横断ステッカー企画「Tech Tiles」、はじめての100枚キャンペーンを実施",
+      "url": "https://form.run/@TechTiles100cp",
+      "organizer": "株式会社エーピーコミュニケーションズ",
+      "prize": "ステッカー100枚分の製作費用（先着10団体）",
+      "deadline": "2026-12-24",
+      "notes": "Webフォームからの応募による先着受付",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
@@ -961,18 +997,6 @@
       "deadline": "2026-12-25",
       "notes": "アンケートに答えて応募",
       "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-b2c62b5ac8",
-      "title": "Coke ONドリンクチケット 3枚セットが1,225名様にその場で当たる！ガシャポンのXキャンペーン",
-      "url": "https://x.com/GBO_official",
-      "organizer": "バンダイナムコエクスペリエンス",
-      "prize": "Coke ONドリンクチケット×3枚セット（1,225名様）",
-      "deadline": "2026-12-25",
-      "notes": "Xフォロー&リポスト後URLから応募",
-      "channel": "x",
       "status": "pending",
       "applied_at": ""
     },
@@ -1428,30 +1452,6 @@
       "prize": "",
       "deadline": "2027-01-05",
       "notes": "商品を購入して応募 / 詳細: https://www.family.co.jp/campaign/spot/2612_famipay-influenza_cp.html",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "moranbong-202612",
-      "title": "モランボン すき焼のたれ＆しゃぶしゃぶ プレゼント",
-      "url": "https://www.moranbong.co.jp/inquiry/campaign20261201.html",
-      "organizer": "モランボン",
-      "prize": "たれ・スープ4商品セット（100名）",
-      "deadline": "2027-01-05",
-      "notes": "直接応募フォーム（アンケートあり / 詳細: https://www.moranbong.co.jp/knowenjoy/detail/12083.html ）",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-93c57adc76",
-      "title": "沢の鶴 モニターキャンペーン",
-      "url": "https://www.sawanotsuru.co.jp/",
-      "organizer": "沢の鶴",
-      "prize": "",
-      "deadline": "2027-01-05",
-      "notes": "アンケートに答えて応募",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
