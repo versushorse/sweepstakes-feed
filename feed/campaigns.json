@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T20:26:20+09:00",
+  "updated_at": "2026-12-12T20:44:28+09:00",
   "sources_used": [
     "atari-ba",
     "kensho-everyday",
@@ -16,30 +16,6 @@
     "gemini"
   ],
   "campaigns": [
-    {
-      "id": "auto-104f66a90e",
-      "title": "スパイキー・クロスアルファブランド Lアサルトリリィ 導入記念キャンペーン！",
-      "url": "https://x.com/spikycrossalpha",
-      "organizer": "スパイキー・クロスアルファブランド",
-      "prize": "",
-      "deadline": "2026-12-11",
-      "notes": "X（Twitter）アカウントで毎日応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-278dd35823",
-      "title": "日本テクノ 入門書「イチから学ぼうデンキのキホン」を31名様にプレゼント！",
-      "url": "https://recruit.n-techno.co.jp/cp_no86.html",
-      "organizer": "日本テクノ",
-      "prize": "入門書「イチから学ぼうデンキのキホン」（31名）",
-      "deadline": "2026-12-11",
-      "notes": "クイズ・キーワード / 応募フォーム(普通)",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
     {
       "id": "auto-add0810594",
       "title": "2027年 JRAオリジナルカレンダー＋クリアファイルが3,000名様に当たる！グリーンチャンネルのWEBキャンペーン",
@@ -133,6 +109,18 @@
       "deadline": "2026-12-13",
       "notes": "アンケートに答えて応募",
       "channel": "web_insta",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-4252fde1b1",
+      "title": "ロワジールホテル那覇 スイートルーム宿泊券、オリジナルトートバッグが100名様に当たるInstagramキャンペーン",
+      "url": "https://www.instagram.com/okinawa_loisirhotel_naha/p/DfrQn8JtAwA/",
+      "organizer": "ロワジールホテル那覇",
+      "prize": "ロワジールホテル那覇 スイートルーム宿泊券、トートバッグ（100名様）",
+      "deadline": "2026-12-13",
+      "notes": "Instagramフォロー&いいねで応募",
+      "channel": "instagram",
       "status": "pending",
       "applied_at": ""
     },
@@ -509,6 +497,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-7de139d6b1",
+      "title": "バイオダンス ビタナイアシンアミド アイパッチが100名様に当たる！BiodanceのXモニターキャンペーン",
+      "url": "https://x.com/biodance_japan/status/2131313037277606289",
+      "organizer": "Biodance",
+      "prize": "バイオダンス ビタナイアシンアミド アイパッチ（100名様）",
+      "deadline": "2026-12-17",
+      "notes": "Xフォロー&リポスト＆いいね＋コメントで応募",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-5d6871bcff",
       "title": "【抽選でマイクラドリルの最新刊が当たる！】この冬はKADOKAWAの4～6歳向けドリルで数や時計の読み方を身につけよう！",
       "url": "https://yomeruba.com/campaign/present/entry-321955.html",
@@ -517,6 +517,18 @@
       "deadline": "2026-12-18",
       "notes": "アンケートに答えて応募",
       "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-686bcce7b2",
+      "title": "サントリー ノンデネドリンクチケット お酒2本分が100名様に当たるXキャンペーン",
+      "url": "https://x.com/suntory/status/2131192244543844376",
+      "organizer": "サントリー",
+      "prize": "ノンデネドリンクチケット お酒2本分（100名様）",
+      "deadline": "2026-12-18",
+      "notes": "Xフォロー&リプライ・引用ポストで応募",
+      "channel": "x",
       "status": "pending",
       "applied_at": ""
     },
@@ -689,6 +701,30 @@
       "applied_at": ""
     },
     {
+      "id": "auto-75982c07e2",
+      "title": "キールズ 赤クリーム UFC＋角質細胞保水セラム サンプルが500名様に当たるXキャンペーン",
+      "url": "https://x.com/kiehlsjp/status/2131222440416096723",
+      "organizer": "キールズ",
+      "prize": "キールズ 赤クリーム UFC＋角質細胞保水セラム サンプル（500名様）",
+      "deadline": "2026-12-20",
+      "notes": "Xフォロー&WEBフォーム入力で応募",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-bc56bf99ba",
+      "title": "婦人用リバーシブルベルトが100名様に当たる！東京洋装雑貨工業協同組合のInstagramキャンペーン",
+      "url": "https://www.instagram.com/tokyolivewithbeauty1944/p/Dgv4EL-E81M/",
+      "organizer": "東京洋装雑貨工業協同組合",
+      "prize": "婦人用リバーシブルベルト（100名様）",
+      "deadline": "2026-12-20",
+      "notes": "Instagramフォロー&いいねで応募",
+      "channel": "instagram",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-6f58337890",
       "title": "日本軽種馬協会 卓上型オリジナルカレンダー『Stallion Calendar 2027』を1,000名様にプレゼント！",
       "url": "https://uma-furusato.com/info/entry-63027.html",
@@ -785,18 +821,6 @@
       "applied_at": ""
     },
     {
-      "id": "auto-412c19222d",
-      "title": "宮本むなし デジタルお食事券 豚バラのしょうが焼き定食一人前を50名様 ＋ デジタルお食事券 500円分を100名様に当たるX キャンペーン",
-      "url": "https://x.com/munashi2022",
-      "organizer": "宮本むなし",
-      "prize": "牛もつ鍋定食 無料クーポン（50名様）",
-      "deadline": "2026-12-22",
-      "notes": "X（Twitter）アカウントで毎日その場で当たる",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
       "id": "auto-b8ec5afba8",
       "title": "長野県農業協同組合中央会 JA松本ハイランドのナガイモを4名様にプレゼント！",
       "url": "https://oishii.iijan.or.jp/present",
@@ -821,18 +845,6 @@
       "applied_at": ""
     },
     {
-      "id": "auto-52a96be001",
-      "title": "AKB48×JA共済 交通安全キャンペーン",
-      "url": "https://x.com/JAkyosai_safety",
-      "organizer": "JA共済",
-      "prize": "AKB48コラボ オリジナルトートバッグ、リフレクター缶バッジなど（900名様）",
-      "deadline": "2026-12-23",
-      "notes": "X（Twitter）アカウントで毎日その場で当たる",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
       "id": "auto-cd9b9703d8",
       "title": "JAしまね 島根県産原木乾椎茸こうこ260g(5名様)",
       "url": "https://ja-shimane.jp/archives/6924/",
@@ -841,18 +853,6 @@
       "deadline": "2026-12-23",
       "notes": "JAしまね懸賞生活 / 12月は「島根県産原木乾椎茸こうこ」が当たる！ / ○島根県内の農業生産者へ向けた応援メッセージを募集",
       "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-655e211e10",
-      "title": "ハーゲンダッツ ギフト券、ジョナサンお食事券500円分が150名様にその場で当たる！ジョナサンのXキャンペーン",
-      "url": "https://x.com/jona_official_",
-      "organizer": "ジョナサン",
-      "prize": "ハーゲンダッツ ギフト券、ジョナサンお食事券500円分（150名様）",
-      "deadline": "2026-12-23",
-      "notes": "Xフォロー&リポストで応募",
-      "channel": "x",
       "status": "pending",
       "applied_at": ""
     },
@@ -877,18 +877,6 @@
       "deadline": "2026-12-23",
       "notes": "応募方法: Web / キャンペーン応募フォームより必要事項を記入の上応募 / 購入不要 / 詳細: https://www.daiichisankyo-hc.co.jp/site_lulu/lulu-a/75th/",
       "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-d4d1a08d85",
-      "title": "合同酒精 しそ焼酎 鍛高譚の日 プレゼントキャンペーン",
-      "url": "https://x.com/tantakatan_godo",
-      "organizer": "合同酒精",
-      "prize": "A賞：白糠漁協の海産物セット（40名様）",
-      "deadline": "2026-12-23",
-      "notes": "X（Twitter）アカウントで毎日その場で当たる",
-      "channel": "x",
       "status": "pending",
       "applied_at": ""
     },
@@ -1080,6 +1068,18 @@
       "prize": "三重県木曽岬町 “チーズハンバーグ デミグラスソース”（5名様）",
       "deadline": "2026-12-28",
       "notes": "アンケートに答えて応募",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-52ebb3b38d",
+      "title": "Amazonギフトカード500円分が1,000名様に当たる！noteのWEBキャンペーン",
+      "url": "https://note.com/info/n/n17b468a26b73",
+      "organizer": "note",
+      "prize": "Amazonギフトカード500円分（1,000名様）",
+      "deadline": "2026-12-31",
+      "notes": "note IDでコメント投稿で応募",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
@@ -1313,6 +1313,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-55da0d35c0",
+      "title": "現金10万円、株引換券最大10万枚がその場で当たる！カブアンドスクラッチ",
+      "url": "https://kabuand.com/scratch",
+      "organizer": "KABU&",
+      "prize": "現金10万円、株引換券最大10万枚（不明）",
+      "deadline": "2026-12-31",
+      "notes": "KABU& IDでミッションクリア後スクラッチで応募",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-f567545623",
       "title": "福岡県農林水産物ブランド化推進協議会 八女電照菊のブーケ",
       "url": "https://www.fs-fukuoka.com/enjoy/present",
@@ -1440,18 +1452,6 @@
       "prize": "",
       "deadline": "2027-01-05",
       "notes": "アンケートに答えて応募",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-422aeb33cd",
-      "title": "ファミリーマート 【ファミマのアプリ ファミペイ限定】PLUSカルピス睡眠・腸活ケア回数券",
-      "url": "https://form.run/@td-holdings-LpngUN2xIGUiyjawRQvP",
-      "organizer": "ファミリーマート",
-      "prize": "",
-      "deadline": "2027-01-05",
-      "notes": "商品を購入して応募 / 詳細: https://www.family.co.jp/campaign/spot/2612_famipay-influenza_cp.html",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
