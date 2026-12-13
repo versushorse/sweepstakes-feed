@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T20:44:28+09:00",
+  "updated_at": "2026-12-13T18:28:46+09:00",
   "sources_used": [
     "atari-ba",
     "kensho-everyday",
@@ -324,6 +324,18 @@
       "prize": "iPhone Duo 512GB（1名様）",
       "deadline": "2026-12-15",
       "notes": "X引用ポストで応募",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-2f172fff08",
+      "title": "アフラック ダックのぷっくりシールが100名様にその場で当たる！X・Instagramキャンペーン",
+      "url": "https://x.com/aflac_japan/status/2130467508729852268",
+      "organizer": "アフラック生命保険株式会社",
+      "prize": "アフラック ダックのぷっくりシール（100名様）",
+      "deadline": "2026-12-15",
+      "notes": "Xフォロー&リポスト&リプライ・Instagramフォロー&いいね&コメントで応募",
       "channel": "x",
       "status": "pending",
       "applied_at": ""
@@ -713,6 +725,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-0c48e252b6",
+      "title": "サッポロ生ビール黒ラベル「JRA有馬記念缶」350ml×6缶パックが7名様に当たる！チバテレのWEBキャンペーン",
+      "url": "https://x.com/chiba3ch/status/2131365886787571856",
+      "organizer": "チバテレ【公式】｜千葉テレビ放送",
+      "prize": "サッポロ生ビール黒ラベル「JRA有馬記念缶」350ml×6缶パック（7名様）",
+      "deadline": "2026-12-20",
+      "notes": "WEBフォーム入力で応募",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-bc56bf99ba",
       "title": "婦人用リバーシブルベルトが100名様に当たる！東京洋装雑貨工業協同組合のInstagramキャンペーン",
       "url": "https://www.instagram.com/tokyolivewithbeauty1944/p/Dgv4EL-E81M/",
@@ -732,6 +756,18 @@
       "prize": "卓上型オリジナルカレンダー『Stallion Calendar 2027』（1,000名）",
       "deadline": "2026-12-20",
       "notes": "抽選で当たる / アンケート(普通)",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-c70ffafd3e",
+      "title": "茨城県農林水産部販売流通課 ラ・リヴィエ・ドゥ・サーブル『DUO CUBE 〜ほしいもショコラ〜』を3名様にプレゼント！",
+      "url": "https://www.ibaraki-shokusai.net/present",
+      "organizer": "茨城県農林水産部販売流通課",
+      "prize": "ラ・リヴィエ・ドゥ・サーブル『DUO CUBE 〜ほしいもショコラ〜』（3名）",
+      "deadline": "2026-12-20",
+      "notes": "クイズ・キーワード / 応募フォーム(超簡単)",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
@@ -769,30 +805,6 @@
       "deadline": "2026-12-20",
       "notes": "県産品プレゼント / 「県政だより」を読んだ感想・意見などを記入の上応募してください。 / ○「県政だより」は電子書籍版でも閲覧できます。",
       "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-65d03f64ad",
-      "title": "dプログラム 高機能土台化粧水・乳液・洗顔の無料サンプルが1,000名様に当たるX・Instagramキャンペーン",
-      "url": "https://x.com/dprogram_ofc/status/2131222493042201057",
-      "organizer": "資生堂 dプログラム",
-      "prize": "dプログラム 高機能土台化粧水・乳液・洗顔 サンプル（1,000名様）",
-      "deadline": "2026-12-21",
-      "notes": "X・Instagramから応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-e6bab5d037",
-      "title": "サントリー オールフリー6缶パックが100名様に当たるXキャンペーン",
-      "url": "https://x.com/suntory/status/2130105086307164635",
-      "organizer": "サントリー",
-      "prize": "サントリー オールフリー6缶パック（100名様）",
-      "deadline": "2026-12-21",
-      "notes": "Xフォロー&リポスト・引用ポストで応募",
-      "channel": "x",
       "status": "pending",
       "applied_at": ""
     },
@@ -912,6 +924,18 @@
       "prize": "えらべるマネー500円分（300名様）",
       "deadline": "2026-12-24",
       "notes": "X・LINEから応募",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-d2f113d0e0",
+      "title": "コアラジェイピー オーストラリア旅行（羽田－シドニー ペア往復航空券＋JTB旅行券20万円分） 他",
+      "url": "https://jp.koala.com/pages/campaign-australia-2026",
+      "organizer": "コアラジェイピー",
+      "prize": "オーストラリア旅行（羽田－シドニー ペア往復航空券＋JTB旅行券20万円分） 他（56名様）",
+      "deadline": "2026-12-24",
+      "notes": "「コアラに会える🐨コアラマットレスでぐっすりキャンペーン」【賞品】✈「オーストラリアで寝正月」便（1組2名様）＜羽田―シドニー間の往復航空券（2名様分）、JTB旅行券 20万円分、タロンガ動物園ペアチケット、コアラ社員おすすめスポットMAP、「コアラマットレス PLUS [2nd Gen]」（お好きなサイズ）1点＞🛋「リビングでくつろぐ寝正月」便（5名様）＜「コアラソファーベッド CUSHY＋」（お好きな生地・サイズ）1点＞😴「枕でしあわせ深まる寝正月」便（50名様）＜「コアラピロー [2nd Gen]」1点＞ 応募方法：特設ページからニュースレター登録",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
@@ -1037,6 +1061,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-af1d3408a2",
+      "title": "QUOカードPay500円分が1,000名様に当たる！TVerの番組視聴キャンペーン",
+      "url": "https://present.tver.jp/#/entry/present/xn2aag6v2wh2tb2",
+      "organizer": "TVer",
+      "prize": "QUOカードPay500円分（1,000名様）",
+      "deadline": "2026-12-27",
+      "notes": "TVer IDでエントリー後、1番組視聴で応募",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-2a2785fefd",
       "title": "クラージュホームGO！GO！GO！キャンペーン",
       "url": "https://clargehome.jp/lp/gogogo2026/",
@@ -1073,6 +1109,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-46fabd3cdd",
+      "title": "藤巻百貨店 プレゼントキャンペーン",
+      "url": "https://fujimaki-select.com/apply.html?id=APPLY22",
+      "organizer": "藤巻百貨店",
+      "prize": "",
+      "deadline": "2026-12-28",
+      "notes": "メルマガ登録して応募",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-52ebb3b38d",
       "title": "Amazonギフトカード500円分が1,000名様に当たる！noteのWEBキャンペーン",
       "url": "https://note.com/info/n/n17b468a26b73",
@@ -1092,6 +1140,18 @@
       "prize": "プレッチェルアシュテン選手のサイン色紙(5名様)",
       "deadline": "2026-12-31",
       "notes": "今月のプレゼント / 12月のプレゼントはプレッチェルアシュテン選手のサイン色紙です / ○サンフラワーズへの応援のメッセージを記入の上応募してください。",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-a17e5c4b83",
+      "title": "「つよいこ」おためしスティック3本が毎月1,000名様に当たる！雪印ビーンスターク まめコミのキャンペーン",
+      "url": "https://www.mamecomi.jp/trial/284/detail",
+      "organizer": "雪印ビーンスターク",
+      "prize": "「つよいこ」おためしスティック3本（毎月1,000名様）",
+      "deadline": "2026-12-31",
+      "notes": "まめコミ IDでWEB応募",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
@@ -1392,66 +1452,6 @@
       "prize": "",
       "deadline": "2027-01-04",
       "notes": "アンケートに答えて応募 / 詳細: https://www.mystery.co.jp/static/lp/mystery-tv_novel/",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-cfa30e29e4",
-      "title": "FMヨコハマ 【新潟県】ロッテ・ガーナ presents 4局合同リスナーツアー in 上越国際",
-      "url": "https://www.fmyokohama.co.jp/present/12229",
-      "organizer": "FMヨコハマ",
-      "prize": "",
-      "deadline": "2027-01-04",
-      "notes": "アンケートに答えて応募",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-5ee5925248",
-      "title": "インプレス×ワン・パブリッシング 家電大賞 2026-2027",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe_44rE4xTPck82HMLf5N75uqbSNXNGISIvkB-WUexSmJ7TLg/viewform?usp=dialog",
-      "organizer": "インプレス×ワン・パブリッシング",
-      "prize": "A賞：ブルーエア 加湿器（1名様）",
-      "deadline": "2027-01-04",
-      "notes": "アンケートに答えて応募 / 詳細: https://kaden.watch.impress.co.jp/docs/column_special/2155162.html",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-3b54bdc8ba",
-      "title": "図書カードNEXT 2000円分の図書カードネットギフト",
-      "url": "https://www.toshocard.com/booktopics/quiz/",
-      "organizer": "図書カードNEXT",
-      "prize": "2000円分の図書カードネットギフト（30名様）",
-      "deadline": "2027-01-04",
-      "notes": "12月のクイズ クイズにお答えいただくと、正解者の中から抽選で30名様に、2000円分の図書カードネットギフトをプレゼント！",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-b18ccdb523",
-      "title": "株式会社ブランジスタメディア 伊達侯 小箱 _こばこ",
-      "url": "https://campaign.tabiiro.jp/campaigns/uwajima-u-mo261205/",
-      "organizer": "株式会社ブランジスタメディア",
-      "prize": "伊達侯 小箱 _こばこ（5名様）",
-      "deadline": "2027-01-04",
-      "notes": "愛媛県宇和島市で昭和23年創業の和菓子店「御粽司 百波（もなみ）」より、お礼や手土産、引っ越しの挨拶などにぴったりな極上最中「伊達侯 小箱 _こばこ」を抽選で5名様にプレゼントいたします。",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-e878867cf4",
-      "title": "JAL SKYWARD スカイワード プレゼントキャンペーン",
-      "url": "https://www.jalbrand.co.jp/skyward202612/",
-      "organizer": "JAL",
-      "prize": "",
-      "deadline": "2027-01-05",
-      "notes": "アンケートに答えて応募",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
