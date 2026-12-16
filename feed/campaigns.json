@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T00:58:34+09:00",
+  "updated_at": "2026-12-16T18:44:57+09:00",
   "sources_used": [
     "atari-ba",
     "kensho-everyday",
@@ -84,6 +84,18 @@
       "prize": "バイオダンス ビタナイアシンアミド アイパッチ（100名様）",
       "deadline": "2026-12-17",
       "notes": "Xフォロー&リポスト＆いいね＋コメントで応募",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-e2d4fede0e",
+      "title": "協同乳業オリジナル3Dシールが500名様に当たるXキャンペーン",
+      "url": "https://x.com/meito_kyodomilk/status/2129772897875198018",
+      "organizer": "協同乳業",
+      "prize": "協同乳業オリジナル3Dシール（500名様）",
+      "deadline": "2026-12-17",
+      "notes": "Xフォロー&リポストで応募",
       "channel": "x",
       "status": "pending",
       "applied_at": ""
@@ -173,6 +185,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-6c32fb1e35",
+      "title": "杖と剣の伝説 コラボ決定記念キャンペーン",
+      "url": "https://x.com/tsueken_JP",
+      "organizer": "杖と剣の伝説",
+      "prize": "えらべるPay最大5万円分（2,000名様）",
+      "deadline": "2026-12-19",
+      "notes": "X（Twitter）アカウントで毎日その場で当たる",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-105957ff1e",
       "title": "東京ガールズコレクション マイナビ TGC 2027 S/S キャンペーン",
       "url": "https://x.com/TGCnews",
@@ -193,6 +217,18 @@
       "deadline": "2026-12-19",
       "notes": "中央区ブランドプレゼント / 日本橋美人商品やクッキー、羊羹、フライパン、枕など、中央区内の豊富な企業商品などを「中央区ブランド」として、毎月ご提供しています。",
       "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-a5c48c000c",
+      "title": "BCLカンパニー フォロー＆リポストでその場で当たるキャンペーン",
+      "url": "https://x.com/BCL_company",
+      "organizer": "BCLカンパニー",
+      "prize": "",
+      "deadline": "2026-12-20",
+      "notes": "X（Twitter）アカウントで毎日その場で当たる",
+      "channel": "x",
       "status": "pending",
       "applied_at": ""
     },
@@ -533,6 +569,30 @@
       "applied_at": ""
     },
     {
+      "id": "auto-3599ff186e",
+      "title": "京阪神エルマガジン社 大阪・フェスティバルホール 『ニューイヤー・コンサート2027』S席招待チケット ペア",
+      "url": "https://www.lmaga.jp/present/1127248/",
+      "organizer": "京阪神エルマガジン社",
+      "prize": "大阪・フェスティバルホール 『ニューイヤー・コンサート2027』S席招待チケット ペア（2名様）",
+      "deadline": "2026-12-22",
+      "notes": "2027年1月5日（火）フェスティバルホール（大阪市北区中之島2-3-18）にて開催される『キユーピー スペシャル ニューイヤー・コンサート2027 ウィーン・フォルクスオーパー交響楽団』S席のチケットを2組4名様にプレゼント。",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-16e0adba87",
+      "title": "原神 アプデ記念キャンペーン",
+      "url": "https://x.com/Genshin_7",
+      "organizer": "原神",
+      "prize": "",
+      "deadline": "2026-12-22",
+      "notes": "X（Twitter）アカウントで毎日その場で当たる",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-b8ec5afba8",
       "title": "長野県農業協同組合中央会 JA松本ハイランドのナガイモを4名様にプレゼント！",
       "url": "https://oishii.iijan.or.jp/present",
@@ -613,6 +673,18 @@
       "deadline": "2026-12-23",
       "notes": "今月号のプレゼント / ロコベースリペア リップクリームを10名様にプレゼント。 / ○12月24日17時締切です。",
       "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-8f9dc47d96",
+      "title": "EMAKED エマーキット まつ毛美容液 ミニサイズが最大300名様に当たる！水橋保寿堂製薬のXキャンペーン",
+      "url": "https://x.com/mizuhash/status/2132762605735575694",
+      "organizer": "水橋保寿堂製薬",
+      "prize": "EMAKED エマーキット まつ毛美容液 ミニサイズ（約1ヶ月分）（300名様）",
+      "deadline": "2026-12-24",
+      "notes": "Xフォロー&リポストで応募",
+      "channel": "x",
       "status": "pending",
       "applied_at": ""
     },
@@ -773,6 +845,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-c4764014ab",
+      "title": "ネピア鼻セレブティシュがその場で当たる",
+      "url": "https://x.com/e_nepia_",
+      "organizer": "ネピア",
+      "prize": "",
+      "deadline": "2026-12-25",
+      "notes": "X（Twitter）アカウントで毎日その場で当たる",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-f9b5e71700",
       "title": "元気ママ応援プロジェクト キットカット ホリデイサンタ 3種セット",
       "url": "https://genki-mama.com/articles/VbENI",
@@ -833,6 +917,30 @@
       "applied_at": ""
     },
     {
+      "id": "auto-a16f1e2b5c",
+      "title": "サンスター ガム・プレミアム ペースト＆ハブラシセットが200名様に当たるXキャンペーン",
+      "url": "https://x.com/sunstar_gum/status/2133019287413539209",
+      "organizer": "サンスター ガム｜サンスター",
+      "prize": "ガム・プレミアム ペースト＆ハブラシセット（200名様）",
+      "deadline": "2026-12-27",
+      "notes": "Xフォロー&リポストで応募",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-5730f65208",
+      "title": "全国都道府県及び全指定都市 年末ジャンボ デラックス売り場限定キャンペーン",
+      "url": "https://www.takarakuji-official.jp/special/campaign/2026-1124-nj-deluxecp-shop/",
+      "organizer": "全国都道府県及び全指定都市",
+      "prize": "A賞：山口一郎 直筆サイン入りポスター（30名様）",
+      "deadline": "2026-12-27",
+      "notes": "商品を購入して応募",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-f94f6c2615",
       "title": "国宝枕 -花鳥風月- プレゼントキャンペーン #自分サンタ",
       "url": "https://x.com/KOKUHO_sleep/status/2132407754182824024",
@@ -840,6 +948,18 @@
       "prize": "国宝枕 -花鳥風月-（税込15,800円）1名様（1 名様）",
       "deadline": "2026-12-27",
       "notes": "応募方法: X / @KOKUHO_sleep をフォローし、対象の投稿をリポストして応募。#自分サンタ をつけて「今年自分に贈りたいもの」を投稿すると当選率アップ / 購入不要（アカウントの用意は必要）",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-c443576719",
+      "title": "スーパーホテル 「サンデー・リセット泊」Xマイレージ",
+      "url": "https://x.com/SUPERHOTEL3",
+      "organizer": "スーパーホテル",
+      "prize": "",
+      "deadline": "2026-12-28",
+      "notes": "X（Twitter）アカウントで応募",
       "channel": "x",
       "status": "pending",
       "applied_at": ""
@@ -972,6 +1092,18 @@
       "prize": "",
       "deadline": "2026-12-31",
       "notes": "トップバリュ商品のレビューを投稿し、WAON POINTカード・電子マネーWAONカードの番号を入力して応募",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-73525d977b",
+      "title": "キャスティング イマジニア Nintendo Switchソフト『ぼくと釣り日記』＆ 淡水釣りセット",
+      "url": "https://castingnet.jp/present/top.php",
+      "organizer": "キャスティング",
+      "prize": "イマジニア Nintendo Switchソフト『ぼくと釣り日記』＆ 淡水釣りセット（1名様）",
+      "deadline": "2026-12-31",
+      "notes": "12月後半のキャスクイズは正解者の中から抽選で1名様に【イマジニア株式会社】Nintendo Switchソフト『ぼくと釣り日記』＆ 【スタッフセレクト】淡水釣りセット（トラギア ノベスティック270 ＆ ささめ ブラックバス仕掛）が当たります！ ※キャスティング倶楽部会員登録・ログイン必要",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
@@ -1145,6 +1277,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-76697b1755",
+      "title": "小樽観光協会 小樽芸術村 ステンドグラス美術館満喫セット",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSeGBlnJA1Bm9hMSQ9D_FTkC9--Fe7ChypmhhK7q_8Ldu8iRIg/viewform",
+      "organizer": "小樽観光協会",
+      "prize": "小樽芸術村 ステンドグラス美術館満喫セット（1名様）",
+      "deadline": "2026-12-31",
+      "notes": "小樽通では、月ごとに読者プレゼントをご用意します。Webマガジンを読んでアンケートにご回答いただくと、毎月1名様に抽選で小樽や後志の産品をプレゼント！ / 詳細: https://otaru.gr.jp/project/reader-giveaway",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-66975fe57b",
       "title": "岩崎書店 絵本「つぶつぶいちごちゃん」",
       "url": "https://docs.google.com/forms/d/e/1FAIpQLSca4aPIKyfTd90Fh2pLJ153-iDp9XAOMwXuTmITJEaWky3fEQ/viewform",
@@ -1309,150 +1453,6 @@
       "deadline": "2027-01-04",
       "notes": "X（Twitter）アカウントで毎日その場で当たる",
       "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-3b54bdc8ba",
-      "title": "日本図書普及 図書カードネットギフト(2,000円分)を30名様にプレゼント！",
-      "url": "https://www.toshocard.com/booktopics/quiz/",
-      "organizer": "日本図書普及",
-      "prize": "図書カードネットギフト(2,000円分)（30名）",
-      "deadline": "2027-01-04",
-      "notes": "クイズ・キーワード / アンケート(普通)",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-6fd87b369d",
-      "title": "文藝春秋 池井戸潤『俺たちの箱根駅伝』応援プレゼントキャンペーン",
-      "url": "https://books.bunshun.jp/articles/-/11539",
-      "organizer": "文藝春秋",
-      "prize": "A賞：箱根ホテル小涌園 宿泊券（2組4名様）",
-      "deadline": "2027-01-05",
-      "notes": "Xにハッシュタグ付きでポスト＆フォームに感想を入力して応募",
-      "channel": "web_x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-d5524ab451",
-      "title": "#秘密の洋志くん 公開キャンペーン",
-      "url": "https://x.com/INGRACE_MUK",
-      "organizer": "INGRACE",
-      "prize": "岩瀬洋志さんの直筆サイン＆お名前入りドライヤー",
-      "deadline": "2027-01-06",
-      "notes": "応募方法: X/Instagram / 公式Xをフォローし対象投稿をリポスト、またはInstagramでシェア / 購入不要（アカウントの用意は必要）",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-6bbdc0bbcf",
-      "title": "どうとんぼり神座 神座で使えるお食事券1,000円分を抽選でプレゼント",
-      "url": "https://x.com/kamukura_PR",
-      "organizer": "どうとんぼり神座",
-      "prize": "",
-      "deadline": "2027-01-08",
-      "notes": "X（Twitter）アカウントで毎日その場で当たる",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-acc57988ef",
-      "title": "タカラトミーアーツ 「PERIHAPI! おきがえちゅう ディズニースティッチ」再投稿キャンペーン",
-      "url": "https://www.takaratomy-arts.co.jp/campaign/c/89/",
-      "organizer": "タカラトミーアーツ",
-      "prize": "",
-      "deadline": "2027-01-10",
-      "notes": "Instagramアカウントで応募",
-      "channel": "web_insta",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-62203f7607",
-      "title": "新岩手農業協同組合 冬アスパラガス（400g）",
-      "url": "https://www.jaiwate.or.jp/shin-iwate/present/",
-      "organizer": "新岩手農業協同組合",
-      "prize": "冬アスパラガス（400g）（2名様）",
-      "deadline": "2027-01-10",
-      "notes": "難しすぎる！？と評判のJA新いわて脳トレクイズ！今月も是非挑戦してみて下さいネ♪見事正解した方の中から抽選で、JA新いわての賞品をプレゼントいたします！今月のプレゼントは...冬アスパラガス（400g）を2名様にプレゼント！",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-06145bd939",
-      "title": "#MILKで充電中 キャンペーン",
-      "url": "https://chargespot.jp/special/milk/",
-      "organizer": "株式会社INFORICH",
-      "prize": "A賞：チャースポーチ（100名）、B賞：チャースポ クリアファイル（300名）、C賞：CHARGESPOT × M!LK コラボ ロゴステッカー（700名）（1,100 名様）",
-      "deadline": "2027-01-11",
-      "notes": "応募方法: X/Instagram / CHARGESPOT公式アカウントをフォローし、CHARGESPOTのバッテリーをレンタルして撮影した画像を、指定ハッシュタグを付けて投稿",
-      "channel": "web_insta",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-d3787b5ecc",
-      "title": "贅沢搾りデラックス 3本セットが200名様に当たるInstagramキャンペーン",
-      "url": "https://www.instagram.com/zeitaku_s/p/Dg9Onn4hnro/",
-      "organizer": "アサヒビール",
-      "prize": "贅沢搾りデラックス 3本セット（200名様）",
-      "deadline": "2027-01-11",
-      "notes": "Instagramフォロー&いいねで応募",
-      "channel": "instagram",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-f0da61b68e",
-      "title": "VAJデジタルデザイン ファミマでプリペイドカード(POSAカード)を買ってえらべるギフト（コード）が抽選で当たる！キャンペーン",
-      "url": "https://vdpro.jp/fm.posacards14/",
-      "organizer": "VAJデジタルデザイン",
-      "prize": "",
-      "deadline": "2027-01-12",
-      "notes": "商品を購入して応募",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-921d958110",
-      "title": "ユニ・チャーム シルコットノンアルコール除菌ウェットティッシュ外出用スリムタイプ10枚×3パック",
-      "url": "https://www.unicharm.co.jp/ja/member/present.html",
-      "organizer": "ユニ・チャーム",
-      "prize": "シルコットノンアルコール除菌ウェットティッシュ外出用スリムタイプ10枚×3パック（60名様）",
-      "deadline": "2027-01-13",
-      "notes": "クイズに答えて応募！かんたん応募サービスにご登録いただいている方で、クイズに正解された方の中から抽選でプレゼント！今月は、『シルコットノンアルコール除菌ウェットティッシュ外出用スリムタイプ10枚×3パック』を60名様にプレゼント！ 締切：2027年1月13日 (水) 9:00 ※かんたん応募サービス登録・ログイン必要",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-90207a721b",
-      "title": "全国農業協同組合連合会 新潟県本部 新潟県産促成山菜3種（たらの芽、うるい、ふきのとう）詰め合わせ",
-      "url": "https://www.zennoh.or.jp/nt/news/2026/111890.html",
-      "organizer": "全国農業協同組合連合会 新潟県本部",
-      "prize": "新潟県産促成山菜3種（たらの芽、うるい、ふきのとう）詰め合わせ（10名様）",
-      "deadline": "2027-01-13",
-      "notes": "「ＪＡ全農にいがた」のホームページからアンケートにお答えいただくと、「新潟県産促成山菜３種（たらの芽、うるい、ふきのとう）詰め合わせ」が抽選で１０名様に当たる",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-fe327cc244",
-      "title": "学研 ニューブロック作品コンテスト2026 冬",
-      "url": "https://newblock.jp/nb2026winter/",
-      "organizer": "学研",
-      "prize": "",
-      "deadline": "2027-03-31",
-      "notes": "写真を投稿して応募",
-      "channel": "web_insta",
       "status": "pending",
       "applied_at": ""
     }
