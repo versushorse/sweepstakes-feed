@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T18:44:57+09:00",
+  "updated_at": "2026-12-17T11:03:37+09:00",
   "sources_used": [
     "atari-ba",
     "kensho-everyday",
@@ -16,30 +16,6 @@
     "gemini"
   ],
   "campaigns": [
-    {
-      "id": "auto-08a5d3ea69",
-      "title": "カネボウ ALLIE 先行体験キャンペーン",
-      "url": "https://x.com/alliepr_jp/status/2130588270593802630",
-      "organizer": "カネボウ",
-      "prize": "",
-      "deadline": "2026-12-16",
-      "notes": "X（Twitter）アカウントでその場で当たる",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-e1d8b605d7",
-      "title": "学研 エンタメ心理学児童書 『人間の攻略法』シリーズ 2巻セットのモニターを大募集",
-      "url": "https://x.com/gakken_zukan/status/2131244579781570695",
-      "organizer": "学研",
-      "prize": "",
-      "deadline": "2026-12-16",
-      "notes": "X（Twitter）アカウントで応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
     {
       "id": "auto-73af247277",
       "title": "Amazonギフトカード1,000円分が200名様に当たる！ソニーネットワークコミュニケーションズのInstagramキャンペーン",
@@ -401,6 +377,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-c47af8af94",
+      "title": "モンスターハンターNow 新シーズン開幕！記念キャンペーン",
+      "url": "https://x.com/mh_now",
+      "organizer": "モンスターハンターNow",
+      "prize": "",
+      "deadline": "2026-12-20",
+      "notes": "X（Twitter）アカウントで毎日その場で当たる",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-2b4c164462",
       "title": "ローソンオリジナル菓子 無料クーポンが毎日1万名様にその場で当たるXキャンペーン",
       "url": "https://www.lawson.co.jp/lab/tsuushin/art/1534608_4659.html",
@@ -509,6 +497,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-b436ff0c0e",
+      "title": "Amazonギフトカード最大1万円分が最大777名様に当たる！TOON8のXキャンペーン",
+      "url": "https://x.com/Toon8_20260605/status/2133166252466250012",
+      "organizer": "トゥーンちゃん/TOON8【フジテレビ公式】",
+      "prize": "Amazonギフトカード最大1万円分（777名様）",
+      "deadline": "2026-12-21",
+      "notes": "Xフォロー&リポスト・引用ポスト・投票コメントで応募",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-60dcf024c0",
       "title": "dアニメストア 会いに行きたい私の推しキャラ",
       "url": "https://x.com/docomo_anime",
@@ -557,6 +557,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-7065480280",
+      "title": "plus eau(プリュスオー) リポルムシャンプー＆トリートメントが300名様に当たる！LIPSのアプリキャンペーン",
+      "url": "https://lipscosme.com/sample_campaigns/12468",
+      "organizer": "LIPS×plus eau",
+      "prize": "plus eau(プリュスオー) リポルムシャンプー＆トリートメント（300名様）",
+      "deadline": "2026-12-22",
+      "notes": "LIPSアプリでアンケート回答で応募",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-81218f4e40",
       "title": "えらべるPay最大5万円分、Realforce×ガンダム キーボードが520名様にその場で or 後日当たる！ジージェネエターナルのXキャンペーン",
       "url": "https://x.com/ggene_eternal",
@@ -588,6 +600,18 @@
       "prize": "",
       "deadline": "2026-12-22",
       "notes": "X（Twitter）アカウントで毎日その場で当たる",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-3776c9b77e",
+      "title": "花王 お家ぴかぴかセットが100名様にその場で当たるXキャンペーン",
+      "url": "https://x.com/KaoCorporate_jp",
+      "organizer": "花王",
+      "prize": "花王 お家ぴかぴかセット（100名様）",
+      "deadline": "2026-12-22",
+      "notes": "Xフォロー&リポストで応募",
       "channel": "x",
       "status": "pending",
       "applied_at": ""
@@ -625,6 +649,18 @@
       "deadline": "2026-12-23",
       "notes": "JAしまね懸賞生活 / 12月は「島根県産原木乾椎茸こうこ」が当たる！ / ○島根県内の農業生産者へ向けた応援メッセージを募集",
       "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-e4abc43f38",
+      "title": "パールインブルー コミケ出展記念PV公開キャンペーン",
+      "url": "https://x.com/Pearl_in_Blue",
+      "organizer": "パールインブルー",
+      "prize": "",
+      "deadline": "2026-12-23",
+      "notes": "X（Twitter）アカウントで毎日応募",
+      "channel": "x",
       "status": "pending",
       "applied_at": ""
     },
@@ -1001,6 +1037,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-2724782982",
+      "title": "KADOKAWA 秋田みやび先生・しのとうこ先生 直筆合同サイン色紙を6名様にプレゼント！",
+      "url": "https://www.kadokawa.co.jp/topics/18734/",
+      "organizer": "KADOKAWA",
+      "prize": "秋田みやび先生・しのとうこ先生 直筆合同サイン色紙（6名）",
+      "deadline": "2026-12-30",
+      "notes": "抽選で当たる / 応募フォーム(簡単)",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-0c5ae26df5",
       "title": "AEON Pay・WAONチャージキャンペーン",
       "url": "https://www.waon.net/campaign/202612_chargecp/",
@@ -1033,18 +1081,6 @@
       "deadline": "2026-12-31",
       "notes": "今月のプレゼント / 12月のプレゼントはプレッチェルアシュテン選手のサイン色紙です / ○サンフラワーズへの応援のメッセージを記入の上応募してください。",
       "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-d772f2efaa",
-      "title": "GINONで忘年会！キャンペーン",
-      "url": "https://www.asahibeer.co.jp/brand/ginon/cp/261201-261231/",
-      "organizer": "アサヒビール",
-      "prize": "GINON 6缶パック、吉岡里帆サイン入りタンブラー（200 名様）",
-      "deadline": "2026-12-31",
-      "notes": "応募方法: X / 日本国内在住の方でXアカウントをお持ちの方。アサヒビール公式Xアカウント(@asahibeer_jp)をフォローし、飲食店でGINONを注文してタンブラーが写っている写真、またはお家でGINON缶が写っている写真を、指定のハッシュタグ「#GINONで忘年会」とメンションをつけてXに投稿する（20歳以上限定）。",
-      "channel": "web_x",
       "status": "pending",
       "applied_at": ""
     },
@@ -1417,42 +1453,6 @@
       "deadline": "2027-01-04",
       "notes": "アンケートに答えて応募 / 詳細: https://www.mystery.co.jp/static/lp/mystery-tv_novel/",
       "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-a87b20adf6",
-      "title": "TVガイドWeb 4K Mini LED液晶レグザや、富士フイルム instax mini Evo 2を合計17名様にプレゼント！",
-      "url": "https://www.tvguide.or.jp/news/bigp2027/",
-      "organizer": "TVガイドWeb",
-      "prize": "TVS REGZA タイムシフトマシン搭載 4K Mini LED液晶レグザ 50Z890S 1名（17名）",
-      "deadline": "2027-01-04",
-      "notes": "抽選で当たる / アンケート(普通)",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-75f01145f3",
-      "title": "VELTRA 成田↔カルガリー 往復航空券（エコノミークラス）",
-      "url": "https://www.veltra.com/jp/special/north-america/canada/alberta-winter/",
-      "organizer": "VELTRA",
-      "prize": "成田↔カルガリー 往復航空券（エコノミークラス）（1名様）",
-      "deadline": "2027-01-04",
-      "notes": "VELTRA（ベルトラ）×アルバータ州観光公社 アンケートに答えた方から抽選で1名様にカルガリーへの往復航空券をプレゼント！",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-6b83f6e62e",
-      "title": "再春館製薬所 ドモホルンリンクル 2027年の美容初めにキャンペーン",
-      "url": "https://x.com/domo_hada",
-      "organizer": "再春館製薬所",
-      "prize": "ドモホルンリンクル基本4点＋バスソルト サンプルセット（300名様）",
-      "deadline": "2027-01-04",
-      "notes": "X（Twitter）アカウントで毎日その場で当たる",
-      "channel": "x",
       "status": "pending",
       "applied_at": ""
     }
