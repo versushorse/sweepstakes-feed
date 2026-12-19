@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T10:14:30+09:00",
+  "updated_at": "2026-12-19T10:03:25+09:00",
   "sources_used": [
     "atari-ba",
     "kensho-everyday",
@@ -16,66 +16,6 @@
     "gemini"
   ],
   "campaigns": [
-    {
-      "id": "auto-19d8930e47",
-      "title": "LINE ポコポコのXでえらべるPay100円分が333名様に当たるキャンペーン",
-      "url": "https://x.com/LINE_PKPK_JP/status/2132309622061240542",
-      "organizer": "LINE ポコポコ｜LINEヤフー",
-      "prize": "えらべるPay100円分（333名様）",
-      "deadline": "2026-12-18",
-      "notes": "フォロー&リポスト後スクショをリプライで応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-5d6871bcff",
-      "title": "【抽選でマイクラドリルの最新刊が当たる！】この冬はKADOKAWAの4～6歳向けドリルで数や時計の読み方を身につけよう！",
-      "url": "https://yomeruba.com/campaign/present/entry-321955.html",
-      "organizer": "KADOKAWA",
-      "prize": "A賞：論理的思考力も伸びるドリル［かず・けいさん・プログラミング］（3名様）",
-      "deadline": "2026-12-18",
-      "notes": "アンケートに答えて応募",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-686bcce7b2",
-      "title": "サントリー ノンデネドリンクチケット お酒2本分が100名様に当たるXキャンペーン",
-      "url": "https://x.com/suntory/status/2131192244543844376",
-      "organizer": "サントリー",
-      "prize": "ノンデネドリンクチケット お酒2本分（100名様）",
-      "deadline": "2026-12-18",
-      "notes": "Xフォロー&リプライ・引用ポストで応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-221d04649b",
-      "title": "ビックリマン・ワンダーコレクション 秋の夜長にワンコレ！キャンペーン",
-      "url": "https://x.com/bikkuriman_wc",
-      "organizer": "ビックリマン・ワンダーコレクション",
-      "prize": "",
-      "deadline": "2026-12-18",
-      "notes": "X（Twitter）アカウントで毎日その場で当たる",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-91a1333a87",
-      "title": "ファミリーマートお買物券1,000円分が10名様に当たる！楽天ブックス 推し楽のXキャンペーン",
-      "url": "https://x.com/oshiraku/status/2128655575244587335",
-      "organizer": "楽天ブックス 推し楽｜楽天グループ株式会社",
-      "prize": "ファミリーマートお買物券1,000円分（10名様）",
-      "deadline": "2026-12-18",
-      "notes": "Xフォロー&引用リポストで応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
     {
       "id": "auto-6b7e003597",
       "title": "【アスビー仙台長町店】ガシャポンバンダイオフィシャルショップ OPEN記念キャンペーン",
@@ -221,6 +161,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-92d3b7e76f",
+      "title": "Yahoo!ショッピング 3日連続その場で当たる",
+      "url": "https://x.com/yahoo_shopping",
+      "organizer": "Yahoo!ショッピング",
+      "prize": "",
+      "deadline": "2026-12-20",
+      "notes": "X（Twitter）アカウントで毎日その場で当たる",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-64e4752aa7",
       "title": "【TSUTAYA西荻窪店】ガシャポンバンダイオフィシャルショップ TSUTAYA西荻窪店OPEN記念",
       "url": "https://x.com/GBO_t_nsogkb",
@@ -329,6 +281,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-964ee625df",
+      "title": "サンスター Ora2 Feels ステインクリア ペースト ミニアソートセットが100名様に当たる！Mimi Beautyのモニターキャンペーン",
+      "url": "https://mimist.mimitv.jp/projects/4qW9O2j3ZGvExLQT6A1kANbJdwL1o750",
+      "organizer": "mimist×サンスター",
+      "prize": "Ora2 Feels ステインクリア ペースト ミニアソートセット（100名様）",
+      "deadline": "2026-12-20",
+      "notes": "mimist IDでアンケート回答で応募",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-777ab7b20e",
       "title": "デジタルギフト500円分が100名様に当たる！ゴンチャのアンケートキャンペーン",
       "url": "https://x.com/gongcha_japan/status/2133109968941281316",
@@ -337,6 +301,18 @@
       "deadline": "2026-12-20",
       "notes": "WEBアンケート回答で応募",
       "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-d4980b3eed",
+      "title": "トランシーノ 薬用メラノシグナルエッセンスEXが130名様に当たる！Mimi BeautyのX・Instagramモニターキャンペーン",
+      "url": "https://mimist.mimitv.jp/projects/AN5zepj89dyVkvQTeG3xYJG0gEonWv1w",
+      "organizer": "Mimi Beauty×第一三共ヘルスケア",
+      "prize": "トランシーノ 薬用メラノシグナルエッセンスEX（130名様）",
+      "deadline": "2026-12-20",
+      "notes": "mimist IDでアンケート回答で応募",
+      "channel": "web",
       "status": "pending",
       "applied_at": ""
     },
@@ -653,6 +629,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-3105b856e6",
+      "title": "魚べい クリスマスキャンペーン",
+      "url": "https://x.com/uobei_jp",
+      "organizer": "魚べい",
+      "prize": "",
+      "deadline": "2026-12-22",
+      "notes": "X（Twitter）アカウントで毎日応募",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-060c4fb722",
       "title": "龍名館 1899プレゼントクラブ",
       "url": "https://1899.jp/1899park/",
@@ -766,6 +754,18 @@
       "url": "https://x.com/mizuhash/status/2132762605735575694",
       "organizer": "水橋保寿堂製薬",
       "prize": "EMAKED エマーキット まつ毛美容液 ミニサイズ（約1ヶ月分）（300名様）",
+      "deadline": "2026-12-24",
+      "notes": "Xフォロー&リポストで応募",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-cd3697a082",
+      "title": "JALマイル 1,000マイルが300名様にその場で当たる！JALのXキャンペーン",
+      "url": "https://x.com/JAL_Official_jp/status/2133759173527769368",
+      "organizer": "JAL公式｜日本航空株式会社",
+      "prize": "JALマイル 1000マイル（300名様）",
       "deadline": "2026-12-24",
       "notes": "Xフォロー&リポストで応募",
       "channel": "x",
@@ -917,6 +917,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-1d7b64eb80",
+      "title": "DMMポイント500円分が200名様にその場で当たる！DMMブックスのXキャンペーン",
+      "url": "https://x.com/DMM_DigitalBook",
+      "organizer": "DMMブックス｜DMM.com",
+      "prize": "DMMポイント500円分（200名様）",
+      "deadline": "2026-12-25",
+      "notes": "Xフォロー&リポストで応募",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-b3047c8b15",
       "title": "PHP研究所 PHPINTERFACE 図書カード500円分(5名様)",
       "url": "https://www.php.co.jp/news/info/article-40375.php",
@@ -925,6 +937,18 @@
       "deadline": "2026-12-25",
       "notes": "今月のお題は【江戸300藩のうち、あなたが注目している藩は？ / 投稿いただいた方の中から抽選で図書カード500円分を5名様にプレゼントします。",
       "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-bb2ec88339",
+      "title": "えらべるPay 200円分が250名様に当たる！リラックマ ごゆるりパズルのXキャンペーン",
+      "url": "https://x.com/Goyururi_puzzle/status/2133759169786450166",
+      "organizer": "リラックマ ごゆるりパズル【公式】",
+      "prize": "えらべるPay 200円分（250名様）",
+      "deadline": "2026-12-25",
+      "notes": "アプリ事前登録後、Xフォロー&リポストで応募",
+      "channel": "x",
       "status": "pending",
       "applied_at": ""
     },
@@ -941,26 +965,14 @@
       "applied_at": ""
     },
     {
-      "id": "auto-c4764014ab",
-      "title": "ネピア鼻セレブティシュがその場で当たる",
-      "url": "https://x.com/e_nepia_",
-      "organizer": "ネピア",
-      "prize": "",
+      "id": "auto-207fbcd559",
+      "title": "スタバドリンク券 700円相当が300名様に当たる！MiraiMindのXキャンペーン",
+      "url": "https://x.com/_MiraiMind/status/2133882845219389938",
+      "organizer": "MiraiMind【公式】",
+      "prize": "スタバドリンク券 700円相当（300名様）",
       "deadline": "2026-12-25",
-      "notes": "X（Twitter）アカウントで毎日その場で当たる",
+      "notes": "Xフォロー&いいね&引用ポストで応募",
       "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-635f6dc67c",
-      "title": "ベッセルホテルズ無料宿泊クーポンコードが10組20名様に当たる！ベッセルホテルズのX・Instagramキャンペーン",
-      "url": "https://www.vessel-hotel.jp/information/detail/?id=901193",
-      "organizer": "ベッセルホテルズ",
-      "prize": "ベッセルホテルズ無料宿泊クーポンコード（20名様）",
-      "deadline": "2026-12-25",
-      "notes": "Xフォロー&引用ポスト・Instagramフォロー&コメントで応募",
-      "channel": "web_insta",
       "status": "pending",
       "applied_at": ""
     },
@@ -1032,6 +1044,18 @@
       "prize": "A賞：山口一郎 直筆サイン入りポスター（30名様）",
       "deadline": "2026-12-27",
       "notes": "商品を購入して応募",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-e6a715862f",
+      "title": "ブティック社 特選街web プレゼントキャンペーン",
+      "url": "https://tokusengai.com/contact/present",
+      "organizer": "ブティック社",
+      "prize": "",
+      "deadline": "2026-12-28",
+      "notes": "アンケートに答えて応募",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
@@ -1428,30 +1452,6 @@
       "prize": "8x4MEN デオドラントパテ サンプル",
       "deadline": "2026-12-31",
       "notes": "抽選で当たる / アンケート(普通)",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-faf00b1f6b",
-      "title": "花王 8x4デオドラントパテを",
-      "url": "https://www.kao.co.jp/8x4/pate_cp/",
-      "organizer": "花王",
-      "prize": "8x4デオドラントパテ",
-      "deadline": "2026-12-31",
-      "notes": "先着プレゼント / アンケート(普通)",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-a0b33d345f",
-      "title": "長崎県 雲仙あかね豚冷凍ハンバーグ2個入り3袋セット",
-      "url": "https://www.pref.nagasaki.jp/doc/55167.html",
-      "organizer": "長崎県",
-      "prize": "雲仙あかね豚冷凍ハンバーグ2個入り3袋セット（30名様）",
-      "deadline": "2026-12-31",
-      "notes": "「つたえる県ながさき」R8.12月号プレゼント 賞品：雲仙あかね豚冷凍ハンバーグ2個入り3袋セット 30名様 雲仙の豊かな自然の中で、とうもろこしにお米をブレンドしたオリジナルの飼料と雲仙岳のおいしいお水で、丹精込めて育てられた「雲仙あかね豚」は、柔らかな肉質と脂身の甘みが特長です。 ※つたえる県ながさき第128号(令和8年12月号)を見てご応募ください。",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
