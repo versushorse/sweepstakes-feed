@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T10:03:25+09:00",
+  "updated_at": "2026-12-20T09:25:57+09:00",
   "sources_used": [
     "atari-ba",
     "kensho-everyday",
@@ -17,74 +17,14 @@
   ],
   "campaigns": [
     {
-      "id": "auto-6b7e003597",
-      "title": "【アスビー仙台長町店】ガシャポンバンダイオフィシャルショップ OPEN記念キャンペーン",
-      "url": "https://x.com/GBO_as_sndai",
-      "organizer": "【アスビー仙台長町店】ガシャポンバンダイオフィシャルショップ",
-      "prize": "",
-      "deadline": "2026-12-19",
-      "notes": "X（Twitter）アカウントで毎日その場で当たる",
+      "id": "auto-672679b314",
+      "title": "2027年版パナソニック ホームズ カレンダーが200名様にその場で当たるXキャンペーン",
+      "url": "https://x.com/panasonic_homes",
+      "organizer": "パナソニック ホームズ",
+      "prize": "2027年版パナソニック ホームズ カレンダー（200名様）",
+      "deadline": "2026-12-20",
+      "notes": "Xフォロー&リポスト後URLから応募",
       "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-6861863795",
-      "title": "ジョイフル フォロー＆リポストキャンペーン",
-      "url": "https://x.com/joyfull_info",
-      "organizer": "ジョイフル",
-      "prize": "",
-      "deadline": "2026-12-19",
-      "notes": "X（Twitter）アカウントで毎日その場で当たる",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-1aacd2b119",
-      "title": "ルルルン ハイドラシリーズ フェイスマスク3枚セットが100名様に当たるプレゼントキャンペーン",
-      "url": "https://lululun.com/shop/information/20261215",
-      "organizer": "ルルルン",
-      "prize": "ルルルン ハイドラシリーズ フェイスマスク3枚セット（100名様）",
-      "deadline": "2026-12-19",
-      "notes": "WEBフォーム入力で応募",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-6c32fb1e35",
-      "title": "杖と剣の伝説 コラボ決定記念キャンペーン",
-      "url": "https://x.com/tsueken_JP",
-      "organizer": "杖と剣の伝説",
-      "prize": "えらべるPay最大5万円分（2,000名様）",
-      "deadline": "2026-12-19",
-      "notes": "X（Twitter）アカウントで毎日その場で当たる",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-105957ff1e",
-      "title": "東京ガールズコレクション マイナビ TGC 2027 S/S キャンペーン",
-      "url": "https://x.com/TGCnews",
-      "organizer": "東京ガールズコレクション",
-      "prize": "",
-      "deadline": "2026-12-19",
-      "notes": "X（Twitter）アカウントで毎日応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-a34bedb28d",
-      "title": "東京中央ネット 日本橋美人商品やクッキー、羊羹、フライパン、枕など(合計17名様)",
-      "url": "https://www.web.tokyochuo.net/blank-10",
-      "organizer": "東京中央ネット",
-      "prize": "日本橋美人商品やクッキー、羊羹、フライパン、枕など(合計17名様)",
-      "deadline": "2026-12-19",
-      "notes": "中央区ブランドプレゼント / 日本橋美人商品やクッキー、羊羹、フライパン、枕など、中央区内の豊富な企業商品などを「中央区ブランド」として、毎月ご提供しています。",
-      "channel": "web",
       "status": "pending",
       "applied_at": ""
     },
@@ -665,6 +605,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-42a22403cd",
+      "title": "soundpeats株式会社 ワイヤレスイヤホン・Bluetoothスピーカー",
+      "url": "https://jp.soundpeats.com/pages/lucky-bag-2027",
+      "organizer": "soundpeats株式会社",
+      "prize": "ワイヤレスイヤホン・Bluetoothスピーカー（60名様）",
+      "deadline": "2026-12-23",
+      "notes": "【参加方法】 ① キャンペーン特設ページにアクセス ② メールアドレスを登録 ③ 福引きルーレットにチャレンジ抽選結果はその場でわかります。さらに、メール登録者限定で、SOUNDPEATS 福袋2027の購入に使える10%OFFクーポンもプレゼント！",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-6526371161",
       "title": "えらべるPay最大1,000円分が200名様にその場で当たる！シーホース三河のXキャンペーン",
       "url": "https://x.com/go_seahorses",
@@ -929,6 +881,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-9d006ab5f9",
+      "title": "Giftto Point 最大500円分が250名様にその場で当たるXキャンペーン",
+      "url": "https://x.com/giftto_official/status/2133789373732929990",
+      "organizer": "Giftto｜ダウジャパン株式会社",
+      "prize": "Giftto Point 最大500円分（250名様）",
+      "deadline": "2026-12-25",
+      "notes": "Xフォロー&リポスト、キャンペーンサイトで応募",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-b3047c8b15",
       "title": "PHP研究所 PHPINTERFACE 図書カード500円分(5名様)",
       "url": "https://www.php.co.jp/news/info/article-40375.php",
@@ -937,6 +901,18 @@
       "deadline": "2026-12-25",
       "notes": "今月のお題は【江戸300藩のうち、あなたが注目している藩は？ / 投稿いただいた方の中から抽選で図書カード500円分を5名様にプレゼントします。",
       "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-8734126fdc",
+      "title": "PayPayポイント最大1万円分が500名様に当たる！LINE マジマジのXキャンペーン",
+      "url": "https://x.com/line_mgmg_jp/status/2133849771936993479",
+      "organizer": "LINE マジマジ",
+      "prize": "PayPayポイント最大1万円分（500名様）",
+      "deadline": "2026-12-25",
+      "notes": "Xフォロー&リポストで応募",
+      "channel": "x",
       "status": "pending",
       "applied_at": ""
     },
@@ -985,6 +961,18 @@
       "deadline": "2026-12-25",
       "notes": "おなじみの「キットカット」が可愛らしいサンタクロースの姿に！今回は、クリスマス気分を盛り上げてくれるシーズン限定の「キットカット ホリデイサンタ」3種セットを抽選で3名様にプレゼントします♪ ※3ページ目に応募バナーがあります",
       "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-576c1a5d02",
+      "title": "冷凍グルメセットや、あったかグルメセットなどが100名様に当たる！味の素のXキャンペーン",
+      "url": "https://x.com/ajinomoto/status/2131192253582365109",
+      "organizer": "味の素",
+      "prize": "冷凍グルメセット、あったかグルメセットや、おうちバラエティセット（100名様）",
+      "deadline": "2026-12-25",
+      "notes": "Xフォロー&リポストで応募",
+      "channel": "x",
       "status": "pending",
       "applied_at": ""
     },
@@ -1452,6 +1440,18 @@
       "prize": "8x4MEN デオドラントパテ サンプル",
       "deadline": "2026-12-31",
       "notes": "抽選で当たる / アンケート(普通)",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-5e574f68b2",
+      "title": "MOVIE Collection ムビコレ 映画『あなたを信じてる』特別試写会イベント",
+      "url": "https://www.moviecollection.jp/present/316719/",
+      "organizer": "MOVIE Collection ムビコレ",
+      "prize": "映画『あなたを信じてる』特別試写会イベント（10名様）",
+      "deadline": "2027-01-03",
+      "notes": "【監督登壇】『あなたを信じてる』特別試写会イベントに10組20名様をご招待！日時：2027年1月13日（水）18:30開場／19:00開映 ※本編78分。上映後トークイベントを開催。21:00頃終了予定 会場：日比谷図書文化館 地下1階日比谷コンベンションホール（大ホール）（東京都千代田区日比谷公園1-4）ゲスト：シャルロット・ドゥヴィレール（本作共同監督／オンライン登壇）",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
