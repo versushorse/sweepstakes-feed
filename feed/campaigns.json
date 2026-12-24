@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T10:59:35+09:00",
+  "updated_at": "2026-12-24T11:14:44+09:00",
   "sources_used": [
     "atari-ba",
     "kensho-everyday",
@@ -16,138 +16,6 @@
     "gemini"
   ],
   "campaigns": [
-    {
-      "id": "auto-cd9b9703d8",
-      "title": "JAしまね 島根県産原木乾椎茸こうこ260g(5名様)",
-      "url": "https://ja-shimane.jp/archives/6924/",
-      "organizer": "JAしまね",
-      "prize": "島根県産原木乾椎茸こうこ260g(5名様)",
-      "deadline": "2026-12-23",
-      "notes": "JAしまね懸賞生活 / 12月は「島根県産原木乾椎茸こうこ」が当たる！ / ○島根県内の農業生産者へ向けた応援メッセージを募集",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-42a22403cd",
-      "title": "soundpeats株式会社 ワイヤレスイヤホン・Bluetoothスピーカー",
-      "url": "https://jp.soundpeats.com/pages/lucky-bag-2027",
-      "organizer": "soundpeats株式会社",
-      "prize": "ワイヤレスイヤホン・Bluetoothスピーカー（60名様）",
-      "deadline": "2026-12-23",
-      "notes": "【参加方法】 ① キャンペーン特設ページにアクセス ② メールアドレスを登録 ③ 福引きルーレットにチャレンジ抽選結果はその場でわかります。さらに、メール登録者限定で、SOUNDPEATS 福袋2027の購入に使える10%OFFクーポンもプレゼント！",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-6526371161",
-      "title": "えらべるPay最大1,000円分が200名様にその場で当たる！シーホース三河のXキャンペーン",
-      "url": "https://x.com/go_seahorses",
-      "organizer": "シーホース三河",
-      "prize": "えらべるPay最大1,000円分（200名様）",
-      "deadline": "2026-12-23",
-      "notes": "Xフォロー&リポスト後画像から応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-e4abc43f38",
-      "title": "パールインブルー コミケ出展記念PV公開キャンペーン",
-      "url": "https://x.com/Pearl_in_Blue",
-      "organizer": "パールインブルー",
-      "prize": "",
-      "deadline": "2026-12-23",
-      "notes": "X（Twitter）アカウントで毎日応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-65d674a60f",
-      "title": "ファンケルポイント最大1,000ポイントが全員にもらえる！ファンケルランドのフォーチュンボックスキャンペーン",
-      "url": "https://www.fancl.co.jp/fanclland/index.html",
-      "organizer": "ファンケル",
-      "prize": "ファンケルポイント最大1,000ポイント（もれなく全員）",
-      "deadline": "2026-12-23",
-      "notes": "ファンケルIDでボックスを選んでWEB応募",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-888c74ed6b",
-      "title": "フタバ食品 フォロー＆リポストキャンペーン",
-      "url": "https://x.com/FUTABA_SACRE",
-      "organizer": "フタバ食品",
-      "prize": "",
-      "deadline": "2026-12-23",
-      "notes": "X（Twitter）アカウントで毎日その場で当たる",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-653dec50c3",
-      "title": "ヤマモリ・マイベストチョイスアワード",
-      "url": "https://yamamori-official-ecshop.jp/pages/award_kamameshi01",
-      "organizer": "ヤマモリ",
-      "prize": "",
-      "deadline": "2026-12-23",
-      "notes": "アンケートに答えて応募",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-bb8bfb3641",
-      "title": "ルル75周年 かぜのマストアイテム プレゼントキャンペーン",
-      "url": "https://form.run/@ouboformlulu75thcp/",
-      "organizer": "第一三共ヘルスケア",
-      "prize": "ルル75周年オリジナル かぜのマストアイテム（75名様）、くすり箱プロジェクト賞（4名様）、Wチャンス賞：ルルのご自愛セット詰め合わせ（150名様）（229 名様）",
-      "deadline": "2026-12-23",
-      "notes": "応募方法: Web / キャンペーン応募フォームより必要事項を記入の上応募 / 購入不要 / 詳細: https://www.daiichisankyo-hc.co.jp/site_lulu/lulu-a/75th/",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-d26e93163f",
-      "title": "日創プラス 12月22日「冬至」24時間限定！NIPLUXプレゼントキャンペーン",
-      "url": "https://www.instagram.com/niplux_official/",
-      "organizer": "日創プラス",
-      "prize": "①インバスケアセット：EMSヘッドスパ機器+酒粕バスパウダー（3名様）",
-      "deadline": "2026-12-23",
-      "notes": "Instagramアカウントで応募",
-      "channel": "instagram",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-164e95d17c",
-      "title": "森永 チョコモナカジャンボ セブン無料引換券が5名様に当たる！プチギフトのXキャンペーン",
-      "url": "https://x.com/petitgift_mdp",
-      "organizer": "プチギフト",
-      "prize": "森永 チョコモナカジャンボ セブンイレブン無料引換券（5名様）",
-      "deadline": "2026-12-23",
-      "notes": "Xフォロー＆リポストで応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-3391fcf798",
-      "title": "第一三共ヘルスケア 健康美塾 ロコベースリペア リップクリーム(10名様)",
-      "url": "https://www.daiichisankyo-hc.co.jp/kenko-bijuku/present/",
-      "organizer": "第一三共ヘルスケア 健康美塾",
-      "prize": "ロコベースリペア リップクリーム(10名様)",
-      "deadline": "2026-12-23",
-      "notes": "今月号のプレゼント / ロコベースリペア リップクリームを10名様にプレゼント。 / ○12月24日17時締切です。",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
     {
       "id": "auto-920d0e8cb9",
       "title": "DYNAMITE BOATRACE ミッドナイトボートレース キャンペーン",
@@ -821,6 +689,30 @@
       "applied_at": ""
     },
     {
+      "id": "auto-d8f0d41b00",
+      "title": "ガーディアンテイルズ 『仕事猫』コラボ開催記念キャンペーン",
+      "url": "https://x.com/GuardianTalesJP/status/2135707129294237759",
+      "organizer": "ガーディアンテイルズ",
+      "prize": "",
+      "deadline": "2026-12-29",
+      "notes": "X（Twitter）アカウントでその場で当たる",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-995ff64ef7",
+      "title": "恋と深空-Love and Deepspace- 終生添い遂ぐ道リリース記念キャンペーン",
+      "url": "https://x.com/LoveDeepspaceJP",
+      "organizer": "恋と深空-Love and Deepspace-",
+      "prize": "えらべるPay最大10,000円分（2,000名様）",
+      "deadline": "2026-12-29",
+      "notes": "X（Twitter）アカウントで毎日その場で当たる",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-2724782982",
       "title": "KADOKAWA 秋田みやび先生・しのとうこ先生 直筆合同サイン色紙を6名様にプレゼント！",
       "url": "https://www.kadokawa.co.jp/topics/18734/",
@@ -881,6 +773,42 @@
       "applied_at": ""
     },
     {
+      "id": "auto-d772f2efaa",
+      "title": "GINONで忘年会！キャンペーン",
+      "url": "https://www.asahibeer.co.jp/brand/ginon/cp/261201-261231/",
+      "organizer": "アサヒビール",
+      "prize": "GINON 6缶パック、吉岡里帆サイン入りタンブラー（200 名様）",
+      "deadline": "2026-12-31",
+      "notes": "応募方法: X / 日本国内在住の方でXアカウントをお持ちの方。アサヒビール公式Xアカウント(@asahibeer_jp)をフォローし、飲食店でGINONを注文してタンブラーが写っている写真、またはお家でGINON缶が写っている写真を、指定のハッシュタグ「#GINONで忘年会」とメンションをつけてXに投稿する（20歳以上限定）。",
+      "channel": "web_x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-d7d0cbe63f",
+      "title": "QUOカード500円分などが合計500名様にその場で当たる！競輪公式投票CTCのXキャンペーン",
+      "url": "https://x.com/ctc_knb/status/2135646605575364950",
+      "organizer": "競輪公式投票CTC",
+      "prize": "QUOカード500円分、武尊のオリジナルTシャツ（500名様）",
+      "deadline": "2026-12-31",
+      "notes": "Xフォロー＆リポスト後、動画をタップして抽選結果を確認",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-95a04847af",
+      "title": "giftee Box SELECT最大3,000円分が合計240名様にその場で当たる！JCBのX・アプリキャンペーン",
+      "url": "https://x.com/JCB_CARD/status/2135571348026225001",
+      "organizer": "JCB／株式会社ジェーシービー｜株式会社ジェーシービー",
+      "prize": "giftee Box SELECT最大3,000円分（240名様）",
+      "deadline": "2026-12-31",
+      "notes": "Xフォロー＆アプリ診断結果を投稿後、リンクから抽選",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-a17e5c4b83",
       "title": "「つよいこ」おためしスティック3本が毎月1,000名様に当たる！雪印ビーンスターク まめコミのキャンペーン",
       "url": "https://www.mamecomi.jp/trial/284/detail",
@@ -900,6 +828,18 @@
       "prize": "【先着7,500名】メリーズ おむつ 無料サンプル（7500名様）",
       "deadline": "2026-12-31",
       "notes": "メリーズから、先着で毎月合計7,500名様にご希望のおむつサンプルをプレゼント！",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-1f1c202527",
+      "title": "えらべるPay5,000円分、ビアードパパ200円ギフト券などが290名様に当たる！Shufoo!のプレゼントキャンペーン",
+      "url": "https://www.shufoo.net/pntweb/presentList.php",
+      "organizer": "Shufoo!（シュフー）｜株式会社ONE COMPATH",
+      "prize": "えらべるPay5,000円分、ビアードパパ200円ギフト券（290名様）",
+      "deadline": "2026-12-31",
+      "notes": "Shufoo! IDで無料で貯まるポイントを使って応募",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
@@ -984,6 +924,18 @@
       "prize": "711マイル（5,000名様）",
       "deadline": "2026-12-31",
       "notes": "エントリー&セブンマイルを特典に交換で応募",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-d0df7ad820",
+      "title": "マウスコンピューター 24.5型ゲーミングディスプレイ G-MASTER GB2591HSU-B1JA",
+      "url": "https://www.mouse-jp.co.jp/store/everyform/form.aspx?questionnaire=magazine_campaign",
+      "organizer": "マウスコンピューター",
+      "prize": "24.5型ゲーミングディスプレイ G-MASTER GB2591HSU-B1JA（1名様）",
+      "deadline": "2026-12-31",
+      "notes": "メルマガ会員様限定 12月のプレゼントはこちら！ゲームをより美しく滑らかに 24.5型ゲーミングディスプレイ G-MASTER GB2591HSU-B1JAが抽選で1名様に当たる！",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
@@ -1265,6 +1217,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-f81bf5d769",
+      "title": "特選街web 貝印『しっかり口が開くマルチシリコーンバッグ 1000ml』他",
+      "url": "https://tokusengai.com/_ct/17717669",
+      "organizer": "特選街web",
+      "prize": "貝印『しっかり口が開くマルチシリコーンバッグ 1000ml』他（3名様）",
+      "deadline": "2027-01-05",
+      "notes": "貝印のシリコーン保存バッグ『薄型 700ml』、『自立型 1000ml』、『しっかり口が開くマルチシリコーンバッグ 1000ml』を、各1名様、抽選で3名様にプレゼント。",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-bd2014077e",
       "title": "NEXCO西日本 大村湾パーキングエリア（上り線）お土産セット（5,000円相当）、ちわたや茶バター2本セット",
       "url": "https://yuyu-west.com/present/",
@@ -1301,6 +1265,30 @@
       "applied_at": ""
     },
     {
+      "id": "auto-209f49df5a",
+      "title": "My Kao マジックリン お風呂にピッタリ シトラスサボンの香り",
+      "url": "https://my.kao-kirei.com/sp-contents/fuufunohi/021/",
+      "organizer": "My Kao",
+      "prize": "マジックリン お風呂にピッタリ シトラスサボンの香り（22名様）",
+      "deadline": "2027-01-11",
+      "notes": "【連載】毎月22日は # ふうふの日｜ショートストーリー アンケートにご回答いただいた方の中から、「マジックリン お風呂にピッタリ シトラスサボンの香り」を22名様にプレゼント！ ※会員登録・ログイン必要",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-fde786475a",
+      "title": "エールミー めぐりズム医療機器「下着の内側面に貼るシート」",
+      "url": "https://my.kao-kirei.com/kirei-science/yellme/present/",
+      "organizer": "エールミー",
+      "prize": "めぐりズム医療機器「下着の内側面に貼るシート」（50名様）",
+      "deadline": "2027-01-11",
+      "notes": "アンケートにご回答いただいた方の中で、めぐりズム医療機器「下着の内側面に貼るシート」を50名様にプレゼント！ ※会員登録・ログイン必要",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-0753ee6203",
       "title": "北海道新聞 札幌交響楽団 第683回定期演奏会SS席ペア入場券",
       "url": "https://www.hokkaido-np.co.jp/article/1420613/",
@@ -1308,6 +1296,18 @@
       "prize": "札幌交響楽団 第683回定期演奏会SS席ペア入場券（2名様）",
       "deadline": "2027-01-11",
       "notes": "【1月11日締切】札幌交響楽団 第683回定期演奏会SS席ペア入場券を2組4名様 イスラエル出身の人気ソプラノ歌手、チェン・レイスが出演 2027年1月30日（土）午後5時開演、札幌コンサートホール・キタラ。 ※道新IDに会員登録、北海道新聞デジタルの記事タグを1つ以上フォロー（お好みのタグでOK）",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-b8ec5afba8",
+      "title": "ＪＡ全農長野「僕らはおいしい応援団」 JAみなみ信州の特産品「市田柿」(5名様)",
+      "url": "https://oishii.iijan.or.jp/present",
+      "organizer": "ＪＡ全農長野「僕らはおいしい応援団」",
+      "prize": "JAみなみ信州の特産品「市田柿」(5名様)",
+      "deadline": "2027-01-12",
+      "notes": "長野県のおいしい！プレゼント / JAみなみ信州「市田柿」を5名様にプレゼント！",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
@@ -1445,13 +1445,13 @@
       "applied_at": ""
     },
     {
-      "id": "auto-29e8160fb9",
-      "title": "ハウス食品 とっておきプロクオ企画 プロ クオリティシリーズ3種セット(50名様)",
-      "url": "https://housefoods.jp/products/special/proquality/promo.html",
-      "organizer": "ハウス食品 とっておきプロクオ企画",
-      "prize": "プロ クオリティシリーズ3種セット(50名様)",
-      "deadline": "2027-01-25",
-      "notes": "ハウス　とっておきプロクオキャンペーン / レトルトでレストラン品質のカレー・ハヤシを楽しめるプロ クオリティシリーズの「まろやかブレンド・中辛・ハヤシ」を3つセットにしてプレゼント。クイズとアンケートに回答で50名様に当たる！",
+      "id": "auto-1abc6cd066",
+      "title": "My Kao エマール、トイレマジックリン、強力カビハイターの3品セット",
+      "url": "https://my.kao-kirei.com/sp-contents/event/kao-ecolabo/2612/part1/",
+      "organizer": "My Kao",
+      "prize": "エマール、トイレマジックリン、強力カビハイターの3品セット（70名様）",
+      "deadline": "2027-01-24",
+      "notes": "アンケートにご回答いただいた方の中から、エマール、トイレマジックリン、強力カビハイターの3品セットを70名様にプレゼント！ ※会員登録・ログイン必要 ※応募バナーは2ページ目（後編）にあります",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
