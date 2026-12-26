@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T11:08:31+09:00",
+  "updated_at": "2026-12-26T11:03:02+09:00",
   "sources_used": [
     "atari-ba",
     "kensho-everyday",
@@ -16,270 +16,6 @@
     "gemini"
   ],
   "campaigns": [
-    {
-      "id": "auto-5bad836747",
-      "title": "ALOBABY クリスマス特別キャンペーン",
-      "url": "https://x.com/ALOBABYorganic",
-      "organizer": "ALOBABY",
-      "prize": "",
-      "deadline": "2026-12-25",
-      "notes": "X（Twitter）アカウントで毎日応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-08d87a5358",
-      "title": "BMW FROZEN EDITION スペシャルキャンペーン",
-      "url": "https://www.bmw.co.jp/ja/campaign/202612-frozen-edition.html",
-      "organizer": "BMW",
-      "prize": "BMW COLLECTION.ダッフル・バッグ（20名様）",
-      "deadline": "2026-12-25",
-      "notes": "アンケートに答えて応募",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-1d7b64eb80",
-      "title": "DMMポイント500円分が200名様にその場で当たる！DMMブックスのXキャンペーン",
-      "url": "https://x.com/DMM_DigitalBook",
-      "organizer": "DMMブックス｜DMM.com",
-      "prize": "DMMポイント500円分（200名様）",
-      "deadline": "2026-12-25",
-      "notes": "Xフォロー&リポストで応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-9d006ab5f9",
-      "title": "Giftto Point 最大500円分が250名様にその場で当たるXキャンペーン",
-      "url": "https://x.com/giftto_official/status/2133789373732929990",
-      "organizer": "Giftto｜ダウジャパン株式会社",
-      "prize": "Giftto Point 最大500円分（250名様）",
-      "deadline": "2026-12-25",
-      "notes": "Xフォロー&リポスト、キャンペーンサイトで応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-dfe93c402c",
-      "title": "LIFULL 5日間限定開催キャンペーン",
-      "url": "https://x.com/LIFULL_Corp",
-      "organizer": "LIFULL",
-      "prize": "",
-      "deadline": "2026-12-25",
-      "notes": "X（Twitter）アカウントで毎日その場で当たる",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-b3047c8b15",
-      "title": "PHP研究所 PHPINTERFACE 図書カード500円分(5名様)",
-      "url": "https://www.php.co.jp/news/info/article-40375.php",
-      "organizer": "PHP研究所 PHPINTERFACE",
-      "prize": "図書カード500円分(5名様)",
-      "deadline": "2026-12-25",
-      "notes": "今月のお題は【江戸300藩のうち、あなたが注目している藩は？ / 投稿いただいた方の中から抽選で図書カード500円分を5名様にプレゼントします。",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-8734126fdc",
-      "title": "PayPayポイント最大1万円分が500名様に当たる！LINE マジマジのXキャンペーン",
-      "url": "https://x.com/line_mgmg_jp/status/2133849771936993479",
-      "organizer": "LINE マジマジ",
-      "prize": "PayPayポイント最大1万円分（500名様）",
-      "deadline": "2026-12-25",
-      "notes": "Xフォロー&リポストで応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-099c385b53",
-      "title": "SHISEIDO アルティミューン パワライジング セラムなどが9名様に当たるXキャンペーン",
-      "url": "https://x.com/SHISEIDO_brand/status/2129863485412802586",
-      "organizer": "SHISEIDO｜資生堂",
-      "prize": "SHISEIDO アルティミューン パワライジング セラムなど（9名様）",
-      "deadline": "2026-12-25",
-      "notes": "Xフォロー&ボタンを選択してポストで応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-31776f60a4",
-      "title": "melt ほどけるバスタイムセットが毎日25名様・合計100名様にその場で当たるXキャンペーン",
-      "url": "https://x.com/meltbeauty_jp",
-      "organizer": "melt｜花王",
-      "prize": "melt（メルト） ほどけるバスタイムセット（毎日25名・合計100名様）",
-      "deadline": "2026-12-25",
-      "notes": "Xフォロー&リポスト後画像から応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-5544bc3384",
-      "title": "minikura クリスマスキャンペーン",
-      "url": "https://x.com/_minikura",
-      "organizer": "minikura",
-      "prize": "",
-      "deadline": "2026-12-25",
-      "notes": "X（Twitter）アカウントで毎日応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-bb2ec88339",
-      "title": "えらべるPay 200円分が250名様に当たる！リラックマ ごゆるりパズルのXキャンペーン",
-      "url": "https://x.com/Goyururi_puzzle/status/2133759169786450166",
-      "organizer": "リラックマ ごゆるりパズル【公式】",
-      "prize": "えらべるPay 200円分（250名様）",
-      "deadline": "2026-12-25",
-      "notes": "アプリ事前登録後、Xフォロー&リポストで応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-d95014a8ff",
-      "title": "えらべるPay最大1万円分が合計777名様にその場で当たる！七つの大罪 ～光と闇の交戦（グラクロ）～のXキャンペーン",
-      "url": "https://x.com/7taizai_GrandX",
-      "organizer": "【公式】七つの大罪 ～光と闇の交戦（グラクロ）～",
-      "prize": "えらべるPay最大1万円分（777名様）",
-      "deadline": "2026-12-25",
-      "notes": "Xフォロー＆リポスト後動画タップで応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-1005298282",
-      "title": "アピタ・ピアゴ アピタンからのクリスマスプレゼント",
-      "url": "https://x.com/apita_piago_uny",
-      "organizer": "アピタ・ピアゴ",
-      "prize": "",
-      "deadline": "2026-12-25",
-      "notes": "X（Twitter）アカウントで毎日応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-68eaf8885a",
-      "title": "カーネクスト クリスマスキャンペーン",
-      "url": "https://x.com/CARNEXT_JP",
-      "organizer": "カーネクスト",
-      "prize": "",
-      "deadline": "2026-12-25",
-      "notes": "X（Twitter）アカウントで毎日応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-1bfc572f2c",
-      "title": "クオカード クリスマスキャンペーン",
-      "url": "https://x.com/quocardofficial",
-      "organizer": "クオカード",
-      "prize": "",
-      "deadline": "2026-12-25",
-      "notes": "X（Twitter）アカウントで毎日応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-207fbcd559",
-      "title": "スタバドリンク券 700円相当が300名様に当たる！MiraiMindのXキャンペーン",
-      "url": "https://x.com/_MiraiMind/status/2133882845219389938",
-      "organizer": "MiraiMind【公式】",
-      "prize": "スタバドリンク券 700円相当（300名様）",
-      "deadline": "2026-12-25",
-      "notes": "Xフォロー&いいね&引用ポストで応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-f9b5e71700",
-      "title": "元気ママ応援プロジェクト キットカット ホリデイサンタ 3種セット",
-      "url": "https://genki-mama.com/articles/VbENI",
-      "organizer": "元気ママ応援プロジェクト",
-      "prize": "キットカット ホリデイサンタ 3種セット（3名様）",
-      "deadline": "2026-12-25",
-      "notes": "おなじみの「キットカット」が可愛らしいサンタクロースの姿に！今回は、クリスマス気分を盛り上げてくれるシーズン限定の「キットカット ホリデイサンタ」3種セットを抽選で3名様にプレゼントします♪ ※3ページ目に応募バナーがあります",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-576c1a5d02",
-      "title": "冷凍グルメセットや、あったかグルメセットなどが100名様に当たる！味の素のXキャンペーン",
-      "url": "https://x.com/ajinomoto/status/2131192253582365109",
-      "organizer": "味の素",
-      "prize": "冷凍グルメセット、あったかグルメセットや、おうちバラエティセット（100名様）",
-      "deadline": "2026-12-25",
-      "notes": "Xフォロー&リポストで応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-679fdca9dd",
-      "title": "北海道コカ･コーラ クリスマスプレゼント！運試しチャレンジ！",
-      "url": "https://x.com/hokkaidoccbc",
-      "organizer": "北海道コカ･コーラ",
-      "prize": "Coke ONドリンクチケット（毎日100名・合計500名様）",
-      "deadline": "2026-12-25",
-      "notes": "X（Twitter）アカウントで毎日その場で当たる",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-bb523e4687",
-      "title": "堺市農業協同組合 ケーキハウス リバージュ堺ふるさとお菓子詰め合わせセット",
-      "url": "https://www.ja-sakai.or.jp/tanken/present/",
-      "organizer": "堺市農業協同組合",
-      "prize": "ケーキハウス リバージュ堺ふるさとお菓子詰め合わせセット（3名様）",
-      "deadline": "2026-12-25",
-      "notes": "A堺市 今月のプレゼントクイズ ケーキハウス リバージュ 堺ふるさとお菓子詰め合わせセット 3名様 当選者発表：2027年1月8日(金)",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-11cb42baec",
-      "title": "近畿ろうきん クリスマスキャンペーン",
-      "url": "https://x.com/kinki_rokin",
-      "organizer": "近畿ろうきん",
-      "prize": "",
-      "deadline": "2026-12-25",
-      "notes": "X（Twitter）アカウントで毎日応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-acbc735cdf",
-      "title": "雪印メグミルクメンバー限定",
-      "url": "https://krs.bz/megmilk-snowbrand/m/m15a",
-      "organizer": "雪印メグミルク",
-      "prize": "",
-      "deadline": "2026-12-25",
-      "notes": "アンケートに答えて応募",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
     {
       "id": "auto-6c32fb1e35",
       "title": "杖と剣の伝説 コラボ開催記念キャンペーン",
@@ -336,6 +72,18 @@
       "prize": "モニター住宅資金 最大1,000万円分（合計8組様）",
       "deadline": "2026-12-27",
       "notes": "アンケートに答えて応募",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-b186f604d0",
+      "title": "サンタクロースからのプレゼントが当たる！",
+      "url": "https://www.coca-cola.com/jp/ja/brands/coca-cola",
+      "organizer": "コカ・コーラ",
+      "prize": "PayPayポイント（最大15,000ポイント）、ソウ・エクスペリエンス旅と体験のギフト、オーディオテクニカワイヤレスヘッドホン、Nintendo Switch 2、パナソニック ヘアードライヤー ナノケア ほか（11,155 名様）",
+      "deadline": "2026-12-27",
+      "notes": "応募方法: LINE/Web / 対象のコカ・コーラ社製品を購入して二次元コードのスキャンまたはCoke ON対応自販機での購入によりポイントを貯めて応募",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
@@ -473,6 +221,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-98cac3be1f",
+      "title": "フリー芸人ドットコム お笑い芸人出張券",
+      "url": "https://colorbox.main.jp/free/justice",
+      "organizer": "フリー芸人ドットコム",
+      "prize": "お笑い芸人出張券（3名様）",
+      "deadline": "2026-12-28",
+      "notes": "初出版記念！筋肉芸人を新年会によぼう！「お笑い芸人出張券」プレゼント!筋肉芸人ジャスティス岩倉の初出版「1日1回、誰かを笑顔に(尾関出版)」を記念しジャスティス岩倉が皆様の新年会で祝いのフライパン曲げを披露します！抽選3名様",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-e6a715862f",
       "title": "ブティック社 特選街web プレゼントキャンペーン",
       "url": "https://tokusengai.com/contact/present",
@@ -541,6 +301,18 @@
       "deadline": "2026-12-28",
       "notes": "メルマガ登録して応募",
       "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-4877c76798",
+      "title": "Gong cha（貢茶 / ゴンチャ） 紅はるか ミルクティー キャンペーン",
+      "url": "https://x.com/gongcha_japan",
+      "organizer": "Gong cha（貢茶 / ゴンチャ）",
+      "prize": "",
+      "deadline": "2026-12-29",
+      "notes": "X（Twitter）アカウントで毎日その場で当たる",
+      "channel": "x",
       "status": "pending",
       "applied_at": ""
     },
@@ -617,6 +389,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-ad484bdc0f",
+      "title": "BOAT RACE振興会 ボートレース プレゼントガチャ",
+      "url": "https://www.br-pregacha.jp/",
+      "organizer": "BOAT RACE振興会",
+      "prize": "出場レーサーサイン入り GPジャンパー（5名様）",
+      "deadline": "2026-12-31",
+      "notes": "LINEアカウントで応募",
+      "channel": "web_x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-d9760bd6b4",
       "title": "ENEOSサンフラワーズ プレッチェルアシュテン選手のサイン色紙(5名様)",
       "url": "https://www.eneos.jp/sunflowers/fun/present/",
@@ -624,6 +408,18 @@
       "prize": "プレッチェルアシュテン選手のサイン色紙(5名様)",
       "deadline": "2026-12-31",
       "notes": "今月のプレゼント / 12月のプレゼントはプレッチェルアシュテン選手のサイン色紙です / ○サンフラワーズへの応援のメッセージを記入の上応募してください。",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-f9b5690ff1",
+      "title": "ESSEonline 八芳園洋菓子店「ケーク シトロン（5個入り）」",
+      "url": "https://esse-online.jp/articles/-/39496",
+      "organizer": "ESSEonline",
+      "prize": "八芳園洋菓子店「ケーク シトロン（5個入り）」（3名様）",
+      "deadline": "2026-12-31",
+      "notes": "＜プレゼント＞八芳園洋菓子店「ケーク シトロン（5個入り）」が抽選で当たる。アンケートに答えよう（所要時間2分）",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
@@ -737,6 +533,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-cb996da994",
+      "title": "やよい軒 年越しカウントダウンキャンペーン",
+      "url": "https://www.yayoiken.com/contents/news/261224_snscp_2.html",
+      "organizer": "やよい軒",
+      "prize": "やよい軒食事券 5,000円分（10名様）",
+      "deadline": "2026-12-31",
+      "notes": "X（Twitter） または Instagramアカウントで応募",
+      "channel": "web_insta",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-d7fc211bdf",
       "title": "イオントップバリュ トップバリュ商品レビューキャンペーン",
       "url": "https://www.topvalu.net/review_cp/",
@@ -805,6 +613,18 @@
       "deadline": "2026-12-31",
       "notes": "エントリー&セブンマイルを特典に交換で応募",
       "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-18a33595d4",
+      "title": "ビックカメラ 抽選で合計10名様に『ギフトカード3,000円分』が当たる",
+      "url": "https://x.com/biccameraE",
+      "organizer": "ビックカメラ",
+      "prize": "",
+      "deadline": "2026-12-31",
+      "notes": "X（Twitter）アカウントで毎日応募",
+      "channel": "x",
       "status": "pending",
       "applied_at": ""
     },
@@ -1049,6 +869,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-dc2667d408",
+      "title": "フジテレビ 総額2,027万円！毎日当たる年末年始お年玉キャンペーン",
+      "url": "https://www.fujitv.co.jp/otoshidama2027/",
+      "organizer": "フジテレビ",
+      "prize": "A賞：星野リゾート宿泊ギフト券 10万円分（10名様）",
+      "deadline": "2027-01-03",
+      "notes": "データ放送をチェックして 各番組で応募&抽選",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-123af69ce3",
       "title": "ママノワ ノートを変えれば勉強がはかどる!?「キャンパスノート 青色ドットボーダー＆ドット入り罫線」5色パックのモニター募集！",
       "url": "https://www.mama-no-wa.jp/monitor/campusnotedot",
@@ -1057,6 +889,54 @@
       "deadline": "2027-01-03",
       "notes": "X（Twitter）アカウントで応募",
       "channel": "web_insta",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-d57cd90874",
+      "title": "ママノワ 新作登場！アメリカンピザのバイキングを楽しめる「シェーキーズ」無料クーポンのモニター募集！",
+      "url": "https://www.mama-no-wa.jp/monitor/shakeys",
+      "organizer": "ママノワ",
+      "prize": "",
+      "deadline": "2027-01-03",
+      "notes": "アンケートに答えて応募",
+      "channel": "web_insta",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-b9b5393ff3",
+      "title": "ママノワ 防災にもアウトドアでも頼もしい♪ポータブル電源「DJI Power Auro 2000 Elite」のモニター募集！",
+      "url": "https://www.mama-no-wa.jp/monitor/djipowerauro2000elite202612",
+      "organizer": "ママノワ",
+      "prize": "",
+      "deadline": "2027-01-03",
+      "notes": "アンケートに答えて応募",
+      "channel": "web_insta",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-56592acbde",
+      "title": "英国風パブ「HUB(82)」 年末年始SPECIAL",
+      "url": "https://x.com/HUB_82",
+      "organizer": "英国風パブ「HUB(82)」",
+      "prize": "",
+      "deadline": "2027-01-03",
+      "notes": "X（Twitter）アカウントで毎日応募",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-c70ffafd3e",
+      "title": "茨城県営業戦略部販売戦略課 茨城県いちご経営研究会「イチゴ」",
+      "url": "https://www.ibaraki-shokusai.net/present",
+      "organizer": "茨城県営業戦略部販売戦略課",
+      "prize": "茨城県いちご経営研究会「イチゴ」（15名様）",
+      "deadline": "2027-01-03",
+      "notes": "茨城をたべよう 第626回プレゼント企画 茨城県いちご経営研究会「イチゴ」15名様にプレゼント！",
+      "channel": "web",
       "status": "pending",
       "applied_at": ""
     },
@@ -1121,6 +1001,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-8296bab380",
+      "title": "ユニ・チャーム ムーニー プレゼントキャンペーン",
+      "url": "https://www.instagram.com/moonyjp_official/p/Dg_lq6yD8lS/",
+      "organizer": "ユニ・チャーム",
+      "prize": "",
+      "deadline": "2027-01-05",
+      "notes": "Instagramアカウントで応募",
+      "channel": "instagram",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-f81bf5d769",
       "title": "特選街web 貝印『しっかり口が開くマルチシリコーンバッグ 1000ml』他",
       "url": "https://tokusengai.com/_ct/17717669",
@@ -1133,6 +1025,30 @@
       "applied_at": ""
     },
     {
+      "id": "auto-d5524ab451",
+      "title": "#秘密の洋志くん 公開キャンペーン",
+      "url": "https://x.com/INGRACE_MUK",
+      "organizer": "INGRACE",
+      "prize": "岩瀬洋志さんの直筆サイン＆お名前入りドライヤー",
+      "deadline": "2027-01-06",
+      "notes": "応募方法: X/Instagram / 公式Xをフォローし対象投稿をリポスト、またはInstagramでシェア / 購入不要（アカウントの用意は必要）",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-1c3a406f6d",
+      "title": "イオン フォロー＆リポストキャンペーン",
+      "url": "https://x.com/AEON_JAPAN",
+      "organizer": "イオン",
+      "prize": "",
+      "deadline": "2027-01-06",
+      "notes": "X（Twitter）アカウントで毎日応募",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-bd2014077e",
       "title": "NEXCO西日本 大村湾パーキングエリア（上り線）お土産セット（5,000円相当）、ちわたや茶バター2本セット",
       "url": "https://yuyu-west.com/present/",
@@ -1140,6 +1056,18 @@
       "prize": "大村湾パーキングエリア（上り線）お土産セット（5,000円相当）、ちわたや茶バター2本セット（10名様）",
       "deadline": "2027-01-08",
       "notes": "「遊・悠・WesT」12月号読者プレゼント【Aコース】大村湾パーキングエリア（上り線）お土産セット（5,000円相当）／5名さま【Bコース】ちわたや茶バター 2本セット ちわたや／5名さま 締切：2027年1月8日（金）8:59 ※マイページ登録・ログイン必要",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-9ea3db21af",
+      "title": "プチッと鍋 デカポクッションプレゼントキャンペーン",
+      "url": "https://www.ebarafoods.com/campaign/dekapocushioncp202611/",
+      "organizer": "エバラ食品工業",
+      "prize": "プチッと鍋 デカポクッション（300 名様）",
+      "deadline": "2027-01-08",
+      "notes": "応募方法: Web / 応募フォームに進み、クイズの答えと必須事項を入力して応募する / 購入不要",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
@@ -1164,6 +1092,30 @@
       "prize": "冬アスパラガス（400g）（2名様）",
       "deadline": "2027-01-10",
       "notes": "難しすぎる！？と評判のJA新いわて脳トレクイズ！今月も是非挑戦してみて下さいネ♪見事正解した方の中から抽選で、JA新いわての賞品をプレゼントいたします！今月のプレゼントは...冬アスパラガス（400g）を2名様にプレゼント！",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-06145bd939",
+      "title": "#MILKで充電中 キャンペーン",
+      "url": "https://chargespot.jp/special/milk/",
+      "organizer": "株式会社INFORICH",
+      "prize": "A賞：チャースポーチ（100名）、B賞：チャースポ クリアファイル（300名）、C賞：CHARGESPOT × M!LK コラボ ロゴステッカー（700名）（1,100 名様）",
+      "deadline": "2027-01-11",
+      "notes": "応募方法: X/Instagram / CHARGESPOT公式アカウントをフォローし、CHARGESPOTのバッテリーをレンタルして撮影した画像を、指定ハッシュタグを付けて投稿",
+      "channel": "web_insta",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-31be445cbb",
+      "title": "GIGAZINE冬のプレゼント大放出企画「アンケートに答えて全部持っていってください！」",
+      "url": "https://gigazine.net/news/20261224-present-winter-2026/",
+      "organizer": "GIGAZINE",
+      "prize": "Roborock Qrevo 2 Pro（1名様）",
+      "deadline": "2027-01-11",
+      "notes": "アンケートに答えて応募",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
@@ -1200,6 +1152,18 @@
       "prize": "めぐりズム医療機器「下着の内側面に貼るシート」（50名様）",
       "deadline": "2027-01-11",
       "notes": "アンケートにご回答いただいた方の中で、めぐりズム医療機器「下着の内側面に貼るシート」を50名様にプレゼント！ ※会員登録・ログイン必要",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-e3c613f482",
+      "title": "フェイタス®Zプレミアム 効きめで選ぶ キャンペーン",
+      "url": "https://www.hisamitsu.info/feitas/campaign/",
+      "organizer": "久光製薬株式会社",
+      "prize": "プレミアム Aコース カタログギフト（3名）、プレミアム Bコース カタログギフト（5名）、プレミアム Cコース カタログギフト（10名）、Wチャンス デジタルギフト（982名）（1,000 名様）",
+      "deadline": "2027-01-11",
+      "notes": "応募方法: Web/LINE / クイズに正解してWEBまたはLINEから応募（購入不要） / 購入不要",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
@@ -1260,6 +1224,18 @@
       "prize": "スタイリングヘアオイル 結薔（10名様）",
       "deadline": "2027-01-15",
       "notes": "アンケートに答えて応募",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-ca02fa5da0",
+      "title": "兵庫県広報広聴課 GO!GO!CAR!!、円山川のシジミを使った缶詰3種セット、U5Hオリジナルトートバッグ",
+      "url": "https://web.pref.hyogo.lg.jp/kk03/dayori2701/quiz.html",
+      "organizer": "兵庫県広報広聴課",
+      "prize": "GO!GO!CAR!!、円山川のシジミを使った缶詰3種セット、U5Hオリジナルトートバッグ（11名様）",
+      "deadline": "2027-01-15",
+      "notes": "プレゼントクイズ（2027年1月号）（1）GO!GO!CAR!! … 1人（2）2面で紹介の円山川のシジミを使った缶詰3種セット … 5人（3）U5Hオリジナルトートバッグ…5人 ※クイズ回答及び今月号の感想必要、郵送の場合は締切日の消印有効",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
@@ -1421,6 +1397,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-851afaf1ac",
+      "title": "マリンフード カタラーナ4個入り 1箱",
+      "url": "https://www.marinfood.co.jp/campaign/monthly/",
+      "organizer": "マリンフード",
+      "prize": "カタラーナ4個入り 1箱（300名様）",
+      "deadline": "2027-01-24",
+      "notes": "1月のプレゼント 300名様にマリンフードの商品をプレゼントいたします！ プレゼント内容：カタラーナ4個入り 1箱 抽選日：02月01日",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-29e8160fb9",
       "title": "ハウス食品 とっておきプロクオ企画 プロ クオリティシリーズ3種セット(50名様)",
       "url": "https://housefoods.jp/products/special/proquality/promo.html",
@@ -1452,6 +1440,18 @@
       "prize": "スズキ 電動自転車（51名）",
       "deadline": "2027-01-29",
       "notes": "クイズ・キーワード / 応募フォーム(簡単) / 詳細: https://kinoshita-circus.co.jp/htmls/present/present-yokohama-2027.htm",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-f87e768d57",
+      "title": "株式会社CureApp オムロン血圧計（10名）／減塩宿坊体験（2名）",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScHQ9Q1kfPpg-NbkYBDLl78OYm1AyOVU97T2dVI3Rt2rqsEVg/viewform?usp=dialog",
+      "organizer": "株式会社CureApp",
+      "prize": "オムロン血圧計（10名）／減塩宿坊体験（2名）（12名様）",
+      "deadline": "2027-01-29",
+      "notes": "減塩の日応援企画「血圧おみくじキャンペーン」を開催中！冬の暮らしにまつわる5つの問いに答えておみくじを引き、そのまま応募できます。抽選でオムロン上腕式血圧計を10名様に、減塩宿坊体験（埼玉県飯能市・1泊2日）を2名様にプレゼント。さらに応募者全員に、オムロン血圧計の特別割引販売サイトをご案内します。参加無料・購入不要、応募は2027年1月29日（金）まで。 / 詳細: https://cureapp.co.jp/productsite/ht/media/genen-omikuji/",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
