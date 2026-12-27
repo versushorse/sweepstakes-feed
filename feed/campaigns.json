@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T11:03:02+09:00",
+  "updated_at": "2026-12-27T10:13:08+09:00",
   "sources_used": [
     "atari-ba",
     "kensho-everyday",
@@ -16,18 +16,6 @@
     "gemini"
   ],
   "campaigns": [
-    {
-      "id": "auto-6c32fb1e35",
-      "title": "杖と剣の伝説 コラボ開催記念キャンペーン",
-      "url": "https://x.com/tsueken_JP",
-      "organizer": "杖と剣の伝説",
-      "prize": "",
-      "deadline": "2026-12-26",
-      "notes": "X（Twitter）アカウントで毎日その場で当たる",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
     {
       "id": "auto-bb1d0bbb14",
       "title": "DMM TV 日連続キャンペーン",
@@ -845,6 +833,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-2694d3ef6e",
+      "title": "LIPS シュウ ウエムラ クリア クレンジング オイル モニター企画",
+      "url": "https://x.com/lipsjp/status/2136386490720465297",
+      "organizer": "LIPS",
+      "prize": "",
+      "deadline": "2027-01-01",
+      "notes": "X（Twitter）アカウントで応募",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-5e574f68b2",
       "title": "MOVIE Collection ムビコレ 映画『あなたを信じてる』特別試写会イベント",
       "url": "https://www.moviecollection.jp/present/316719/",
@@ -941,6 +941,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-15b68df25a",
+      "title": "JAAFカレンダー2027を20名様にプレゼント！",
+      "url": "https://www.jaaf.or.jp/news/article/24474/",
+      "organizer": "JAAF",
+      "prize": "JAAFカレンダー2027（20名）",
+      "deadline": "2027-01-04",
+      "notes": "抽選で当たる / アンケート(普通)",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-666c48c242",
       "title": "WonderFox Soft, Inc. 【もれなく】WonderFox 5製品 1年間ライセンス",
       "url": "https://www.videoconverterfactory.com/jp/christmas/?appre26=",
@@ -960,6 +972,18 @@
       "prize": "映画『ワイルド・ホース・ナイン』の試写会（10名様）",
       "deadline": "2027-01-04",
       "notes": "第83回ヴェネチア国際映画祭でヴォルピ杯を受賞！映画『ワイルド・ホース・ナイン』の試写会に10組20名様をご招待します。日時】2027年1月15日（金）18:00 開場／ 18:30 上映開始（本編上映1時間58分）【会場】東京都内試写室",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-acb923c1aa",
+      "title": "「第68回雪印メグミルク杯ジャンプ大会」観戦チケットを50名様にプレゼント！",
+      "url": "https://www.meg-snow.com/fun/campaign/7857/",
+      "organizer": "雪印メグミルク",
+      "prize": "「第68回雪印メグミルク杯ジャンプ大会」観戦チケット（50名）",
+      "deadline": "2027-01-04",
+      "notes": "抽選で当たる / 応募フォーム(簡単)",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
@@ -1080,6 +1104,18 @@
       "prize": "IN MIST Kids Essential（3名様）",
       "deadline": "2027-01-08",
       "notes": "7種のビタミンと食物繊維を配合した、3歳からのミストサプリ「IN MIST Kids Essential」を抽選で3名様にプレゼントいたします！ ※3ページ目に応募バナーがあります",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-7ab3294ce6",
+      "title": "出没！まいにちイノッチ テレ東系年末年始お年玉キャンペーン！",
+      "url": "https://www.tv-tokyo.co.jp/mainichiinocchitx202627/",
+      "organizer": "テレ東",
+      "prize": "",
+      "deadline": "2027-01-10",
+      "notes": "キーワードを集めて応募",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
@@ -1385,6 +1421,30 @@
       "applied_at": ""
     },
     {
+      "id": "auto-629905f560",
+      "title": "鳥取県 つぶつぶマスタード（２個）(5名様)",
+      "url": "https://www.pref.tottori.lg.jp/dayorip/",
+      "organizer": "鳥取県",
+      "prize": "つぶつぶマスタード（２個）(5名様)",
+      "deadline": "2027-01-20",
+      "notes": "県産品プレゼント / 「県政だより」を読んだ感想・意見などを記入の上応募してください。 / ○「県政だより」は電子書籍版でも閲覧できます。",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-e4434e4db5",
+      "title": "松竹マルチプレックスシアターズ トリあえず万全キットや、おでかけバッグを合計16名様にプレゼント！",
+      "url": "https://www.smt-cinema.com/campaign/angrybird3/",
+      "organizer": "松竹マルチプレックスシアターズ",
+      "prize": "トリあえず万全キット（16名）",
+      "deadline": "2027-01-21",
+      "notes": "抽選で当たる / アンケート(普通)",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-1abc6cd066",
       "title": "My Kao エマール、トイレマジックリン、強力カビハイターの3品セット",
       "url": "https://my.kao-kirei.com/sp-contents/event/kao-ecolabo/2612/part1/",
@@ -1392,66 +1452,6 @@
       "prize": "エマール、トイレマジックリン、強力カビハイターの3品セット（70名様）",
       "deadline": "2027-01-24",
       "notes": "アンケートにご回答いただいた方の中から、エマール、トイレマジックリン、強力カビハイターの3品セットを70名様にプレゼント！ ※会員登録・ログイン必要 ※応募バナーは2ページ目（後編）にあります",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-851afaf1ac",
-      "title": "マリンフード カタラーナ4個入り 1箱",
-      "url": "https://www.marinfood.co.jp/campaign/monthly/",
-      "organizer": "マリンフード",
-      "prize": "カタラーナ4個入り 1箱（300名様）",
-      "deadline": "2027-01-24",
-      "notes": "1月のプレゼント 300名様にマリンフードの商品をプレゼントいたします！ プレゼント内容：カタラーナ4個入り 1箱 抽選日：02月01日",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-29e8160fb9",
-      "title": "ハウス食品 とっておきプロクオ企画 プロ クオリティシリーズ3種セット(50名様)",
-      "url": "https://housefoods.jp/products/special/proquality/promo.html",
-      "organizer": "ハウス食品 とっておきプロクオ企画",
-      "prize": "プロ クオリティシリーズ3種セット(50名様)",
-      "deadline": "2027-01-25",
-      "notes": "ハウス　とっておきプロクオキャンペーン / レトルトでレストラン品質のカレー・ハヤシを楽しめるプロ クオリティシリーズの「まろやかブレンド・中辛・ハヤシ」を3つセットにしてプレゼント。クイズとアンケートに回答で50名様に当たる！",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-70ada073d3",
-      "title": "FunFunSKI 【約1000名】人気の50以上のスキー場リフト券",
-      "url": "https://funfunski.jp/present.php",
-      "organizer": "FunFunSKI",
-      "prize": "【約1000名】人気の50以上のスキー場リフト券（1000名様）",
-      "deadline": "2027-01-28",
-      "notes": "人気の50以上のスキー場・総計なんと約1,000名様に当たる「FunFunSKIプレゼントキャンペーン」。応募期間・2026年12月11日(金)〜2027年1月28日(木)まで、毎週開催で全6回にわたって実施します。",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-d63e7054e0",
-      "title": "木下サーカス スズキ 電動自転車や、木下大サーカス横浜公演初日 ペア自由席招待券を合計51名様にプレゼント！",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfOj_lLFiUeDLE60wGpzeC5emdlzCw878WeC3DmRRMElRsMYQ/viewform?usp=dialog",
-      "organizer": "木下サーカス",
-      "prize": "スズキ 電動自転車（51名）",
-      "deadline": "2027-01-29",
-      "notes": "クイズ・キーワード / 応募フォーム(簡単) / 詳細: https://kinoshita-circus.co.jp/htmls/present/present-yokohama-2027.htm",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-f87e768d57",
-      "title": "株式会社CureApp オムロン血圧計（10名）／減塩宿坊体験（2名）",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScHQ9Q1kfPpg-NbkYBDLl78OYm1AyOVU97T2dVI3Rt2rqsEVg/viewform?usp=dialog",
-      "organizer": "株式会社CureApp",
-      "prize": "オムロン血圧計（10名）／減塩宿坊体験（2名）（12名様）",
-      "deadline": "2027-01-29",
-      "notes": "減塩の日応援企画「血圧おみくじキャンペーン」を開催中！冬の暮らしにまつわる5つの問いに答えておみくじを引き、そのまま応募できます。抽選でオムロン上腕式血圧計を10名様に、減塩宿坊体験（埼玉県飯能市・1泊2日）を2名様にプレゼント。さらに応募者全員に、オムロン血圧計の特別割引販売サイトをご案内します。参加無料・購入不要、応募は2027年1月29日（金）まで。 / 詳細: https://cureapp.co.jp/productsite/ht/media/genen-omikuji/",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
