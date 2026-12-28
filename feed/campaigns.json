@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T10:13:08+09:00",
+  "updated_at": "2026-12-28T10:58:58+09:00",
   "sources_used": [
     "atari-ba",
     "kensho-everyday",
@@ -16,162 +16,6 @@
     "gemini"
   ],
   "campaigns": [
-    {
-      "id": "auto-bb1d0bbb14",
-      "title": "DMM TV 日連続キャンペーン",
-      "url": "https://x.com/DMMTV_PR",
-      "organizer": "DMM TV",
-      "prize": "",
-      "deadline": "2026-12-27",
-      "notes": "X（Twitter）アカウントで毎日応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-0b4f3f3fe8",
-      "title": "QUOカードPay 1,000円分が毎日100名・合計700名様にその場で当たる！ごらくのXキャンペーン",
-      "url": "https://x.com/goraku2020_pb",
-      "organizer": "【ごらく】ダイナムPB機ブランド｜株式会社ダイナム",
-      "prize": "QUOカードPay 1,000円分（毎日100名・合計700名様）",
-      "deadline": "2026-12-27",
-      "notes": "Xでフォロー＆リポスト＆いいね後、URLから抽選に応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-af1d3408a2",
-      "title": "QUOカードPay500円分が1,000名様に当たる！TVerの番組視聴キャンペーン",
-      "url": "https://present.tver.jp/#/entry/present/xn2aag6v2wh2tb2",
-      "organizer": "TVer",
-      "prize": "QUOカードPay500円分（1,000名様）",
-      "deadline": "2026-12-27",
-      "notes": "TVer IDでエントリー後、1番組視聴で応募",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-2a2785fefd",
-      "title": "クラージュホームGO！GO！GO！キャンペーン",
-      "url": "https://clargehome.jp/lp/gogogo2026/",
-      "organizer": "クラージュホーム",
-      "prize": "モニター住宅資金 最大1,000万円分（合計8組様）",
-      "deadline": "2026-12-27",
-      "notes": "アンケートに答えて応募",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-b186f604d0",
-      "title": "サンタクロースからのプレゼントが当たる！",
-      "url": "https://www.coca-cola.com/jp/ja/brands/coca-cola",
-      "organizer": "コカ・コーラ",
-      "prize": "PayPayポイント（最大15,000ポイント）、ソウ・エクスペリエンス旅と体験のギフト、オーディオテクニカワイヤレスヘッドホン、Nintendo Switch 2、パナソニック ヘアードライヤー ナノケア ほか（11,155 名様）",
-      "deadline": "2026-12-27",
-      "notes": "応募方法: LINE/Web / 対象のコカ・コーラ社製品を購入して二次元コードのスキャンまたはCoke ON対応自販機での購入によりポイントを貯めて応募",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-ae88ef5db8",
-      "title": "ダルバ プロフェッショナル リペアリング ヘアパフュームセラムなどが合計36名様にその場で or 後日当たるLINE・Xキャンペーン",
-      "url": "https://x.com/dAlba_japan/status/2133865528662094227",
-      "organizer": "ダルバ",
-      "prize": "ダルバ プロフェッショナル リペアリング ヘアパフュームセラムなど（36名様）",
-      "deadline": "2026-12-27",
-      "notes": "LINE友だち追加後抽選・Xフォロー&リポストで応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-760ee4fced",
-      "title": "ハーゲンダッツ セブンイレブン無料引換クーポンが1,000名様にその場で当たる！アフラックのX・Instagramキャンペーン",
-      "url": "https://x.com/aflac_japan/status/2134816164396310634",
-      "organizer": "アフラック",
-      "prize": "ハーゲンダッツ セブンイレブン無料引換クーポン（1,000名様）",
-      "deadline": "2026-12-27",
-      "notes": "Xでフォロー＆リポストで応募・Instagramフォロー＆コメント後DMから応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-977a34d94f",
-      "title": "ファミリーマート クリームたい焼きカスタード 無料クーポンが5万名様にその場で当たるXキャンペーン",
-      "url": "https://x.com/famima_now",
-      "organizer": "ファミリーマート",
-      "prize": "ファミリーマート クリームたい焼きカスタード無料クーポン（50,000名様）",
-      "deadline": "2026-12-27",
-      "notes": "Xフォロー&引用ポスト後画像から応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-00710597b1",
-      "title": "ファミリーマート 肉まん・ピザまん 無料クーポンが2.5万名様にその場で当たるXキャンペーン",
-      "url": "https://x.com/famima_now/status/2135525801361891728",
-      "organizer": "ファミリーマート",
-      "prize": "ファミリーマート 肉まん・ピザまん無料クーポン（25,000名様）",
-      "deadline": "2026-12-27",
-      "notes": "Xフォロー&コメント後画像から応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-75032d8a74",
-      "title": "ユニクロ年末祭 プレゼントキャンペーン",
-      "url": "https://x.com/UNIQLO_JP",
-      "organizer": "ユニクロ",
-      "prize": "",
-      "deadline": "2026-12-27",
-      "notes": "X（Twitter）アカウントで毎日その場で当たる",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-5730f65208",
-      "title": "全国都道府県及び全指定都市 年末ジャンボ デラックス売り場限定キャンペーン",
-      "url": "https://www.takarakuji-official.jp/special/campaign/2026-1124-nj-deluxecp-shop/",
-      "organizer": "全国都道府県及び全指定都市",
-      "prize": "A賞：山口一郎 直筆サイン入りポスター（30名様）",
-      "deadline": "2026-12-27",
-      "notes": "商品を購入して応募",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-eb869a46f0",
-      "title": "国宝枕 -花鳥風月- Instagramプレゼントキャンペーン #自分サンタ",
-      "url": "https://www.instagram.com/p/DhmX2BnAe_R/",
-      "organizer": "株式会社国宝",
-      "prize": "国宝枕 -花鳥風月-（税込15,800円）1名様（1 名様）",
-      "deadline": "2026-12-27",
-      "notes": "応募方法: Instagram / @kokuho_sleep をフォローし、対象の投稿にいいね。コメントで「今年、自分に贈りたいもの」を伝えて応募。ストーリーズでシェア＋メンションすると当選率アップ / 購入不要（アカウントの用意は必要）",
-      "channel": "instagram",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-f94f6c2615",
-      "title": "国宝枕 -花鳥風月- プレゼントキャンペーン #自分サンタ",
-      "url": "https://x.com/KOKUHO_sleep/status/2132407754182824024",
-      "organizer": "株式会社国宝",
-      "prize": "国宝枕 -花鳥風月-（税込15,800円）1名様（1 名様）",
-      "deadline": "2026-12-27",
-      "notes": "応募方法: X / @KOKUHO_sleep をフォローし、対象の投稿をリポストして応募。#自分サンタ をつけて「今年自分に贈りたいもの」を投稿すると当選率アップ / 購入不要（アカウントの用意は必要）",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
     {
       "id": "auto-988ba85b4a",
       "title": "Anker Japan 映画オリジナルTシャツや、Soundcore Nebula P1を合計2名様にプレゼント！",
@@ -349,6 +193,18 @@
       "deadline": "2026-12-30",
       "notes": "クイズに答えて応募",
       "channel": "web_x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-a944450f69",
+      "title": "アナザーエデン 時空を超える猫 Ver 3.17.10アップデートキャンペーン",
+      "url": "https://x.com/rpg_AE",
+      "organizer": "アナザーエデン 時空を超える猫",
+      "prize": "",
+      "deadline": "2026-12-30",
+      "notes": "X（Twitter）アカウントで毎日その場で当たる",
+      "channel": "x",
       "status": "pending",
       "applied_at": ""
     },
@@ -725,6 +581,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-679fdca9dd",
+      "title": "北海道コカ・コーラ 今年一年の感謝を込めて！",
+      "url": "https://x.com/hokkaidoccbc",
+      "organizer": "北海道コカ・コーラ",
+      "prize": "",
+      "deadline": "2026-12-31",
+      "notes": "X（Twitter）アカウントで毎日その場で当たる",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-d9029cc8c9",
       "title": "北海道新聞 日清製粉グループ2027年オリジナルカレンダー「Smiles Around the Table 」",
       "url": "https://www.hokkaido-np.co.jp/article/1414692/",
@@ -785,6 +653,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-b646135dcd",
+      "title": "東京シティ競馬 開運招福！うまたせ！と年末のTCKを応援しよう！キャンペーン",
+      "url": "https://x.com/tck_keiba",
+      "organizer": "東京シティ競馬",
+      "prize": "",
+      "deadline": "2026-12-31",
+      "notes": "X（Twitter）アカウントで毎日その場で当たる",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-c55a2e6e58",
       "title": "浜松市役所企画調整部広聴広報課 天竜材リングノート（A6サイズ）",
       "url": "https://www.city.hamamatsu.shizuoka.jp/shise/koho/koho/hamamatsu/index.html",
@@ -840,6 +720,18 @@
       "prize": "",
       "deadline": "2027-01-01",
       "notes": "X（Twitter）アカウントで応募",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-e4d0803d64",
+      "title": "BSフジ 新春プレゼントキャンペーン",
+      "url": "https://x.com/Ume_bsfuji",
+      "organizer": "BSフジ",
+      "prize": "",
+      "deadline": "2027-01-03",
+      "notes": "X（Twitter）アカウントで毎日その場で当たる",
       "channel": "x",
       "status": "pending",
       "applied_at": ""
@@ -913,6 +805,18 @@
       "deadline": "2027-01-03",
       "notes": "アンケートに答えて応募",
       "channel": "web_insta",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-6958a208e6",
+      "title": "朝日放送テレビ 見て！当てて！お年玉総額100万円！ABCテレビ感謝祭 ～推し番組WEEK～",
+      "url": "https://www.asahi.co.jp/cp/zakuzaku/",
+      "organizer": "朝日放送テレビ",
+      "prize": "A賞：現金 10万円（毎日1名様）",
+      "deadline": "2027-01-03",
+      "notes": "Web応募フォーム",
+      "channel": "web",
       "status": "pending",
       "applied_at": ""
     },
@@ -996,6 +900,18 @@
       "prize": "こだわり酒場のタコハイ 500ml缶 セブンイレブン無料クーポン（100,000名様）",
       "deadline": "2027-01-04",
       "notes": "dポイント・d払いアプリからLINE IDでアンケート回答で応募",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-a45ac82391",
+      "title": "テレビ愛知 総額100万円分 お年玉キャンペーン",
+      "url": "https://tv-aichi.co.jp/otoshidama2027/",
+      "organizer": "テレビ愛知",
+      "prize": "",
+      "deadline": "2027-01-04",
+      "notes": "LINEアカウントで応募",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
@@ -1452,6 +1368,90 @@
       "prize": "エマール、トイレマジックリン、強力カビハイターの3品セット（70名様）",
       "deadline": "2027-01-24",
       "notes": "アンケートにご回答いただいた方の中から、エマール、トイレマジックリン、強力カビハイターの3品セットを70名様にプレゼント！ ※会員登録・ログイン必要 ※応募バナーは2ページ目（後編）にあります",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-851afaf1ac",
+      "title": "マリンフード カタラーナ4個入り 1箱",
+      "url": "https://www.marinfood.co.jp/campaign/monthly/",
+      "organizer": "マリンフード",
+      "prize": "カタラーナ4個入り 1箱（300名様）",
+      "deadline": "2027-01-24",
+      "notes": "1月のプレゼント 300名様にマリンフードの商品をプレゼントいたします！ プレゼント内容：カタラーナ4個入り 1箱 抽選日：02月01日",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-29e8160fb9",
+      "title": "ハウス食品 とっておきプロクオ企画 プロ クオリティシリーズ3種セット(50名様)",
+      "url": "https://housefoods.jp/products/special/proquality/promo.html",
+      "organizer": "ハウス食品 とっておきプロクオ企画",
+      "prize": "プロ クオリティシリーズ3種セット(50名様)",
+      "deadline": "2027-01-25",
+      "notes": "ハウス　とっておきプロクオキャンペーン / レトルトでレストラン品質のカレー・ハヤシを楽しめるプロ クオリティシリーズの「まろやかブレンド・中辛・ハヤシ」を3つセットにしてプレゼント。クイズとアンケートに回答で50名様に当たる！",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-5dc7bb71eb",
+      "title": "島根県農業協同組合 神話の国出雲 神在（かみあり）ねぎ 約3㎏（1袋2～3本入×10袋）",
+      "url": "https://ja-shimane.jp/archives/6973/",
+      "organizer": "島根県農業協同組合",
+      "prize": "神話の国出雲 神在（かみあり）ねぎ 約3㎏（1袋2～3本入×10袋）（5名様）",
+      "deadline": "2027-01-27",
+      "notes": "ＪAしまね懸賞生活 1月は「神話の国出雲 神在（かみあり）ねぎ 約3㎏（1袋2～3本入×10袋）」が当たる！ 5名様 ※島根県内の農業生産者へ向けた応援メッセージ必須",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-70ada073d3",
+      "title": "FunFunSKI 【約1000名】人気の50以上のスキー場リフト券",
+      "url": "https://funfunski.jp/present.php",
+      "organizer": "FunFunSKI",
+      "prize": "【約1000名】人気の50以上のスキー場リフト券（1000名様）",
+      "deadline": "2027-01-28",
+      "notes": "人気の50以上のスキー場・総計なんと約1,000名様に当たる「FunFunSKIプレゼントキャンペーン」。応募期間・2026年12月11日(金)〜2027年1月28日(木)まで、毎週開催で全6回にわたって実施します。",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-d63e7054e0",
+      "title": "木下サーカス スズキ 電動自転車や、木下大サーカス横浜公演初日 ペア自由席招待券を合計51名様にプレゼント！",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfOj_lLFiUeDLE60wGpzeC5emdlzCw878WeC3DmRRMElRsMYQ/viewform?usp=dialog",
+      "organizer": "木下サーカス",
+      "prize": "スズキ 電動自転車（51名）",
+      "deadline": "2027-01-29",
+      "notes": "クイズ・キーワード / 応募フォーム(簡単) / 詳細: https://kinoshita-circus.co.jp/htmls/present/present-yokohama-2027.htm",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-f87e768d57",
+      "title": "株式会社CureApp オムロン血圧計（10名）／減塩宿坊体験（2名）",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScHQ9Q1kfPpg-NbkYBDLl78OYm1AyOVU97T2dVI3Rt2rqsEVg/viewform?usp=dialog",
+      "organizer": "株式会社CureApp",
+      "prize": "オムロン血圧計（10名）／減塩宿坊体験（2名）（12名様）",
+      "deadline": "2027-01-29",
+      "notes": "減塩の日応援企画「血圧おみくじキャンペーン」を開催中！冬の暮らしにまつわる5つの問いに答えておみくじを引き、そのまま応募できます。抽選でオムロン上腕式血圧計を10名様に、減塩宿坊体験（埼玉県飯能市・1泊2日）を2名様にプレゼント。さらに応募者全員に、オムロン血圧計の特別割引販売サイトをご案内します。参加無料・購入不要、応募は2027年1月29日（金）まで。 / 詳細: https://cureapp.co.jp/productsite/ht/media/genen-omikuji/",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-99f5c829b2",
+      "title": "JA東京アグリパーク 東京産イチゴ(10名様)",
+      "url": "https://mailmagazine.agripark.tokyo/present/2026/028/",
+      "organizer": "JA東京アグリパーク",
+      "prize": "東京産イチゴ(10名様)",
+      "deadline": "2027-01-31",
+      "notes": "第28回プレゼント企画 / 東京産のイチゴを10名様にプレゼントします！ / ○当選者にはメールにて連絡があります。",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
