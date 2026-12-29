@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T10:58:58+09:00",
+  "updated_at": "2026-12-29T13:10:31+09:00",
   "sources_used": [
     "atari-ba",
     "kensho-everyday",
@@ -16,126 +16,6 @@
     "gemini"
   ],
   "campaigns": [
-    {
-      "id": "auto-988ba85b4a",
-      "title": "Anker Japan 映画オリジナルTシャツや、Soundcore Nebula P1を合計2名様にプレゼント！",
-      "url": "https://www.ankerjapan.com/pages/anker-avengers-doomsday",
-      "organizer": "Anker Japan",
-      "prize": "映画オリジナルTシャツ（2名）",
-      "deadline": "2026-12-28",
-      "notes": "抽選で当たる / 応募フォーム(簡単)",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-2f48aaa064",
-      "title": "キャンメイク コスメ3点セットが100名様に当たる！LIPSのモニターキャンペーン",
-      "url": "https://x.com/lipsjp/status/2134936939807592613",
-      "organizer": "LIPS×井田ラボラトリーズ",
-      "prize": "キャンメイク パウダーチークス P07、キャンメイク クリーミータッチライナー 18、キャンメイク ラメマニア 04（100名様）",
-      "deadline": "2026-12-28",
-      "notes": "Xフォロー&リポスト＆フォーム入力で応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-9ce0734acb",
-      "title": "ゴディバ ショコリキサーEギフト1,000円分が10名様に当たるXキャンペーン",
-      "url": "https://x.com/Godiva_JPN/status/2134816119928270891",
-      "organizer": "ゴディバ（GODIVA）",
-      "prize": "ゴディバ ショコリキサーEギフト1,000円分（10名様）",
-      "deadline": "2026-12-28",
-      "notes": "Xフォロー＆クイズの答えを引用リポストで応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-98cac3be1f",
-      "title": "フリー芸人ドットコム お笑い芸人出張券",
-      "url": "https://colorbox.main.jp/free/justice",
-      "organizer": "フリー芸人ドットコム",
-      "prize": "お笑い芸人出張券（3名様）",
-      "deadline": "2026-12-28",
-      "notes": "初出版記念！筋肉芸人を新年会によぼう！「お笑い芸人出張券」プレゼント!筋肉芸人ジャスティス岩倉の初出版「1日1回、誰かを笑顔に(尾関出版)」を記念しジャスティス岩倉が皆様の新年会で祝いのフライパン曲げを披露します！抽選3名様",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-e6a715862f",
-      "title": "ブティック社 特選街web プレゼントキャンペーン",
-      "url": "https://tokusengai.com/contact/present",
-      "organizer": "ブティック社",
-      "prize": "",
-      "deadline": "2026-12-28",
-      "notes": "アンケートに答えて応募",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-6439e49bf1",
-      "title": "ユンケル QUOカードPay500円分",
-      "url": "https://www.yunker.jp/quiz_cp/",
-      "organizer": "ユンケル",
-      "prize": "QUOカードPay500円分（3名様）",
-      "deadline": "2026-12-28",
-      "notes": "クイズに挑戦して、オリジナルQUOカードPayをゲットしよう！ 応募締切：2026年12月28日(月) 17:00",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-f0b2aaba67",
-      "title": "ロケットナウ サウンドロゴカラオケAWARD応援キャンペーン",
-      "url": "https://x.com/RocketNow_JP",
-      "organizer": "ロケットナウ",
-      "prize": "",
-      "deadline": "2026-12-28",
-      "notes": "X（Twitter）アカウントで毎日応募",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-2c0bf0b952",
-      "title": "日本ハム プレゼントキャンペーン",
-      "url": "https://www.nipponham-furusato.jp/cp/202612_001",
-      "organizer": "日本ハム",
-      "prize": "三重県木曽岬町 “チーズハンバーグ デミグラスソース”（5名様）",
-      "deadline": "2026-12-28",
-      "notes": "アンケートに答えて応募",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-5b612bf33e",
-      "title": "特選街web ビックアイデア「ナイトフォール カフェ（電気毛布）」",
-      "url": "https://tokusengai.com/_ct/17717500",
-      "organizer": "特選街web",
-      "prize": "ビックアイデア「ナイトフォール カフェ（電気毛布）」（2名様）",
-      "deadline": "2026-12-28",
-      "notes": "ビックカメラグループオリジナルブランドのホットブランケット『Nightfall Café』のリネンベージュを抽選で2名様にプレゼント。",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-46fabd3cdd",
-      "title": "藤巻百貨店 プレゼントキャンペーン",
-      "url": "https://fujimaki-select.com/apply.html?id=APPLY22",
-      "organizer": "藤巻百貨店",
-      "prize": "",
-      "deadline": "2026-12-28",
-      "notes": "メルマガ登録して応募",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
     {
       "id": "auto-4877c76798",
       "title": "Gong cha（貢茶 / ゴンチャ） 紅はるか ミルクティー キャンペーン",
@@ -569,6 +449,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-3ffe803285",
+      "title": "価格.com フォロー＆リポストキャンペーン",
+      "url": "https://x.com/kakakucom",
+      "organizer": "価格.com",
+      "prize": "",
+      "deadline": "2026-12-31",
+      "notes": "X（Twitter）アカウントで毎日その場で当たる",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-97a6788cc3",
       "title": "全国軽自動車協会連合会 JCBギフトカード1000円分(100名様)",
       "url": "https://www.zenkeijikyo.or.jp/campaign/2026/quiz/",
@@ -749,6 +641,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-35ec85a54a",
+      "title": "カルビー スナック大感謝祭キャンペーン",
+      "url": "https://x.com/calbee_PR",
+      "organizer": "カルビー",
+      "prize": "",
+      "deadline": "2027-01-03",
+      "notes": "X（Twitter）アカウントで毎日その場で当たる",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-ade17b4e17",
       "title": "スーモ おうちスマイルおうえん隊！プレゼントキャンペーン！",
       "url": "https://www.instagram.com/suumocounter_official/p/Dgokw9onxOG/",
@@ -769,6 +673,18 @@
       "deadline": "2027-01-03",
       "notes": "データ放送をチェックして 各番組で応募&抽選",
       "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-a5bf89ffd9",
+      "title": "ポプラ社 【アンバサダー100名募集！】あかちゃんのずかん100シリーズを読んで口コミ投稿してみませんか？",
+      "url": "https://www.poplar.co.jp/topics/69576.html",
+      "organizer": "ポプラ社",
+      "prize": "",
+      "deadline": "2027-01-03",
+      "notes": "X（Twitter） または Instagramアカウントで応募",
+      "channel": "web_insta",
       "status": "pending",
       "applied_at": ""
     },
@@ -857,6 +773,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-1344f93bd4",
+      "title": "Linon SPECIAL 7DAYSキャンペーン",
+      "url": "https://x.com/linon_jp",
+      "organizer": "Linon",
+      "prize": "",
+      "deadline": "2027-01-04",
+      "notes": "X（Twitter）アカウントで毎日応募",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-666c48c242",
       "title": "WonderFox Soft, Inc. 【もれなく】WonderFox 5製品 1年間ライセンス",
       "url": "https://www.videoconverterfactory.com/jp/christmas/?appre26=",
@@ -941,6 +869,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-e6a715862f",
+      "title": "ブティック社 特選街web プレゼントキャンペーン",
+      "url": "https://tokusengai.com/contact/present",
+      "organizer": "ブティック社",
+      "prize": "",
+      "deadline": "2027-01-05",
+      "notes": "アンケートに答えて応募",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-8296bab380",
       "title": "ユニ・チャーム ムーニー プレゼントキャンペーン",
       "url": "https://www.instagram.com/moonyjp_official/p/Dg_lq6yD8lS/",
@@ -965,6 +905,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-00061a5aca",
+      "title": "転スラ「まおりゅう」 コラボ開催記念キャンペーン",
+      "url": "https://x.com/tensura_m_game/status/2137745432293859695",
+      "organizer": "転スラ「まおりゅう」",
+      "prize": "",
+      "deadline": "2027-01-05",
+      "notes": "X（Twitter）アカウントでその場で当たる",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-d5524ab451",
       "title": "#秘密の洋志くん 公開キャンペーン",
       "url": "https://x.com/INGRACE_MUK",
@@ -984,6 +936,18 @@
       "prize": "",
       "deadline": "2027-01-06",
       "notes": "X（Twitter）アカウントで毎日応募",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-f53319ecef",
+      "title": "ネオページ 年末年始 Xプレゼントキャンペーン",
+      "url": "https://x.com/Neopage_jp",
+      "organizer": "ネオページ",
+      "prize": "",
+      "deadline": "2027-01-06",
+      "notes": "X（Twitter）アカウントで毎日その場で当たる",
       "channel": "x",
       "status": "pending",
       "applied_at": ""
@@ -1109,6 +1073,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-17619d351a",
+      "title": "キャスコからのお年玉！紅白キラボールプレゼント",
+      "url": "https://kascogolf.com/jp/news_post/nengacp_2027/",
+      "organizer": "キャスコ",
+      "prize": "",
+      "deadline": "2027-01-11",
+      "notes": "会員登録してフォーム、またはInstagramから応募",
+      "channel": "web_insta",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-e3c613f482",
       "title": "フェイタス®Zプレミアム 効きめで選ぶ キャンペーン",
       "url": "https://www.hisamitsu.info/feitas/campaign/",
@@ -1176,6 +1152,18 @@
       "prize": "スタイリングヘアオイル 結薔（10名様）",
       "deadline": "2027-01-15",
       "notes": "アンケートに答えて応募",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-f55219f31c",
+      "title": "元気ママ応援プロジェクト スピカ わたしよろこぶパスタ",
+      "url": "https://genki-mama.com/articles/wH8Tn",
+      "organizer": "元気ママ応援プロジェクト",
+      "prize": "スピカ わたしよろこぶパスタ（3名様）",
+      "deadline": "2027-01-15",
+      "notes": "スープまで飲み干しても1食約150kcal！濃厚カルボナーラと海老香るトマトクリームの2種類が楽しめる「スピカ わたしよろこぶパスタ（7食セット）」を、抽選で3名様にプレゼントいたします。 ※3ページ目に応募バナーがあります",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
@@ -1260,6 +1248,18 @@
       "prize": "",
       "deadline": "2027-01-17",
       "notes": "アイデアを投稿して応募",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-c1241d2c00",
+      "title": "FamilyApps 冬休みだよ！おしごとクイズ大会！2026-27",
+      "url": "https://familyapps.jp/news/20261221.html",
+      "organizer": "FamilyApps",
+      "prize": "",
+      "deadline": "2027-01-18",
+      "notes": "クイズに答えて応募",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
@@ -1445,13 +1445,13 @@
       "applied_at": ""
     },
     {
-      "id": "auto-99f5c829b2",
-      "title": "JA東京アグリパーク 東京産イチゴ(10名様)",
-      "url": "https://mailmagazine.agripark.tokyo/present/2026/028/",
-      "organizer": "JA東京アグリパーク",
-      "prize": "東京産イチゴ(10名様)",
+      "id": "auto-8a9a814f69",
+      "title": "Aetas 4Gamer.net 2026 Winter Special Present",
+      "url": "https://www.4gamer.net/games/999/G999905/20261223024/",
+      "organizer": "Aetas",
+      "prize": "A賞：HyperX OMEN 15［AMD］［ゲーミングノートPC］（1名様）",
       "deadline": "2027-01-31",
-      "notes": "第28回プレゼント企画 / 東京産のイチゴを10名様にプレゼントします！ / ○当選者にはメールにて連絡があります。",
+      "notes": "アンケートに答えて応募",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
