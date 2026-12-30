@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T13:10:31+09:00",
+  "updated_at": "2026-12-30T11:27:04+09:00",
   "sources_used": [
     "atari-ba",
     "kensho-everyday",
@@ -16,42 +16,6 @@
     "gemini"
   ],
   "campaigns": [
-    {
-      "id": "auto-4877c76798",
-      "title": "Gong cha（貢茶 / ゴンチャ） 紅はるか ミルクティー キャンペーン",
-      "url": "https://x.com/gongcha_japan",
-      "organizer": "Gong cha（貢茶 / ゴンチャ）",
-      "prize": "",
-      "deadline": "2026-12-29",
-      "notes": "X（Twitter）アカウントで毎日その場で当たる",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-d8f0d41b00",
-      "title": "ガーディアンテイルズ 『仕事猫』コラボ開催記念キャンペーン",
-      "url": "https://x.com/GuardianTalesJP/status/2135707129294237759",
-      "organizer": "ガーディアンテイルズ",
-      "prize": "",
-      "deadline": "2026-12-29",
-      "notes": "X（Twitter）アカウントでその場で当たる",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-995ff64ef7",
-      "title": "恋と深空-Love and Deepspace- 終生添い遂ぐ道リリース記念キャンペーン",
-      "url": "https://x.com/LoveDeepspaceJP",
-      "organizer": "恋と深空-Love and Deepspace-",
-      "prize": "えらべるPay最大10,000円分（2,000名様）",
-      "deadline": "2026-12-29",
-      "notes": "X（Twitter）アカウントで毎日その場で当たる",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
     {
       "id": "auto-2724782982",
       "title": "KADOKAWA 秋田みやび先生・しのとうこ先生 直筆合同サイン色紙を6名様にプレゼント！",
@@ -373,6 +337,18 @@
       "deadline": "2026-12-31",
       "notes": "ミニクラフトでは図書カード五千円分を抽選で五名様にプレゼント",
       "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-b82ee88159",
+      "title": "三国志タクティクスデルタ 龍 カウントダウンキャンペーン",
+      "url": "https://x.com/santaku_pr",
+      "organizer": "三国志タクティクスデルタ 龍",
+      "prize": "",
+      "deadline": "2026-12-31",
+      "notes": "X（Twitter）アカウントで毎日応募",
+      "channel": "x",
       "status": "pending",
       "applied_at": ""
     },
@@ -773,6 +749,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-a8d72cd919",
+      "title": "LIPS キャンメイク プランぷくシェードアイズ K01・K02 モニター企画",
+      "url": "https://x.com/lipsjp/status/2137473631047565441",
+      "organizer": "LIPS",
+      "prize": "",
+      "deadline": "2027-01-04",
+      "notes": "X（Twitter）アカウントで応募",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-1344f93bd4",
       "title": "Linon SPECIAL 7DAYSキャンペーン",
       "url": "https://x.com/linon_jp",
@@ -941,6 +929,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-cc0fba3ffd",
+      "title": "エスビー食品 おでんの素レシピコンテスト2026",
+      "url": "https://www.community.sbfoods.co.jp/announcements/exqsraohde61xznn",
+      "organizer": "エスビー食品",
+      "prize": "",
+      "deadline": "2027-01-06",
+      "notes": "写真を投稿して応募",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-f53319ecef",
       "title": "ネオページ 年末年始 Xプレゼントキャンペーン",
       "url": "https://x.com/Neopage_jp",
@@ -977,6 +977,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-7d2c892eb9",
+      "title": "中沢グループ 2027中沢オリジナルカレンダーを30名様にプレゼント！",
+      "url": "https://www.nakazawa.co.jp/campaign/calendar2027/",
+      "organizer": "中沢グループ",
+      "prize": "2027中沢オリジナルカレンダー（30名）",
+      "deadline": "2027-01-08",
+      "notes": "抽選で当たる / アンケート(普通)",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-b958e9aca9",
       "title": "元気ママ応援プロジェクト IN MIST Kids Essential",
       "url": "https://genki-mama.com/articles/rD4W8",
@@ -985,6 +997,18 @@
       "deadline": "2027-01-08",
       "notes": "7種のビタミンと食物繊維を配合した、3歳からのミストサプリ「IN MIST Kids Essential」を抽選で3名様にプレゼントいたします！ ※3ページ目に応募バナーがあります",
       "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-6861863795",
+      "title": "ジョイフル めんべい（われせん）3袋プレゼント",
+      "url": "https://x.com/joyfull_info",
+      "organizer": "ジョイフル",
+      "prize": "",
+      "deadline": "2027-01-09",
+      "notes": "X（Twitter）アカウントで毎日その場で当たる",
+      "channel": "x",
       "status": "pending",
       "applied_at": ""
     },
@@ -1061,6 +1085,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-a536093dc1",
+      "title": "WOWOW Lemino 10問チャレンジ",
+      "url": "https://lemino.docomo.ne.jp/ft/0000212/",
+      "organizer": "WOWOW",
+      "prize": "ワイヤレスノイズキャンセリングステレオヘッドセット（7名様）",
+      "deadline": "2027-01-11",
+      "notes": "クイズに答えて応募",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-fde786475a",
       "title": "エールミー めぐりズム医療機器「下着の内側面に貼るシート」",
       "url": "https://my.kao-kirei.com/kirei-science/yellme/present/",
@@ -1081,6 +1117,18 @@
       "deadline": "2027-01-11",
       "notes": "会員登録してフォーム、またはInstagramから応募",
       "channel": "web_insta",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-5a6c16397f",
+      "title": "バッドニュース ナゾトキアドベンチャー【年末年始】謎解き七福神2026-2027 開催！！合計24名が当選のチャンス！！",
+      "url": "https://nazoad.com/news/2026/12/29/nazotoki_7fukujin26-27",
+      "organizer": "バッドニュース",
+      "prize": "",
+      "deadline": "2027-01-11",
+      "notes": "クイズに答えて応募",
+      "channel": "web_x",
       "status": "pending",
       "applied_at": ""
     },
@@ -1200,6 +1248,18 @@
       "prize": "小江戸川越七福神オリジナル手ぬぐい(30名様)",
       "deadline": "2027-01-15",
       "notes": "オリジナル七福神グッズプレゼント2025 / 新春に縁起の良い小江戸川越七福神のオリジナルグッズを抽選で合計30名様にプレゼントいたします。 / 小江戸川越七福神めぐり（霊場会公式サイト）をご覧になったご意見・ご感想をアンケート欄に必ずご記入の上、ご応募ください。",
+      "channel": "web",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-caf46785e9",
+      "title": "静岡県 県民だより 今月のプレゼント",
+      "url": "https://www.pref.shizuoka.jp/kensei/pr/johoshi/kenmin/1080800/1087173/1087184.html",
+      "organizer": "静岡県",
+      "prize": "",
+      "deadline": "2027-01-15",
+      "notes": "アンケートに答えて応募",
       "channel": "web",
       "status": "pending",
       "applied_at": ""
@@ -1373,86 +1433,26 @@
       "applied_at": ""
     },
     {
-      "id": "auto-851afaf1ac",
-      "title": "マリンフード カタラーナ4個入り 1箱",
-      "url": "https://www.marinfood.co.jp/campaign/monthly/",
-      "organizer": "マリンフード",
-      "prize": "カタラーナ4個入り 1箱（300名様）",
-      "deadline": "2027-01-24",
-      "notes": "1月のプレゼント 300名様にマリンフードの商品をプレゼントいたします！ プレゼント内容：カタラーナ4個入り 1箱 抽選日：02月01日",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-29e8160fb9",
-      "title": "ハウス食品 とっておきプロクオ企画 プロ クオリティシリーズ3種セット(50名様)",
-      "url": "https://housefoods.jp/products/special/proquality/promo.html",
-      "organizer": "ハウス食品 とっておきプロクオ企画",
-      "prize": "プロ クオリティシリーズ3種セット(50名様)",
-      "deadline": "2027-01-25",
-      "notes": "ハウス　とっておきプロクオキャンペーン / レトルトでレストラン品質のカレー・ハヤシを楽しめるプロ クオリティシリーズの「まろやかブレンド・中辛・ハヤシ」を3つセットにしてプレゼント。クイズとアンケートに回答で50名様に当たる！",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-5dc7bb71eb",
-      "title": "島根県農業協同組合 神話の国出雲 神在（かみあり）ねぎ 約3㎏（1袋2～3本入×10袋）",
-      "url": "https://ja-shimane.jp/archives/6973/",
-      "organizer": "島根県農業協同組合",
-      "prize": "神話の国出雲 神在（かみあり）ねぎ 約3㎏（1袋2～3本入×10袋）（5名様）",
-      "deadline": "2027-01-27",
-      "notes": "ＪAしまね懸賞生活 1月は「神話の国出雲 神在（かみあり）ねぎ 約3㎏（1袋2～3本入×10袋）」が当たる！ 5名様 ※島根県内の農業生産者へ向けた応援メッセージ必須",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-70ada073d3",
-      "title": "FunFunSKI 【約1000名】人気の50以上のスキー場リフト券",
-      "url": "https://funfunski.jp/present.php",
-      "organizer": "FunFunSKI",
-      "prize": "【約1000名】人気の50以上のスキー場リフト券（1000名様）",
-      "deadline": "2027-01-28",
-      "notes": "人気の50以上のスキー場・総計なんと約1,000名様に当たる「FunFunSKIプレゼントキャンペーン」。応募期間・2026年12月11日(金)〜2027年1月28日(木)まで、毎週開催で全6回にわたって実施します。",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-d63e7054e0",
-      "title": "木下サーカス スズキ 電動自転車や、木下大サーカス横浜公演初日 ペア自由席招待券を合計51名様にプレゼント！",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSfOj_lLFiUeDLE60wGpzeC5emdlzCw878WeC3DmRRMElRsMYQ/viewform?usp=dialog",
-      "organizer": "木下サーカス",
-      "prize": "スズキ 電動自転車（51名）",
-      "deadline": "2027-01-29",
-      "notes": "クイズ・キーワード / 応募フォーム(簡単) / 詳細: https://kinoshita-circus.co.jp/htmls/present/present-yokohama-2027.htm",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-f87e768d57",
-      "title": "株式会社CureApp オムロン血圧計（10名）／減塩宿坊体験（2名）",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLScHQ9Q1kfPpg-NbkYBDLl78OYm1AyOVU97T2dVI3Rt2rqsEVg/viewform?usp=dialog",
-      "organizer": "株式会社CureApp",
-      "prize": "オムロン血圧計（10名）／減塩宿坊体験（2名）（12名様）",
-      "deadline": "2027-01-29",
-      "notes": "減塩の日応援企画「血圧おみくじキャンペーン」を開催中！冬の暮らしにまつわる5つの問いに答えておみくじを引き、そのまま応募できます。抽選でオムロン上腕式血圧計を10名様に、減塩宿坊体験（埼玉県飯能市・1泊2日）を2名様にプレゼント。さらに応募者全員に、オムロン血圧計の特別割引販売サイトをご案内します。参加無料・購入不要、応募は2027年1月29日（金）まで。 / 詳細: https://cureapp.co.jp/productsite/ht/media/genen-omikuji/",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-8a9a814f69",
-      "title": "Aetas 4Gamer.net 2026 Winter Special Present",
-      "url": "https://www.4gamer.net/games/999/G999905/20261223024/",
-      "organizer": "Aetas",
-      "prize": "A賞：HyperX OMEN 15［AMD］［ゲーミングノートPC］（1名様）",
+      "id": "auto-2a0409e0ed",
+      "title": "大和ハウス 戸建住宅オーナー様限定 Instagram投稿キャンペーン",
+      "url": "https://www.instagram.com/p/DhZVnZaDw8v/",
+      "organizer": "大和ハウス",
+      "prize": "",
       "deadline": "2027-01-31",
-      "notes": "アンケートに答えて応募",
-      "channel": "web",
+      "notes": "Instagramアカウントで応募",
+      "channel": "instagram",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-53be3e0748",
+      "title": "デニーズ専用QUOカードPayが当たる",
+      "url": "https://x.com/Dennys_PR",
+      "organizer": "デニーズ",
+      "prize": "",
+      "deadline": "",
+      "notes": "X（Twitter）アカウントで毎日応募",
+      "channel": "x",
       "status": "pending",
       "applied_at": ""
     }
