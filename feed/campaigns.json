@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-30T11:27:04+09:00",
+  "updated_at": "2026-12-31T11:09:43+09:00",
   "sources_used": [
     "atari-ba",
     "kensho-everyday",
@@ -16,42 +16,6 @@
     "gemini"
   ],
   "campaigns": [
-    {
-      "id": "auto-2724782982",
-      "title": "KADOKAWA 秋田みやび先生・しのとうこ先生 直筆合同サイン色紙を6名様にプレゼント！",
-      "url": "https://www.kadokawa.co.jp/topics/18734/",
-      "organizer": "KADOKAWA",
-      "prize": "秋田みやび先生・しのとうこ先生 直筆合同サイン色紙（6名）",
-      "deadline": "2026-12-30",
-      "notes": "抽選で当たる / 応募フォーム(簡単)",
-      "channel": "web",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-6d2632b37e",
-      "title": "TBS 「ふるさとの未来」視聴クイズXキャンペーン",
-      "url": "https://www.kurasushi.co.jp/topic/009283.html",
-      "organizer": "TBS",
-      "prize": "",
-      "deadline": "2026-12-30",
-      "notes": "クイズに答えて応募",
-      "channel": "web_x",
-      "status": "pending",
-      "applied_at": ""
-    },
-    {
-      "id": "auto-a944450f69",
-      "title": "アナザーエデン 時空を超える猫 Ver 3.17.10アップデートキャンペーン",
-      "url": "https://x.com/rpg_AE",
-      "organizer": "アナザーエデン 時空を超える猫",
-      "prize": "",
-      "deadline": "2026-12-30",
-      "notes": "X（Twitter）アカウントで毎日その場で当たる",
-      "channel": "x",
-      "status": "pending",
-      "applied_at": ""
-    },
     {
       "id": "auto-0c5ae26df5",
       "title": "AEON Pay・WAONチャージキャンペーン",
@@ -653,6 +617,18 @@
       "applied_at": ""
     },
     {
+      "id": "auto-206b0c26e0",
+      "title": "ブックライブ 【講談社マンガ】初読セール'27開催記念キャンペーン",
+      "url": "https://x.com/BookLive_PR",
+      "organizer": "ブックライブ",
+      "prize": "",
+      "deadline": "2027-01-03",
+      "notes": "X（Twitter）アカウントで毎日その場で当たる",
+      "channel": "x",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
       "id": "auto-a5bf89ffd9",
       "title": "ポプラ社 【アンバサダー100名募集！】あかちゃんのずかん100シリーズを読んで口コミ投稿してみませんか？",
       "url": "https://www.poplar.co.jp/topics/69576.html",
@@ -877,6 +853,18 @@
       "deadline": "2027-01-05",
       "notes": "Instagramアカウントで応募",
       "channel": "instagram",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-16e0adba87",
+      "title": "原神 アプデ記念キャンペーン",
+      "url": "https://x.com/Genshin_7",
+      "organizer": "原神",
+      "prize": "",
+      "deadline": "2027-01-05",
+      "notes": "X（Twitter）アカウントで毎日その場で当たる",
+      "channel": "x",
       "status": "pending",
       "applied_at": ""
     },
@@ -1117,6 +1105,18 @@
       "deadline": "2027-01-11",
       "notes": "会員登録してフォーム、またはInstagramから応募",
       "channel": "web_insta",
+      "status": "pending",
+      "applied_at": ""
+    },
+    {
+      "id": "auto-6c6fe4116f",
+      "title": "セブン‐イレブン ニンテンドープリペイドカード コード付与キャンペーン",
+      "url": "https://vdpro.jp/sej.nintendo_prepaid_cp6/",
+      "organizer": "セブン‐イレブン",
+      "prize": "",
+      "deadline": "2027-01-11",
+      "notes": "商品を購入して応募",
+      "channel": "web",
       "status": "pending",
       "applied_at": ""
     },
